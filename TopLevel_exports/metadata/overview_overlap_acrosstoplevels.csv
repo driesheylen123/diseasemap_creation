@@ -1,0 +1,631 @@
+Source;Target;Overlap
+Disease;Signal Transduction;251
+Immune System;Signal Transduction;238
+Disease;Immune System;230
+Developmental Biology;Signal Transduction;170
+Immune System;Metabolism of proteins;135
+Gene expression (Transcription);Signal Transduction;135
+Disease;Metabolism of proteins;128
+Disease;Metabolism;127
+Metabolism of proteins;Signal Transduction;123
+Disease;Gene expression (Transcription);116
+Cellular responses to stimuli;Immune System;108
+Developmental Biology;Disease;107
+Developmental Biology;Immune System;106
+Cellular responses to stimuli;Signal Transduction;103
+Gene expression (Transcription);Immune System;102
+Cellular responses to stimuli;Disease;94
+Developmental Biology;Gene expression (Transcription);91
+Cellular responses to stimuli;Gene expression (Transcription);79
+Hemostasis;Immune System;74
+Metabolism of proteins;Vesicle-mediated transport;70
+Immune System;Metabolism;68
+Gene expression (Transcription);Metabolism of proteins;68
+Hemostasis;Signal Transduction;68
+Signal Transduction;Vesicle-mediated transport;66
+Developmental Biology;Metabolism of proteins;65
+Immune System;Vesicle-mediated transport;65
+Cell Cycle;Disease;64
+Cellular responses to stimuli;Metabolism;64
+Metabolism;Signal Transduction;64
+Cellular responses to stimuli;Metabolism of proteins;63
+Cell Cycle;Signal Transduction;59
+Metabolism;Metabolism of proteins;57
+Disease;Vesicle-mediated transport;55
+Disease;Hemostasis;54
+Developmental Biology;Metabolism;53
+Cellular responses to stimuli;Developmental Biology;52
+Cell Cycle;Gene expression (Transcription);52
+Gene expression (Transcription);Metabolism;50
+Cell Cycle;Metabolism of proteins;49
+Cell Cycle;Immune System;48
+Metabolism of proteins;Metabolism of proteins, Vesicle-mediated transport;44
+Metabolism of proteins, Vesicle-mediated transport;Vesicle-mediated transport;44
+Programmed Cell Death;Signal Transduction;43
+Immune System;Programmed Cell Death;42
+Extracellular matrix organization;Signal Transduction;42
+Cell Cycle;Cellular responses to stimuli;39
+Hemostasis;Vesicle-mediated transport;39
+Disease;Programmed Cell Death;38
+Chromatin organization;Gene expression (Transcription);36
+Neuronal System;Signal Transduction;35
+Cell Cycle;Organelle biogenesis and maintenance;33
+Cell Cycle;DNA Repair;32
+Developmental Biology;Extracellular matrix organization;32
+Developmental Biology;Vesicle-mediated transport;32
+Disease;Extracellular matrix organization;31
+Cell-Cell communication;Developmental Biology;30
+Developmental Biology;Hemostasis;30
+Cell-Cell communication;Signal Transduction;30
+Gene expression (Transcription);Metabolism of RNA;29
+DNA Repair;Metabolism of proteins;29
+Metabolism;Metabolism, Sensory Perception;29
+Extracellular matrix organization;Immune System;28
+Disease;Metabolism of RNA;28
+Signal Transduction;Transport of small molecules;28
+Developmental Biology;Metabolism of RNA;27
+Hemostasis;Metabolism of proteins;27
+Organelle biogenesis and maintenance;Signal Transduction;27
+Disease;DNA Repair;26
+Cellular responses to stimuli;Metabolism of RNA;26
+Metabolism of proteins;Metabolism of RNA;26
+Disease;Transport of small molecules;26
+Cell Cycle;Cell Cycle, DNA Replication;25
+Gene expression (Transcription);Programmed Cell Death;25
+Disease;Neuronal System;24
+Cell Cycle;Developmental Biology;23
+Cell-Cell communication;Gene expression (Transcription);23
+Cellular responses to stimuli;Vesicle-mediated transport;23
+DNA Repair;Gene expression (Transcription);22
+Immune System;Metabolism of RNA;22
+Metabolism;Transport of small molecules;22
+Cell-Cell communication;Immune System;21
+Cell Cycle;Vesicle-mediated transport;21
+Cell Cycle;Metabolism;20
+Metabolism;Metabolism of RNA;20
+Metabolism;Neuronal System;19
+Chromatin organization;Developmental Biology;18
+Cell-Cell communication;Disease;18
+Cellular responses to stimuli;Hemostasis;18
+Immune System;Metabolism of proteins, Vesicle-mediated transport;18
+Cellular responses to stimuli;Organelle biogenesis and maintenance;18
+Immune System;Organelle biogenesis and maintenance;18
+Cellular responses to stimuli;Programmed Cell Death;18
+Autophagy;Signal Transduction;18
+Metabolism of RNA;Signal Transduction;18
+Cellular responses to stimuli;Transport of small molecules;18
+Immune System;Transport of small molecules;18
+Organelle biogenesis and maintenance;Vesicle-mediated transport;18
+Cell Cycle;DNA Replication;17
+Cell Cycle, DNA Replication;DNA Replication;17
+Cell Cycle, DNA Replication;Disease;17
+Developmental Biology;Programmed Cell Death;17
+Hemostasis, Signal Transduction;Signal Transduction;17
+Metabolism of proteins, Vesicle-mediated transport;Signal Transduction;17
+Metabolism;Vesicle-mediated transport;17
+Cell Cycle, DNA Replication;Gene expression (Transcription);16
+Autophagy;Immune System;16
+Cell Cycle;Metabolism of RNA;16
+Extracellular matrix organization;Metabolism of proteins;16
+Extracellular matrix organization;Metabolism;15
+Developmental Biology;Muscle contraction;15
+Developmental Biology;Neuronal System;15
+Metabolism of proteins;Organelle biogenesis and maintenance;15
+Cell Cycle;Programmed Cell Death;15
+Metabolism of proteins;Programmed Cell Death;15
+Chromatin organization;Signal Transduction;15
+Gene expression (Transcription);Vesicle-mediated transport;15
+Cell Cycle, DNA Replication;Cellular responses to stimuli;14
+Cell-Cell communication;Cellular responses to stimuli;14
+Disease;DNA Replication;14
+Chromatin organization;Disease;14
+Gene expression (Transcription);Gene expression (Transcription), Signal Transduction;14
+Extracellular matrix organization;Hemostasis;14
+Cellular responses to stimuli;Metabolism of proteins, Vesicle-mediated transport;14
+Gene expression (Transcription), Signal Transduction;Signal Transduction;14
+Cellular responses to stimuli;DNA Replication;13
+DNA Replication;Gene expression (Transcription);13
+Autophagy;Metabolism of proteins;13
+Disease;Metabolism, Sensory Perception;13
+Immune System;Neuronal System;13
+Developmental Biology;Transport of small molecules;13
+Cell Cycle, DNA Replication;Immune System;12
+DNA Repair;Immune System;12
+DNA Replication;Immune System;12
+Hemostasis;Metabolism;12
+Cell Cycle;Metabolism of proteins, Vesicle-mediated transport;12
+Disease;Metabolism of proteins, Vesicle-mediated transport;12
+Cellular responses to stimuli;Neuronal System;12
+Disease;Organelle biogenesis and maintenance;12
+Gene expression (Transcription);Organelle biogenesis and maintenance;12
+Metabolism of proteins;Transport of small molecules;12
+Transport of small molecules;Vesicle-mediated transport;12
+Autophagy;Cellular responses to stimuli;11
+Gene expression (Transcription);Hemostasis;11
+Cell-Cell communication;Metabolism;11
+Cell-Cell communication;Metabolism of proteins;11
+Chromatin organization;Metabolism of proteins;11
+Developmental Biology;Metabolism of proteins, Vesicle-mediated transport;11
+Autophagy;Organelle biogenesis and maintenance;11
+Hemostasis;Transport of small molecules;11
+Autophagy;Cell Cycle;10
+Cell Cycle;Cell Cycle, Reproduction;10
+Cellular responses to stimuli;DNA Repair;10
+Autophagy;Disease;10
+Cell Cycle;Hemostasis;10
+Metabolism;Organelle biogenesis and maintenance;10
+Metabolism;Protein localization;10
+Autophagy;Vesicle-mediated transport;10
+Cell-Cell communication;Cell Cycle;9
+Cell Cycle, DNA Replication;DNA Repair;9
+Cell Cycle, Reproduction;DNA Repair;9
+Autophagy;Developmental Biology;9
+Hemostasis;Hemostasis, Signal Transduction;9
+Cell Cycle, DNA Replication;Metabolism of proteins;9
+Hemostasis;Neuronal System;9
+Developmental Biology;Organelle biogenesis and maintenance;9
+Metabolism of proteins, Vesicle-mediated transport;Organelle biogenesis and maintenance;9
+Metabolism;Programmed Cell Death;9
+Disease;Sensory Perception;9
+DNA Repair;Signal Transduction;9
+Developmental Biology;DNA Repair;8
+Cell-Cell communication;Extracellular matrix organization;8
+Disease;Hemostasis, Signal Transduction;8
+Chromatin organization;Immune System;8
+Hemostasis, Signal Transduction;Immune System;8
+Hemostasis;Muscle contraction;8
+Cell-Cell communication;Programmed Cell Death;8
+Metabolism of RNA;Programmed Cell Death;8
+Developmental Biology;Sensory Perception;8
+Cell Cycle, DNA Replication;Signal Transduction;8
+Muscle contraction;Signal Transduction;8
+Gene expression (Transcription);Transport of small molecules;8
+Metabolism, Sensory Perception;Transport of small molecules;8
+Muscle contraction;Transport of small molecules;8
+Neuronal System;Vesicle-mediated transport;8
+Cell-Cell communication;Cell Cycle, DNA Replication;7
+Cell Cycle, Reproduction;Cellular responses to stimuli;7
+Cell-Cell communication;DNA Replication;7
+Developmental Biology;DNA Replication;7
+Cell Cycle, DNA Replication;Developmental Biology;7
+Cell Cycle, Reproduction;Disease;7
+Extracellular matrix organization;Gene expression (Transcription);7
+Disease;Gene expression (Transcription), Signal Transduction;7
+Cell Cycle, DNA Replication;Metabolism;7
+DNA Replication;Metabolism;7
+Cell Cycle, DNA Replication;Metabolism of RNA;7
+Cell-Cell communication;Metabolism of RNA;7
+DNA Replication;Metabolism of RNA;7
+DNA Replication;Metabolism of proteins;7
+Gene expression (Transcription), Signal Transduction;Metabolism of proteins;7
+Disease;Muscle contraction;7
+Gene expression (Transcription);Neuronal System;7
+Metabolism of proteins;Neuronal System;7
+Hemostasis;Organelle biogenesis and maintenance;7
+Neuronal System;Organelle biogenesis and maintenance;7
+Cell Cycle, DNA Replication;Programmed Cell Death;7
+DNA Replication;Programmed Cell Death;7
+Metabolism;Sensory Perception;7
+DNA Replication;Signal Transduction;7
+Cellular responses to stimuli;Chromatin organization;6
+Cell Cycle, Reproduction;Gene expression (Transcription);6
+Developmental Biology;Gene expression (Transcription), Signal Transduction;6
+Autophagy;Hemostasis;6
+DNA Repair;Metabolism of RNA;6
+Autophagy;Metabolism of proteins, Vesicle-mediated transport;6
+Immune System;Muscle contraction;6
+Autophagy;Neuronal System;6
+Sensory Perception;Signal Transduction;6
+Neuronal System;Transport of small molecules;6
+Extracellular matrix organization;Vesicle-mediated transport;6
+Metabolism, Sensory Perception;Vesicle-mediated transport;6
+Programmed Cell Death;Vesicle-mediated transport;6
+Cellular responses to stimuli;Extracellular matrix organization;5
+Autophagy;Gene expression (Transcription);5
+Cell-Cell communication;Hemostasis;5
+Gene expression (Transcription), Signal Transduction;Immune System;5
+Immune System;Immune System, Signal Transduction;5
+Hemostasis;Metabolism of proteins, Vesicle-mediated transport;5
+Extracellular matrix organization;Metabolism, Sensory Perception;5
+Metabolism of proteins;Metabolism, Sensory Perception;5
+Metabolism;Muscle contraction;5
+Immune System;Protein localization;5
+Immune System;Sensory Perception;5
+Immune System, Signal Transduction;Signal Transduction;5
+Cell Cycle;Chromatin organization;4
+Cell-Cell communication;Chromatin organization;4
+Developmental Biology;Metabolism, Sensory Perception;4
+Metabolism of proteins;Muscle contraction;4
+Cell Cycle;Neuronal System;4
+Metabolism of proteins, Vesicle-mediated transport;Neuronal System;4
+Muscle contraction;Neuronal System;4
+DNA Repair;Programmed Cell Death;4
+Muscle contraction;Sensory Perception;4
+Neuronal System;Sensory Perception;4
+Programmed Cell Death;Sensory Perception;4
+DNA Repair;DNA Replication;3
+Developmental Biology;Hemostasis, Signal Transduction;3
+Gene expression (Transcription);Hemostasis, Signal Transduction;3
+Autophagy;Metabolism;3
+Digestion and absorption;Metabolism;3
+Hemostasis, Signal Transduction;Metabolism;3
+Cell Cycle, Reproduction;Metabolism of proteins;3
+Hemostasis, Signal Transduction;Metabolism of proteins;3
+Gene expression (Transcription);Metabolism of proteins, Vesicle-mediated transport;3
+Cellular responses to stimuli;Metabolism, Sensory Perception;3
+Immune System;Metabolism, Sensory Perception;3
+Cell-Cell communication;Muscle contraction;3
+Cellular responses to stimuli;Muscle contraction;3
+Extracellular matrix organization;Muscle contraction;3
+Gene expression (Transcription);Muscle contraction;3
+Chromatin organization;Organelle biogenesis and maintenance;3
+Autophagy;Programmed Cell Death;3
+Cellular responses to stimuli;Protein localization;3
+Gene expression (Transcription);Protein localization;3
+Metabolism of proteins;Protein localization;3
+Metabolism, Sensory Perception;Sensory Perception;3
+Cell Cycle, Reproduction;Signal Transduction;3
+Protein localization;Signal Transduction;3
+Cell-Cell communication;Transport of small molecules;3
+Gene expression (Transcription), Signal Transduction;Transport of small molecules;3
+Metabolism of RNA;Vesicle-mediated transport;3
+Autophagy;Cell-Cell communication;2
+Cell-Cell communication;DNA Repair;2
+Chromatin organization;DNA Repair;2
+Cell-Cell communication;Gene expression (Transcription), Signal Transduction;2
+DNA Repair;Gene expression (Transcription), Signal Transduction;2
+Extracellular matrix organization;Gene expression (Transcription), Signal Transduction;2
+Cell Cycle, Reproduction;Immune System;2
+Cellular responses to stimuli;Immune System, Signal Transduction;2
+Chromatin organization;Metabolism;2
+DNA Repair;Metabolism;2
+Autophagy;Metabolism of RNA;2
+Chromatin organization;Metabolism of RNA;2
+Metabolism of proteins, Vesicle-mediated transport;Metabolism of RNA;2
+Metabolism;Metabolism of proteins, Vesicle-mediated transport;2
+Digestion and absorption;Metabolism, Sensory Perception;2
+Gene expression (Transcription);Metabolism, Sensory Perception;2
+Hemostasis;Metabolism, Sensory Perception;2
+Cell-Cell communication;Neuronal System;2
+Cellular responses to stimuli;Neuronal System, Signal Transduction;2
+Disease;Neuronal System, Signal Transduction;2
+Metabolism;Neuronal System, Signal Transduction;2
+Neuronal System;Neuronal System, Signal Transduction;2
+Metabolism of RNA;Organelle biogenesis and maintenance;2
+Autophagy;Protein localization;2
+Disease;Protein localization;2
+Gene expression (Transcription), Signal Transduction;Protein localization;2
+Developmental Biology;Reproduction;2
+Immune System;Reproduction;2
+Metabolism of proteins;Reproduction;2
+Metabolism, Sensory Perception;Signal Transduction;2
+Neuronal System, Signal Transduction;Signal Transduction;2
+Extracellular matrix organization;Transport of small molecules;2
+Neuronal System, Signal Transduction;Transport of small molecules;2
+Programmed Cell Death;Transport of small molecules;2
+Cell-Cell communication;Vesicle-mediated transport;2
+Autophagy;Cell Cycle, DNA Replication;1
+Cell Cycle, DNA Replication;Cell Cycle, Reproduction;1
+Cellular responses to stimuli;Circadian clock;1
+Autophagy;DNA Repair;1
+Autophagy;DNA Replication;1
+Cell Cycle, Reproduction;DNA Replication;1
+Developmental Biology;Digestion and absorption;1
+Digestion and absorption;Disease;1
+Circadian clock;Gene expression (Transcription);1
+Autophagy;Gene expression (Transcription), Signal Transduction;1
+Cell Cycle;Gene expression (Transcription), Signal Transduction;1
+Cell Cycle, DNA Replication;Gene expression (Transcription), Signal Transduction;1
+Cellular responses to stimuli;Gene expression (Transcription), Signal Transduction;1
+DNA Replication;Gene expression (Transcription), Signal Transduction;1
+Gene expression (Transcription), Signal Transduction;Hemostasis;1
+Cell-Cell communication;Hemostasis, Signal Transduction;1
+Cellular responses to stimuli;Hemostasis, Signal Transduction;1
+Extracellular matrix organization;Hemostasis, Signal Transduction;1
+Digestion and absorption;Immune System;1
+Gene expression (Transcription);Immune System, Signal Transduction;1
+Circadian clock;Metabolism;1
+Gene expression (Transcription), Signal Transduction;Metabolism;1
+Immune System, Signal Transduction;Metabolism;1
+Gene expression (Transcription), Signal Transduction;Metabolism of RNA;1
+Immune System, Signal Transduction;Metabolism of RNA;1
+Digestion and absorption;Metabolism of proteins;1
+Extracellular matrix organization;Metabolism of proteins, Vesicle-mediated transport;1
+Chromatin organization;Muscle contraction;1
+Hemostasis, Signal Transduction;Muscle contraction;1
+Extracellular matrix organization;Neuronal System;1
+Hemostasis, Signal Transduction;Neuronal System;1
+DNA Repair;Organelle biogenesis and maintenance;1
+Immune System, Signal Transduction;Organelle biogenesis and maintenance;1
+Cell Cycle, Reproduction;Programmed Cell Death;1
+Chromatin organization;Programmed Cell Death;1
+Extracellular matrix organization;Programmed Cell Death;1
+Gene expression (Transcription), Signal Transduction;Programmed Cell Death;1
+Hemostasis;Programmed Cell Death;1
+Hemostasis, Signal Transduction;Programmed Cell Death;1
+Neuronal System;Programmed Cell Death;1
+Cell Cycle;Protein localization;1
+Cell Cycle, DNA Replication;Protein localization;1
+Cell-Cell communication;Protein localization;1
+DNA Repair;Protein localization;1
+DNA Replication;Protein localization;1
+Developmental Biology;Protein localization;1
+Hemostasis;Protein localization;1
+Metabolism of RNA;Protein localization;1
+Programmed Cell Death;Protein localization;1
+Disease;Reproduction;1
+Extracellular matrix organization;Reproduction;1
+Gene expression (Transcription);Reproduction;1
+Metabolism;Reproduction;1
+Cellular responses to stimuli;Sensory Perception;1
+Gene expression (Transcription);Sensory Perception;1
+Hemostasis;Sensory Perception;1
+Hemostasis, Signal Transduction;Sensory Perception;1
+Metabolism of proteins;Sensory Perception;1
+Reproduction;Signal Transduction;1
+Autophagy;Transport of small molecules;1
+Cell Cycle;Transport of small molecules;1
+Cell Cycle, DNA Replication;Transport of small molecules;1
+DNA Repair;Transport of small molecules;1
+DNA Replication;Transport of small molecules;1
+Metabolism of RNA;Transport of small molecules;1
+Organelle biogenesis and maintenance;Transport of small molecules;1
+Protein localization;Transport of small molecules;1
+Sensory Perception;Transport of small molecules;1
+Cell Cycle, DNA Replication;Vesicle-mediated transport;1
+DNA Repair;Vesicle-mediated transport;1
+DNA Replication;Vesicle-mediated transport;1
+Gene expression (Transcription), Signal Transduction;Vesicle-mediated transport;1
+Protein localization;Vesicle-mediated transport;1
+Sensory Perception;Vesicle-mediated transport;1
+Autophagy;Cell Cycle, Reproduction;0
+Cell-Cell communication;Cell Cycle, Reproduction;0
+Autophagy;Chromatin organization;0
+Cell Cycle, DNA Replication;Chromatin organization;0
+Cell Cycle, Reproduction;Chromatin organization;0
+Autophagy;Circadian clock;0
+Cell Cycle;Circadian clock;0
+Cell Cycle, DNA Replication;Circadian clock;0
+Cell Cycle, Reproduction;Circadian clock;0
+Cell-Cell communication;Circadian clock;0
+Chromatin organization;Circadian clock;0
+Circadian clock;DNA Repair;0
+Digestion and absorption;DNA Repair;0
+Chromatin organization;DNA Replication;0
+Circadian clock;DNA Replication;0
+Digestion and absorption;DNA Replication;0
+Cell Cycle, Reproduction;Developmental Biology;0
+Circadian clock;Developmental Biology;0
+Autophagy;Digestion and absorption;0
+Cell Cycle;Digestion and absorption;0
+Cell Cycle, DNA Replication;Digestion and absorption;0
+Cell Cycle, Reproduction;Digestion and absorption;0
+Cell-Cell communication;Digestion and absorption;0
+Cellular responses to stimuli;Digestion and absorption;0
+Chromatin organization;Digestion and absorption;0
+Circadian clock;Digestion and absorption;0
+Circadian clock;Disease;0
+Autophagy;Extracellular matrix organization;0
+Cell Cycle;Extracellular matrix organization;0
+Cell Cycle, DNA Replication;Extracellular matrix organization;0
+Cell Cycle, Reproduction;Extracellular matrix organization;0
+Chromatin organization;Extracellular matrix organization;0
+Circadian clock;Extracellular matrix organization;0
+DNA Repair;Extracellular matrix organization;0
+DNA Replication;Extracellular matrix organization;0
+Digestion and absorption;Extracellular matrix organization;0
+Digestion and absorption;Gene expression (Transcription);0
+Cell Cycle, Reproduction;Gene expression (Transcription), Signal Transduction;0
+Chromatin organization;Gene expression (Transcription), Signal Transduction;0
+Circadian clock;Gene expression (Transcription), Signal Transduction;0
+Digestion and absorption;Gene expression (Transcription), Signal Transduction;0
+Cell Cycle, DNA Replication;Hemostasis;0
+Cell Cycle, Reproduction;Hemostasis;0
+Chromatin organization;Hemostasis;0
+Circadian clock;Hemostasis;0
+DNA Repair;Hemostasis;0
+DNA Replication;Hemostasis;0
+Digestion and absorption;Hemostasis;0
+Autophagy;Hemostasis, Signal Transduction;0
+Cell Cycle;Hemostasis, Signal Transduction;0
+Cell Cycle, DNA Replication;Hemostasis, Signal Transduction;0
+Cell Cycle, Reproduction;Hemostasis, Signal Transduction;0
+Chromatin organization;Hemostasis, Signal Transduction;0
+Circadian clock;Hemostasis, Signal Transduction;0
+DNA Repair;Hemostasis, Signal Transduction;0
+DNA Replication;Hemostasis, Signal Transduction;0
+Digestion and absorption;Hemostasis, Signal Transduction;0
+Gene expression (Transcription), Signal Transduction;Hemostasis, Signal Transduction;0
+Circadian clock;Immune System;0
+Autophagy;Immune System, Signal Transduction;0
+Cell Cycle;Immune System, Signal Transduction;0
+Cell Cycle, DNA Replication;Immune System, Signal Transduction;0
+Cell Cycle, Reproduction;Immune System, Signal Transduction;0
+Cell-Cell communication;Immune System, Signal Transduction;0
+Chromatin organization;Immune System, Signal Transduction;0
+Circadian clock;Immune System, Signal Transduction;0
+DNA Repair;Immune System, Signal Transduction;0
+DNA Replication;Immune System, Signal Transduction;0
+Developmental Biology;Immune System, Signal Transduction;0
+Digestion and absorption;Immune System, Signal Transduction;0
+Disease;Immune System, Signal Transduction;0
+Extracellular matrix organization;Immune System, Signal Transduction;0
+Gene expression (Transcription), Signal Transduction;Immune System, Signal Transduction;0
+Hemostasis;Immune System, Signal Transduction;0
+Hemostasis, Signal Transduction;Immune System, Signal Transduction;0
+Cell Cycle, Reproduction;Metabolism;0
+Cell Cycle, Reproduction;Metabolism of RNA;0
+Circadian clock;Metabolism of RNA;0
+Digestion and absorption;Metabolism of RNA;0
+Extracellular matrix organization;Metabolism of RNA;0
+Hemostasis;Metabolism of RNA;0
+Hemostasis, Signal Transduction;Metabolism of RNA;0
+Circadian clock;Metabolism of proteins;0
+Immune System, Signal Transduction;Metabolism of proteins;0
+Cell Cycle, DNA Replication;Metabolism of proteins, Vesicle-mediated transport;0
+Cell Cycle, Reproduction;Metabolism of proteins, Vesicle-mediated transport;0
+Cell-Cell communication;Metabolism of proteins, Vesicle-mediated transport;0
+Chromatin organization;Metabolism of proteins, Vesicle-mediated transport;0
+Circadian clock;Metabolism of proteins, Vesicle-mediated transport;0
+DNA Repair;Metabolism of proteins, Vesicle-mediated transport;0
+DNA Replication;Metabolism of proteins, Vesicle-mediated transport;0
+Digestion and absorption;Metabolism of proteins, Vesicle-mediated transport;0
+Gene expression (Transcription), Signal Transduction;Metabolism of proteins, Vesicle-mediated transport;0
+Hemostasis, Signal Transduction;Metabolism of proteins, Vesicle-mediated transport;0
+Immune System, Signal Transduction;Metabolism of proteins, Vesicle-mediated transport;0
+Autophagy;Metabolism, Sensory Perception;0
+Cell Cycle;Metabolism, Sensory Perception;0
+Cell Cycle, DNA Replication;Metabolism, Sensory Perception;0
+Cell Cycle, Reproduction;Metabolism, Sensory Perception;0
+Cell-Cell communication;Metabolism, Sensory Perception;0
+Chromatin organization;Metabolism, Sensory Perception;0
+Circadian clock;Metabolism, Sensory Perception;0
+DNA Repair;Metabolism, Sensory Perception;0
+DNA Replication;Metabolism, Sensory Perception;0
+Gene expression (Transcription), Signal Transduction;Metabolism, Sensory Perception;0
+Hemostasis, Signal Transduction;Metabolism, Sensory Perception;0
+Immune System, Signal Transduction;Metabolism, Sensory Perception;0
+Metabolism of RNA;Metabolism, Sensory Perception;0
+Metabolism of proteins, Vesicle-mediated transport;Metabolism, Sensory Perception;0
+Autophagy;Muscle contraction;0
+Cell Cycle;Muscle contraction;0
+Cell Cycle, DNA Replication;Muscle contraction;0
+Cell Cycle, Reproduction;Muscle contraction;0
+Circadian clock;Muscle contraction;0
+DNA Repair;Muscle contraction;0
+DNA Replication;Muscle contraction;0
+Digestion and absorption;Muscle contraction;0
+Gene expression (Transcription), Signal Transduction;Muscle contraction;0
+Immune System, Signal Transduction;Muscle contraction;0
+Metabolism of RNA;Muscle contraction;0
+Metabolism of proteins, Vesicle-mediated transport;Muscle contraction;0
+Metabolism, Sensory Perception;Muscle contraction;0
+Cell Cycle, DNA Replication;Neuronal System;0
+Cell Cycle, Reproduction;Neuronal System;0
+Chromatin organization;Neuronal System;0
+Circadian clock;Neuronal System;0
+DNA Repair;Neuronal System;0
+DNA Replication;Neuronal System;0
+Digestion and absorption;Neuronal System;0
+Gene expression (Transcription), Signal Transduction;Neuronal System;0
+Immune System, Signal Transduction;Neuronal System;0
+Metabolism of RNA;Neuronal System;0
+Metabolism, Sensory Perception;Neuronal System;0
+Autophagy;Neuronal System, Signal Transduction;0
+Cell Cycle;Neuronal System, Signal Transduction;0
+Cell Cycle, DNA Replication;Neuronal System, Signal Transduction;0
+Cell Cycle, Reproduction;Neuronal System, Signal Transduction;0
+Cell-Cell communication;Neuronal System, Signal Transduction;0
+Chromatin organization;Neuronal System, Signal Transduction;0
+Circadian clock;Neuronal System, Signal Transduction;0
+DNA Repair;Neuronal System, Signal Transduction;0
+DNA Replication;Neuronal System, Signal Transduction;0
+Developmental Biology;Neuronal System, Signal Transduction;0
+Digestion and absorption;Neuronal System, Signal Transduction;0
+Extracellular matrix organization;Neuronal System, Signal Transduction;0
+Gene expression (Transcription);Neuronal System, Signal Transduction;0
+Gene expression (Transcription), Signal Transduction;Neuronal System, Signal Transduction;0
+Hemostasis;Neuronal System, Signal Transduction;0
+Hemostasis, Signal Transduction;Neuronal System, Signal Transduction;0
+Immune System;Neuronal System, Signal Transduction;0
+Immune System, Signal Transduction;Neuronal System, Signal Transduction;0
+Metabolism of RNA;Neuronal System, Signal Transduction;0
+Metabolism of proteins;Neuronal System, Signal Transduction;0
+Metabolism of proteins, Vesicle-mediated transport;Neuronal System, Signal Transduction;0
+Metabolism, Sensory Perception;Neuronal System, Signal Transduction;0
+Muscle contraction;Neuronal System, Signal Transduction;0
+Cell Cycle, DNA Replication;Organelle biogenesis and maintenance;0
+Cell Cycle, Reproduction;Organelle biogenesis and maintenance;0
+Cell-Cell communication;Organelle biogenesis and maintenance;0
+Circadian clock;Organelle biogenesis and maintenance;0
+DNA Replication;Organelle biogenesis and maintenance;0
+Digestion and absorption;Organelle biogenesis and maintenance;0
+Extracellular matrix organization;Organelle biogenesis and maintenance;0
+Gene expression (Transcription), Signal Transduction;Organelle biogenesis and maintenance;0
+Hemostasis, Signal Transduction;Organelle biogenesis and maintenance;0
+Metabolism, Sensory Perception;Organelle biogenesis and maintenance;0
+Muscle contraction;Organelle biogenesis and maintenance;0
+Neuronal System, Signal Transduction;Organelle biogenesis and maintenance;0
+Circadian clock;Programmed Cell Death;0
+Digestion and absorption;Programmed Cell Death;0
+Immune System, Signal Transduction;Programmed Cell Death;0
+Metabolism of proteins, Vesicle-mediated transport;Programmed Cell Death;0
+Metabolism, Sensory Perception;Programmed Cell Death;0
+Muscle contraction;Programmed Cell Death;0
+Neuronal System, Signal Transduction;Programmed Cell Death;0
+Organelle biogenesis and maintenance;Programmed Cell Death;0
+Cell Cycle, Reproduction;Protein localization;0
+Chromatin organization;Protein localization;0
+Circadian clock;Protein localization;0
+Digestion and absorption;Protein localization;0
+Extracellular matrix organization;Protein localization;0
+Hemostasis, Signal Transduction;Protein localization;0
+Immune System, Signal Transduction;Protein localization;0
+Metabolism of proteins, Vesicle-mediated transport;Protein localization;0
+Metabolism, Sensory Perception;Protein localization;0
+Muscle contraction;Protein localization;0
+Neuronal System;Protein localization;0
+Neuronal System, Signal Transduction;Protein localization;0
+Organelle biogenesis and maintenance;Protein localization;0
+Autophagy;Reproduction;0
+Cell Cycle;Reproduction;0
+Cell Cycle, DNA Replication;Reproduction;0
+Cell Cycle, Reproduction;Reproduction;0
+Cell-Cell communication;Reproduction;0
+Cellular responses to stimuli;Reproduction;0
+Chromatin organization;Reproduction;0
+Circadian clock;Reproduction;0
+DNA Repair;Reproduction;0
+DNA Replication;Reproduction;0
+Digestion and absorption;Reproduction;0
+Gene expression (Transcription), Signal Transduction;Reproduction;0
+Hemostasis;Reproduction;0
+Hemostasis, Signal Transduction;Reproduction;0
+Immune System, Signal Transduction;Reproduction;0
+Metabolism of RNA;Reproduction;0
+Metabolism of proteins, Vesicle-mediated transport;Reproduction;0
+Metabolism, Sensory Perception;Reproduction;0
+Muscle contraction;Reproduction;0
+Neuronal System;Reproduction;0
+Neuronal System, Signal Transduction;Reproduction;0
+Organelle biogenesis and maintenance;Reproduction;0
+Programmed Cell Death;Reproduction;0
+Protein localization;Reproduction;0
+Autophagy;Sensory Perception;0
+Cell Cycle;Sensory Perception;0
+Cell Cycle, DNA Replication;Sensory Perception;0
+Cell Cycle, Reproduction;Sensory Perception;0
+Cell-Cell communication;Sensory Perception;0
+Chromatin organization;Sensory Perception;0
+Circadian clock;Sensory Perception;0
+DNA Repair;Sensory Perception;0
+DNA Replication;Sensory Perception;0
+Digestion and absorption;Sensory Perception;0
+Extracellular matrix organization;Sensory Perception;0
+Gene expression (Transcription), Signal Transduction;Sensory Perception;0
+Immune System, Signal Transduction;Sensory Perception;0
+Metabolism of RNA;Sensory Perception;0
+Metabolism of proteins, Vesicle-mediated transport;Sensory Perception;0
+Neuronal System, Signal Transduction;Sensory Perception;0
+Organelle biogenesis and maintenance;Sensory Perception;0
+Protein localization;Sensory Perception;0
+Reproduction;Sensory Perception;0
+Circadian clock;Signal Transduction;0
+Digestion and absorption;Signal Transduction;0
+Cell Cycle, Reproduction;Transport of small molecules;0
+Chromatin organization;Transport of small molecules;0
+Circadian clock;Transport of small molecules;0
+Digestion and absorption;Transport of small molecules;0
+Hemostasis, Signal Transduction;Transport of small molecules;0
+Immune System, Signal Transduction;Transport of small molecules;0
+Metabolism of proteins, Vesicle-mediated transport;Transport of small molecules;0
+Reproduction;Transport of small molecules;0
+Cell Cycle, Reproduction;Vesicle-mediated transport;0
+Chromatin organization;Vesicle-mediated transport;0
+Circadian clock;Vesicle-mediated transport;0
+Digestion and absorption;Vesicle-mediated transport;0
+Hemostasis, Signal Transduction;Vesicle-mediated transport;0
+Immune System, Signal Transduction;Vesicle-mediated transport;0
+Muscle contraction;Vesicle-mediated transport;0
+Neuronal System, Signal Transduction;Vesicle-mediated transport;0
+Reproduction;Vesicle-mediated transport;0

@@ -1,0 +1,94 @@
+kind: Template
+apiVersion: template.openshift.io/v1
+metadata:
+  name: ckgcontainer-template
+  annotations:
+    openshift.io/display-name: CKG Container Application
+    description: This template creates an OpenShift application for the CKG container.
+
+parameters:
+- name: APPLICATION_NAME
+  displayName: Application Name
+  description: Name for the application (should be unique in the project).
+  value: ckgcontainer
+  required: true
+- name: IMAGE
+  displayName: Docker Image
+  value: ghcr.io/driesheylen123/to_dsri/ckgcontainer:v1.0.0
+  required: true
+- name: STORAGE_SIZE
+  displayName: Storage Size
+  description: Size of the storage allocated to the application.
+  value: Gi
+  required: true 
+
+objects:
+- kind: "ImageStream"
+  apiVersion: image.openshift.io/v1
+  metadata:
+    name: ckgcontainer
+    labels:
+      app: macsbio_ckg
+  spec:
+    tags:
+    - name: v1.0.0
+      from:
+        kind: DockerImage
+        image: ghcr.io/driesheylen123/to_dsri/ckgcontainer:0.0.1  # Corrected tag
+    lookupPolicy:
+      local: false
+
+- kind: "DeploymentConfig"
+  apiVersion: apps.openshift.io/v1
+  metadata:
+    name: ckgcontainer
+    labels:
+      app: macsbio_ckg
+  spec:
+    replicas: 1
+    selector:
+      app: macsbio_ckg
+    template:
+      metadata:
+        labels:
+          app: macsbio_ckg
+      spec:
+        containers:
+        - name: ckgcontainer
+          image: ghcr.io/driesheylen123/to_dsri/ckgcontainer:v1.0.0
+          ports:
+          - containerPort: 8888
+          imagePullPolicy: Always
+
+- kind: "Service"
+  apiVersion: v1
+  metadata:
+    name: ckgcontainer
+    labels:
+      app: macsbio_ckg
+  spec:
+    ports:
+    - name: 8888-tcp
+      protocol: TCP
+      port: 8888
+      targetPort: 8888
+    selector:
+      app: macsbio_ckg
+    type: ClusterIP
+
+- kind: "Route"
+  apiVersion: v1
+  metadata:
+    name: ckgcontainer
+    labels:
+      app: macsbio_ckg
+  spec:
+    to:
+      kind: Service
+      name: ckgcontainer
+      weight: 100
+    port:
+      targetPort: 8888-tcp
+    tls:
+      termination: edge
+      insecureEdgeTerminationPolicy: Redirect

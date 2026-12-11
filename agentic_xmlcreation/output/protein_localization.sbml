@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2" level="2" version="1">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="ACAA1" name="ACAA1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ACOX1" name="ACOX1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CAT" name="CAT" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HMGCL" name="HMGCL" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PECR" name="PECR" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCP2" name="SCP2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UBA52" name="UBA52" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UBE2D2" name="UBE2D2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="AGXT" name="AGXT" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EPHX2" name="EPHX2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HAO1" name="HAO1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NOS2" name="NOS2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NUDT7" name="NUDT7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="USP9X" name="USP9X" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ZFAND6" name="ZFAND6" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="ACAA1_to_ACOX1" name="ACAA1 COMPILED_INTERACTS_WITH ACOX1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACAA1_to_CAT" name="ACAA1 CURATED_INTERACTS_WITH CAT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACAA1_to_HMGCL" name="ACAA1 COMPILED_INTERACTS_WITH HMGCL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACAA1_to_PECR" name="ACAA1 COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACAA1_to_SCP2" name="ACAA1 COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACAA1_to_UBA52" name="ACAA1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACAA1_to_UBE2D2" name="ACAA1 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACAA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_AGXT" name="ACOX1 COMPILED_INTERACTS_WITH AGXT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_CAT" name="ACOX1 CURATED_INTERACTS_WITH CAT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_EPHX2" name="ACOX1 COMPILED_INTERACTS_WITH EPHX2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_HAO1" name="ACOX1 COMPILED_INTERACTS_WITH HAO1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_HMGCL" name="ACOX1 COMPILED_INTERACTS_WITH HMGCL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_NOS2" name="ACOX1 COMPILED_INTERACTS_WITH NOS2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_NUDT7" name="ACOX1 COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_PECR" name="ACOX1 COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_SCP2" name="ACOX1 COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_UBA52" name="ACOX1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACOX1_to_UBE2D2" name="ACOX1 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACOX1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_CAT" name="AGXT COMPILED_INTERACTS_WITH CAT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_EPHX2" name="AGXT COMPILED_INTERACTS_WITH EPHX2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_HAO1" name="AGXT COMPILED_INTERACTS_WITH HAO1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_HMGCL" name="AGXT COMPILED_INTERACTS_WITH HMGCL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_NOS2" name="AGXT COMPILED_INTERACTS_WITH NOS2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_NUDT7" name="AGXT COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_PECR" name="AGXT COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_SCP2" name="AGXT COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_UBA52" name="AGXT COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="AGXT_to_UBE2D2" name="AGXT COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="AGXT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_EPHX2" name="CAT CURATED_INTERACTS_WITH EPHX2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_HAO1" name="CAT COMPILED_INTERACTS_WITH HAO1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_HMGCL" name="CAT CURATED_INTERACTS_WITH HMGCL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_NOS2" name="CAT COMPILED_INTERACTS_WITH NOS2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_NUDT7" name="CAT COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_PECR" name="CAT CURATED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_SCP2" name="CAT CURATED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_UBA52" name="CAT COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CAT_to_UBE2D2" name="CAT COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CAT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_HAO1" name="EPHX2 COMPILED_INTERACTS_WITH HAO1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_HMGCL" name="EPHX2 COMPILED_INTERACTS_WITH HMGCL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_NOS2" name="EPHX2 COMPILED_INTERACTS_WITH NOS2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_NUDT7" name="EPHX2 COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_PECR" name="EPHX2 COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_SCP2" name="EPHX2 COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_UBA52" name="EPHX2 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPHX2_to_UBE2D2" name="EPHX2 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPHX2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_HMGCL" name="HAO1 COMPILED_INTERACTS_WITH HMGCL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_NOS2" name="HAO1 COMPILED_INTERACTS_WITH NOS2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_NUDT7" name="HAO1 COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_PECR" name="HAO1 COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_SCP2" name="HAO1 COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_UBA52" name="HAO1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAO1_to_UBE2D2" name="HAO1 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HMGCL_to_NOS2" name="HMGCL COMPILED_INTERACTS_WITH NOS2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HMGCL_to_NUDT7" name="HMGCL COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HMGCL_to_PECR" name="HMGCL COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HMGCL_to_SCP2" name="HMGCL COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HMGCL_to_UBA52" name="HMGCL COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HMGCL_to_UBE2D2" name="HMGCL COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HMGCL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NOS2_to_NUDT7" name="NOS2 COMPILED_INTERACTS_WITH NUDT7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NOS2_to_PECR" name="NOS2 COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NOS2_to_SCP2" name="NOS2 COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NOS2_to_UBA52" name="NOS2 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NOS2_to_UBE2D2" name="NOS2 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NOS2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NUDT7_to_PECR" name="NUDT7 COMPILED_INTERACTS_WITH PECR" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NUDT7_to_SCP2" name="NUDT7 COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NUDT7_to_UBA52" name="NUDT7 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NUDT7_to_UBE2D2" name="NUDT7 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NUDT7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PECR_to_SCP2" name="PECR COMPILED_INTERACTS_WITH SCP2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PECR_to_UBA52" name="PECR COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PECR_to_UBE2D2" name="PECR COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PECR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SCP2_to_UBA52" name="SCP2 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SCP2_to_UBE2D2" name="SCP2 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SCP2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UBA52_to_UBE2D2" name="UBA52 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UBA52_to_USP9X" name="UBA52 COMPILED_INTERACTS_WITH USP9X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="USP9X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UBA52_to_ZFAND6" name="UBA52 COMPILED_INTERACTS_WITH ZFAND6" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZFAND6" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UBE2D2_to_USP9X" name="UBE2D2 COMPILED_INTERACTS_WITH USP9X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="USP9X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UBE2D2_to_ZFAND6" name="UBE2D2 COMPILED_INTERACTS_WITH ZFAND6" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZFAND6" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="USP9X_to_ZFAND6" name="USP9X COMPILED_INTERACTS_WITH ZFAND6" reversible="false">
+        <listOfReactants>
+          <speciesReference species="USP9X" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZFAND6" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

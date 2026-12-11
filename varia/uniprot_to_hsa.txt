@@ -1,0 +1,1 @@
+UniprotID	HSA_PathwayID

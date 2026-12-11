@@ -1,0 +1,2394 @@
+Pathway ID (2394/5948 proteins get mapped in reactome);Pathway Name;Entities Found;Total Entities;Coverage (%)
+R-HSA-194313;VEGF ligand-receptor interactions;8;8;100
+R-HSA-5638303;Inhibition of Signaling by Overexpressed EGFR;8;8;100
+R-HSA-5638302;Signaling by Overexpressed Wild-Type EGFR in Cancer;8;8;100
+R-HSA-195399;VEGF binds to VEGFR leading to receptor dimerization;8;8;100
+R-HSA-212718;EGFR interacts with phospholipase C-gamma;9;9;100
+R-HSA-1475029;Reversible hydration of carbon dioxide;12;12;100
+R-HSA-3656532;TGFBR1 KD Mutants in Cancer;6;6;100
+R-HSA-75157;FasL/ CD95L signaling;5;5;100
+R-HSA-9960519;CASP4-mediated substrate cleavage;5;5;100
+R-HSA-3304356;SMAD2/3 Phosphorylation Motif Mutants in Cancer;6;6;100
+R-HSA-194306;Neurophilin interactions with VEGF and VEGFR;4;4;100
+R-HSA-9014843;Interleukin-33 signaling;4;4;100
+R-HSA-140834;Extrinsic Pathway of Fibrin Clot Formation;5;5;100
+R-HSA-9657689;Defective SERPING1 causes hereditary angioedema;3;3;100
+R-HSA-1251932;PLCG1 events in ERBB2 signaling;4;4;100
+R-HSA-9026527;Activated NTRK2 signals through PLCG1;4;4;100
+R-HSA-9851151;MDK and PTN in ALK signaling;4;4;100
+R-HSA-9734091;Drug-mediated inhibition of MET activation;2;2;100
+R-HSA-3642279;TGFBR2 MSI Frameshift Mutants in Cancer;2;2;100
+R-HSA-3642278;Loss of Function of TGFBR2 in Cancer;3;3;100
+R-HSA-3645790;TGFBR2 Kinase Domain Mutants in Cancer;3;3;100
+R-HSA-9657688;Defective factor XII causes hereditary angioedema;3;3;100
+R-HSA-110381;Resolution of AP sites via the single-nucleotide replacement pathway;4;4;100
+R-HSA-9034793;Activated NTRK3 signals through PLCG1;3;3;100
+R-HSA-166020;Transfer of LPS from LBP carrier to CD14;2;2;100
+R-HSA-9656249;Defective Base Excision Repair Associated with OGG1;2;2;100
+R-HSA-73930;Abasic sugar-phosphate removal via the single-nucleotide replacement pathway;2;2;100
+R-HSA-9717316;alectinib-resistant ALK mutants;1;1;100
+R-HSA-9702620;quizartinib-resistant FLT3 mutants;1;1;100
+R-HSA-9702581;crenolanib-resistant FLT3 mutants;1;1;100
+R-HSA-9717301;NVP-TAE684-resistant ALK mutants;1;1;100
+R-HSA-9673218;Defective F9 secretion;1;1;100
+R-HSA-9702569;KW2449-resistant FLT3 mutants;1;1;100
+R-HSA-5602410;TLR3 deficiency - HSE;1;1;100
+R-HSA-9669936;Sorafenib-resistant KIT mutants;1;1;100
+R-HSA-9616333;Defective Base Excision Repair Associated with NTHL1;1;1;100
+R-HSA-9669924;Masitinib-resistant KIT mutants;1;1;100
+R-HSA-9702605;pexidartinib-resistant FLT3 mutants;1;1;100
+R-HSA-9702509;FLT3 mutants bind TKIs;1;1;100
+R-HSA-9674415;Drug resistance of PDGFR mutants;1;1;100
+R-HSA-9702632;sunitinib-resistant FLT3 mutants;1;1;100
+R-HSA-5687868;Defective SFTPA2 causes IPF;1;1;100
+R-HSA-9674403;Regorafenib-resistant PDGFR mutants;1;1;100
+R-HSA-9669917;Imatinib-resistant KIT mutants;1;1;100
+R-HSA-9674404;Sorafenib-resistant PDGFR mutants;1;1;100
+R-HSA-9669934;Sunitinib-resistant KIT mutants;1;1;100
+R-HSA-9656255;Defective OGG1 Substrate Binding;1;1;100
+R-HSA-9703009;tamatinib-resistant FLT3 mutants;1;1;100
+R-HSA-9669937;Drug resistance of KIT mutants;1;1;100
+R-HSA-9630221;Defective NTHL1 substrate processing;1;1;100
+R-HSA-9702506;Drug resistance of FLT3 mutants;1;1;100
+R-HSA-9630222;Defective NTHL1 substrate binding;1;1;100
+R-HSA-9700649;Drug resistance of ALK mutants;1;1;100
+R-HSA-9702998;linifanib-resistant FLT3 mutants;1;1;100
+R-HSA-9723905;Loss of function of TP53 in cancer due to loss of tetramerization ability;1;1;100
+R-HSA-9657050;Defective OGG1 Localization;1;1;100
+R-HSA-9717264;ASP-3026-resistant ALK mutants;1;1;100
+R-HSA-9669921;KIT mutants bind TKIs;1;1;100
+R-HSA-9702577;semaxanib-resistant FLT3 mutants;1;1;100
+R-HSA-9702636;tandutinib-resistant FLT3 mutants;1;1;100
+R-HSA-9669929;Regorafenib-resistant KIT mutants;1;1;100
+R-HSA-9717323;ceritinib-resistant ALK mutants;1;1;100
+R-HSA-9717326;crizotinib-resistant ALK mutants;1;1;100
+R-HSA-9674396;Imatinib-resistant PDGFR mutants;1;1;100
+R-HSA-9674428;PDGFR mutants bind TKIs;1;1;100
+R-HSA-9702614;ponatinib-resistant FLT3 mutants;1;1;100
+R-HSA-9717329;lorlatinib-resistant ALK mutants;1;1;100
+R-HSA-9702624;sorafenib-resistant FLT3 mutants;1;1;100
+R-HSA-9723907;Loss of Function of TP53 in Cancer;1;1;100
+R-HSA-9702600;midostaurin-resistant FLT3 mutants;1;1;100
+R-HSA-9702590;gilteritinib-resistant FLT3 mutants;1;1;100
+R-HSA-9702596;lestaurtinib-resistant FLT3 mutants;1;1;100
+R-HSA-9669914;Dasatinib-resistant KIT mutants;1;1;100
+R-HSA-9717319;brigatinib-resistant ALK mutants;1;1;100
+R-HSA-9669926;Nilotinib-resistant KIT mutants;1;1;100
+R-HSA-9674401;Sunitinib-resistant PDGFR mutants;1;1;100
+R-HSA-1307965;betaKlotho-mediated ligand binding;3;3;100
+R-HSA-9026357;NTF4 activates NTRK2 (TRKB) signaling;2;2;100
+R-HSA-9034013;NTF3 activates NTRK3 signaling;2;2;100
+R-HSA-5655799;Defective SLC40A1 causes hemochromatosis 4 (HFE4) (duodenum);2;2;100
+R-HSA-9025046;NTF3 activates NTRK2 (TRKB) signaling;2;2;100
+R-HSA-9024909;BDNF activates NTRK2 (TRKB) signaling;2;2;100
+R-HSA-5683177;Defective ABCC8 can cause hypo- and hyper-glycemias;2;2;100
+R-HSA-9656256;Defective OGG1 Substrate Processing;1;1;100
+R-HSA-4043911;Defective PMM2 causes PMM2-CDG;1;1;100
+R-HSA-6809583;Retinoid metabolism disease events;1;1;100
+R-HSA-3359454;Defective TCN2 causes TCN2 deficiency;1;1;100
+R-HSA-3359457;Defective CBLIF causes IFD;1;1;100
+R-HSA-3371598;Defective BTD causes biotidinase deficiency;1;1;100
+R-HSA-5657655;MGMT-mediated DNA damage reversal;1;1;100
+R-HSA-4043916;Defective MPI causes MPI-CDG;1;1;100
+R-HSA-9931929;Defective GALM causes GALAC4;1;1;100
+R-HSA-2023837;Signaling by FGFR2 amplification mutants;2;2;100
+R-HSA-204626;Hypusine synthesis from eIF5A-lysine;4;4;100
+R-HSA-888568;GABA synthesis;2;2;100
+R-HSA-3359471;Defective MMAB causes MMA, cblB type;1;1;100
+R-HSA-2206292;MPS VII - Sly syndrome (Hyaluronan metabolism);1;1;100
+R-HSA-5619096;Defective SLC5A5 causes thyroid dyshormonogenesis 1 (TDH1);1;1;100
+R-HSA-5674404;PTEN Loss of Function in Cancer;1;1;100
+R-HSA-5619073;Defective GCK causes maturity-onset diabetes of the young 2 (MODY2);1;1;100
+R-HSA-1839128;FGFR4 mutant receptor activation;1;1;100
+R-HSA-9734195;Defective APRT disrupts adenine salvage;1;1;100
+R-HSA-2206280;MPS IX - Natowicz syndrome (Hyaluronan metabolism);1;1;100
+R-HSA-8853333;Signaling by FGFR2 fusions;1;1;100
+R-HSA-9953111;MPS IV - Morquio syndrome B (CS/DS degradation);1;1;100
+R-HSA-4793953;Defective B4GALT1 causes CDG-2d;1;1;100
+R-HSA-5579022;Defective GGT1 causes GLUTH;1;1;100
+R-HSA-9669935;Signaling by juxtamembrane domain KIT mutants;1;1;100
+R-HSA-9953080;MPS VII - Sly syndrome (CS/DS degradation);1;1;100
+R-HSA-5578995;Defective TPMT causes TPMT deficiency;1;1;100
+R-HSA-9669933;Signaling by kinase domain mutants of KIT;1;1;100
+R-HSA-9680187;Signaling by extracellular domain mutants of KIT;1;1;100
+R-HSA-9914355;Isovaleric acidemia;1;1;100
+R-HSA-6791462;TALDO1 deficiency: failed conversion of  Fru(6)P, E4P to SH7P, GA3P;1;1;100
+R-HSA-9916720;Mitochondrial short-chain enoyl-CoA hydratase deficiency 1;1;1;100
+R-HSA-4793952;Defective MGAT2 causes CDG-2a;1;1;100
+R-HSA-5619050;Defective SLC4A1 causes hereditary spherocytosis type 4 (HSP4),  distal renal tubular acidosis (dRTA) and dRTA with hemolytic anemia (dRTA-HA);1;1;100
+R-HSA-6791055;TALDO1 deficiency: failed conversion of SH7P, GA3P to Fru(6)P, E4P;1;1;100
+R-HSA-5657562;Essential fructosuria;1;1;100
+R-HSA-5619097;Defective SLC34A3 causes Hereditary hypophosphatemic rickets with hypercalciuria (HHRH);1;1;100
+R-HSA-9953038;MPS I - Hurler syndrome (CS/DS degradation);1;1;100
+R-HSA-2206308;MPS IV - Morquio syndrome B (Keratin metabolism);1;1;100
+R-HSA-2395516;Electron transport from NADPH to Ferredoxin;3;3;100
+R-HSA-203754;NOSIP mediated eNOS trafficking;2;2;100
+R-HSA-9035968;Defective GGT1 in aflatoxin detoxification causes GLUTH;1;1;100
+R-HSA-5578997;Defective AHCY causes HMAHCHD;1;1;100
+R-HSA-2206302;MPS I - Hurler syndrome (HS-GAG degradation);1;1;100
+R-HSA-5619104;Defective SLC12A1 causes Bartter syndrome 1 (BS1);1;1;100
+R-HSA-9953078;MPS II - Hunter syndrome (CS/DS degradation);1;1;100
+R-HSA-5578998;Defective OPLAH causes OPLAHD;1;1;100
+R-HSA-5662853;Essential pentosuria;1;1;100
+R-HSA-9734735;Defective ADA disrupts (deoxy)adenosine deamination;1;1;100
+R-HSA-5690338;Defective ABCC6 causes PXE;1;1;100
+R-HSA-2206296;MPS II - Hunter syndrome (HS-GAG degradation);1;1;100
+R-HSA-5619070;Defective SLC16A1 causes symptomatic deficiency in lactate transport (SDLT);2;2;100
+R-HSA-1237112;Methionine salvage pathway;6;6;100
+R-HSA-5579004;Defective CYP26C1 causes FFDD4;1;1;100
+R-HSA-9673163;Oleoyl-phe metabolism;1;1;100
+R-HSA-4085011;Defective GNE causes sialuria, NK and IBM2;1;1;100
+R-HSA-5579010;Defective CYP24A1 causes HCAI;1;1;100
+R-HSA-5579007;Defective ACY1 causes encephalopathy;1;1;100
+R-HSA-2206307;MPS IIIA - Sanfilippo syndrome A;1;1;100
+R-HSA-1614603;Cysteine formation from homocysteine;2;2;100
+R-HSA-2206285;MPS VI - Maroteaux-Lamy syndrome;1;1;100
+R-HSA-9953097;MPS IX - Natowicz syndrome (CS/DS degradation);1;1;100
+R-HSA-9735763;Defective PNP disrupts phosphorolysis of (deoxy)guanosine and (deoxy)inosine;1;1;100
+R-HSA-9735786;Nucleotide catabolism defects;1;1;100
+R-HSA-5652227;Fructose biosynthesis;2;2;100
+R-HSA-5263617;Metabolism of ingested MeSeO2H into MeSeH;1;1;100
+R-HSA-5619108;Defective SLC27A4 causes ichthyosis prematurity syndrome (IPS);1;1;100
+R-HSA-211957;Aromatic amines can be N-hydroxylated or N-dealkylated by CYP1A2;1;1;100
+R-HSA-8941413;Events associated with phagocytolytic activity of PMN cells;2;2;100
+R-HSA-5676594;TNF receptor superfamily (TNFSF) members mediating non-canonical NF-kB pathway;15;17;88,24
+R-HSA-3595174;Defective CHST14 causes EDS, musculocontractural type;7;8;87,5
+R-HSA-3595172;Defective CHST3 causes SEDCJD;7;8;87,5
+R-HSA-3595177;Defective CHSY1 causes TPBS;7;8;87,5
+R-HSA-3656534;Loss of Function of TGFBR1 in Cancer;6;7;85,71
+R-HSA-174577;Activation of C3 and C5;6;7;85,71
+R-HSA-3304349;Loss of Function of SMAD2/3 in Cancer;6;7;85,71
+R-HSA-210990;PECAM1 interactions;10;12;83,33
+R-HSA-9673221;Defective F9 activation;5;6;83,33
+R-HSA-6806942;MET Receptor Activation;5;6;83,33
+R-HSA-9927418;Developmental Lineage of Mammary Gland Luminal Epithelial Cells;20;24;83,33
+R-HSA-3000471;Scavenging by Class B Receptors;5;6;83,33
+R-HSA-2022377;Metabolism of Angiotensinogen to Angiotensins;14;17;82,35
+R-HSA-190377;FGFR2b ligand binding and activation;9;11;81,82
+R-HSA-3560783;Defective B4GALT7 causes EDS, progeroid type;16;20;80
+R-HSA-4420332;Defective B3GALT6 causes EDSP2 and SEMDJL1;16;20;80
+R-HSA-3560801;Defective B3GAT3 causes JDSSDHD;16;20;80
+R-HSA-159782;Removal of aminoterminal propeptides from gamma-carboxylated proteins;8;10;80
+R-HSA-8875513;MET interacts with TNS proteins;4;5;80
+R-HSA-9960525;CASP5-mediated substrate cleavage;4;5;80
+R-HSA-8865999;MET activates PTPN11;4;5;80
+R-HSA-9927432;Developmental Lineage of Mammary Gland Myoepithelial Cells;16;20;80
+R-HSA-173736;Alternative complement activation;4;5;80
+R-HSA-9927353;Co-inhibition by BTLA;4;5;80
+R-HSA-9673768;Signaling by membrane-tethered fusions of PDGFRA or PDGFRB;4;5;80
+R-HSA-8964026;Chylomicron clearance;4;5;80
+R-HSA-449836;Other interleukin signaling;19;24;79,17
+R-HSA-3000480;Scavenging by Class A Receptors;15;19;78,95
+R-HSA-140837;Intrinsic Pathway of Fibrin Clot Formation;18;23;78,26
+R-HSA-159763;Transport of gamma-carboxylated protein precursors from the endoplasmic reticulum to the Golgi apparatus;7;9;77,78
+R-HSA-9012546;Interleukin-18 signaling;7;9;77,78
+R-HSA-448706;Interleukin-1 processing;7;9;77,78
+R-HSA-9927426;Developmental Lineage of Mammary Gland Alveolar Cells;14;18;77,78
+R-HSA-140877;Formation of Fibrin Clot (Clotting Cascade);30;39;76,92
+R-HSA-933543;NF-kB activation through FADD/RIP-1 pathway mediated by caspase-8 and -10;10;13;76,92
+R-HSA-75205;Dissolution of Fibrin Clot;10;13;76,92
+R-HSA-180292;GAB1 signalosome;13;17;76,47
+R-HSA-8847993;ERBB2 Activates PTK6 Signaling;12;16;75
+R-HSA-9700645;ALK mutants bind TKIs;9;12;75
+R-HSA-264870;Caspase-mediated cleavage of cytoskeletal proteins;9;12;75
+R-HSA-75158;TRAIL  signaling;6;8;75
+R-HSA-9823587;Defects of platelet adhesion to exposed collagen;6;8;75
+R-HSA-3304351;Signaling by TGF-beta Receptor Complex in Cancer;6;8;75
+R-HSA-3656244;Defective B4GALT1 causes B4GALT1-CDG (CDG-2d);6;8;75
+R-HSA-9665251;Resistance of ERBB2 KD mutants to lapatinib;3;4;75
+R-HSA-9665230;Drug resistance in ERBB2 KD mutants;3;4;75
+R-HSA-9665244;Resistance of ERBB2 KD mutants to sapitinib;3;4;75
+R-HSA-9845619;Enhanced cleavage of VWF variant by ADAMTS13;3;4;75
+R-HSA-8985801;Regulation of cortical dendrite branching;3;4;75
+R-HSA-9665249;Resistance of ERBB2 KD mutants to afatinib;3;4;75
+R-HSA-3656535;TGFBR1 LBD Mutants in Cancer;3;4;75
+R-HSA-9665737;Drug resistance in ERBB2 TMD/JMD mutants;3;4;75
+R-HSA-2473224;Antagonism of Activin by Follistatin;3;4;75
+R-HSA-9652282;Drug-mediated inhibition of ERBB2 signaling;3;4;75
+R-HSA-9665246;Resistance of ERBB2 KD mutants to neratinib;3;4;75
+R-HSA-9665233;Resistance of ERBB2 KD mutants to trastuzumab;3;4;75
+R-HSA-9665250;Resistance of ERBB2 KD mutants to AEE788;3;4;75
+R-HSA-9665245;Resistance of ERBB2 KD mutants to tesevatinib;3;4;75
+R-HSA-9665247;Resistance of ERBB2 KD mutants to osimertinib;3;4;75
+R-HSA-9845621;Defective VWF cleavage by ADAMTS13 variant;3;4;75
+R-HSA-75108;Activation, myristolyation of BID and translocation to mitochondria;3;4;75
+R-HSA-6803211;TP53 Regulates Transcription of Death Receptors and Ligands;9;12;75
+R-HSA-211163;AKT-mediated inactivation of FOXO1A;3;4;75
+R-HSA-69895;Transcriptional  activation of  cell cycle inhibitor p21 ;3;4;75
+R-HSA-69560;Transcriptional activation of p53 responsive genes  ;3;4;75
+R-HSA-8985586;SLIT2:ROBO1 increases RHOA activity;3;4;75
+R-HSA-5579026;Defective CYP11A1 causes AICSR;3;4;75
+R-HSA-3000497;Scavenging by Class H Receptors;3;4;75
+R-HSA-9735804;Diseases of nucleotide metabolism;3;4;75
+R-HSA-209905;Catecholamine biosynthesis;3;4;75
+R-HSA-190241;FGFR2 ligand binding and activation;17;23;73,91
+R-HSA-5669034;TNFs bind their physiological receptors;22;30;73,33
+R-HSA-180336;SHC1 events in EGFR signaling;11;15;73,33
+R-HSA-6783783;Interleukin-10 signaling;33;45;73,33
+R-HSA-140875;Common Pathway of Fibrin Clot Formation;16;22;72,73
+R-HSA-69416;Dimerization of procaspase-8;8;11;72,73
+R-HSA-3371378;Regulation by c-FLIP;8;11;72,73
+R-HSA-159854;Gamma-carboxylation, transport, and amino-terminal cleavage of proteins;8;11;72,73
+R-HSA-9924644;Developmental Lineages of the Mammary Gland;29;40;72,5
+R-HSA-6783589;Interleukin-6 family signaling;20;28;71,43
+R-HSA-179812;GRB2 events in EGFR signaling;10;14;71,43
+R-HSA-190375;FGFR2c ligand binding and activation;10;14;71,43
+R-HSA-190322;FGFR4 ligand binding and activation;10;14;71,43
+R-HSA-9845620;Enhanced binding of GP1BA variant to VWF multimer:collagen ;5;7;71,43
+R-HSA-9846298;Defective binding of VWF variant to GPIb:IX:V;5;7;71,43
+R-HSA-111464;SMAC(DIABLO)-mediated dissociation of IAP:caspase complexes ;5;7;71,43
+R-HSA-111463;SMAC (DIABLO) binds to IAPs ;5;7;71,43
+R-HSA-9014826;Interleukin-36 pathway;5;7;71,43
+R-HSA-8941855;RUNX3 regulates CDKN1A transcription;5;7;71,43
+R-HSA-5649702;APEX1-Independent Resolution of AP Sites via the Single Nucleotide Replacement Pathway;5;7;71,43
+R-HSA-6788467;IL-6-type cytokine receptor ligand interactions;12;17;70,59
+R-HSA-428542;Regulation of commissural axon pathfinding by SLIT and ROBO;7;10;70
+R-HSA-159740;Gamma-carboxylation of protein precursors;7;10;70
+R-HSA-8963901;Chylomicron remodeling;7;10;70
+R-HSA-2024096;HS-GAG degradation;14;20;70
+R-HSA-9665686;Signaling by ERBB2 TMD/JMD mutants;18;26;69,23
+R-HSA-8866910;TFAP2 (AP-2) family regulates transcription of growth factors and their receptors;9;13;69,23
+R-HSA-9651496;Defects of contact activation system (CAS) and kallikrein/kinin system (KKS);11;16;68,75
+R-HSA-1963640;GRB2 events in ERBB2 signaling;13;19;68,42
+R-HSA-2033519;Activated point mutants of FGFR2;13;19;68,42
+R-HSA-9671793;Diseases of hemostasis;13;19;68,42
+R-HSA-6785631;ERBB2 Regulates Cell Motility;12;18;66,67
+R-HSA-5218900;CASP8 activity is inhibited;8;12;66,67
+R-HSA-1963642;PI3K events in ERBB2 signaling;12;18;66,67
+R-HSA-9020558;Interleukin-2 signaling;8;12;66,67
+R-HSA-2562578;TRIF-mediated programmed cell death;6;9;66,67
+R-HSA-9013957;TLR3-mediated TICAM1-dependent programmed cell death;4;6;66,67
+R-HSA-9706374;FLT3 signaling through SRC family kinases;4;6;66,67
+R-HSA-205025;NADE modulates death signalling;4;6;66,67
+R-HSA-9603505;NTRK3 as a dependence receptor;2;3;66,67
+R-HSA-3304347;Loss of Function of SMAD4 in Cancer;2;3;66,67
+R-HSA-5602636;IKBKB deficiency causes SCID;2;3;66,67
+R-HSA-5603027;IKBKG deficiency causes anhidrotic ectodermal dysplasia with immunodeficiency (EDA-ID) (via TLR);2;3;66,67
+R-HSA-9793242;SUMOylation of nuclear envelope proteins;2;3;66,67
+R-HSA-3315487;SMAD2/3 MH2 Domain Mutants in Cancer;2;3;66,67
+R-HSA-5602571;TRAF3 deficiency - HSE;2;3;66,67
+R-HSA-3311021;SMAD4 MH2 Domain Mutants in Cancer;2;3;66,67
+R-HSA-9839397;TGFBR3 regulates FGF2 signaling;2;3;66,67
+R-HSA-9845622;Defective VWF binding to collagen type I ;2;3;66,67
+R-HSA-9668250;Defective factor IX causes hemophilia B;6;9;66,67
+R-HSA-111459;Activation of caspases through apoptosome-mediated cleavage;4;6;66,67
+R-HSA-9662834;CD163 mediating an anti-inflammatory response;6;9;66,67
+R-HSA-8857538;PTK6 promotes HIF1A stabilization;4;6;66,67
+R-HSA-3359462;Defective AMN causes MGA1;2;3;66,67
+R-HSA-9649913;RAS GTPase cycle mutants;2;3;66,67
+R-HSA-9673202;Defective F9 variant does not activate FX;2;3;66,67
+R-HSA-9672383;Defective factor IX causes thrombophilia;2;3;66,67
+R-HSA-3359463;Defective CUBN causes MGA1;2;3;66,67
+R-HSA-9753510;Signaling by RAS GAP mutants;2;3;66,67
+R-HSA-9753512;Signaling by RAS GTPase mutants;2;3;66,67
+R-HSA-9918449;Defective visual phototransduction due to STRA6 loss of function;2;3;66,67
+R-HSA-9672396;Defective cofactor function of FVIIIa variant;2;3;66,67
+R-HSA-9672391;Defective F8 cleavage by thrombin;2;3;66,67
+R-HSA-1912399;Pre-NOTCH Processing in the Endoplasmic Reticulum;4;6;66,67
+R-HSA-8964041;LDL remodeling;4;6;66,67
+R-HSA-9938206;Developmental Lineage of Mammary Stem Cells;10;15;66,67
+R-HSA-167021;PLC-gamma1 signalling;2;3;66,67
+R-HSA-187042;TRKA activation by NGF;2;3;66,67
+R-HSA-8875791;MET activates STAT3;2;3;66,67
+R-HSA-844455;The NLRP1 inflammasome;2;3;66,67
+R-HSA-165181;Inhibition of TSC complex formation by PKB;2;3;66,67
+R-HSA-9664535;LTC4-CYSLTR mediated IL4 production;4;6;66,67
+R-HSA-71737;Pyrophosphate hydrolysis;2;3;66,67
+R-HSA-8849175;Threonine catabolism;2;3;66,67
+R-HSA-4341670;Defective NEU1 causes sialidosis;2;3;66,67
+R-HSA-2892245;POU5F1 (OCT4), SOX2, NANOG repress genes related to differentiation;2;3;66,67
+R-HSA-9734207;Nucleotide salvage defects;2;3;66,67
+R-HSA-77346;Beta oxidation of decanoyl-CoA to octanoyl-CoA-CoA;4;6;66,67
+R-HSA-8964208;Phenylalanine metabolism;4;6;66,67
+R-HSA-351200;Interconversion of polyamines;2;3;66,67
+R-HSA-9020265;Biosynthesis of aspirin-triggered D-series resolvins;2;3;66,67
+R-HSA-975634;Retinoid metabolism and transport;29;44;65,91
+R-HSA-9664565;Signaling by ERBB2 KD Mutants;19;29;65,52
+R-HSA-388844;Receptor-type tyrosine-protein phosphatases;13;20;65
+R-HSA-1566977;Fibronectin matrix formation;13;20;65
+R-HSA-2024101;CS/DS degradation;13;20;65
+R-HSA-9818027;NFE2L2 regulating anti-oxidant/detoxification enzymes;13;20;65
+R-HSA-1250347;SHC1 events in ERBB4 signaling;11;17;64,71
+R-HSA-5654699;SHC-mediated cascade:FGFR2;18;28;64,29
+R-HSA-3656253;Defective EXT1 causes exostoses 1, TRPS2 and CHDS;9;14;64,29
+R-HSA-877312;Regulation of IFNG signaling;9;14;64,29
+R-HSA-3656237;Defective EXT2 causes exostoses 2;9;14;64,29
+R-HSA-190373;FGFR1c ligand binding and activation;9;14;64,29
+R-HSA-6804759;Regulation of TP53 Activity through Association with Co-factors;9;14;64,29
+R-HSA-5654719;SHC-mediated cascade:FGFR4;14;22;63,64
+R-HSA-1253288;Downregulation of ERBB4 signaling;7;11;63,64
+R-HSA-1250342;PI3K events in ERBB4 signaling;7;11;63,64
+R-HSA-9026519;Activated NTRK2 signals through RAS;7;11;63,64
+R-HSA-2206281;Mucopolysaccharidoses;7;11;63,64
+R-HSA-1227990;Signaling by ERBB2 in Cancer;19;30;63,33
+R-HSA-499943;Interconversion of nucleotide di- and triphosphates;19;30;63,33
+R-HSA-3000178;ECM proteoglycans;48;76;63,16
+R-HSA-391160;Signal regulatory protein family interactions;10;16;62,5
+R-HSA-166665;Terminal pathway of complement;5;8;62,5
+R-HSA-111469;SMAC, XIAP-regulated apoptotic response;5;8;62,5
+R-HSA-3656243;Defective ST3GAL3 causes MCT12 and EIEE15;5;8;62,5
+R-HSA-3656225;Defective CHST6 causes MCDC1;5;8;62,5
+R-HSA-428890;Role of ABL in ROBO-SLIT signaling;5;8;62,5
+R-HSA-9839389;TGFBR3 regulates TGF-beta signaling;5;8;62,5
+R-HSA-1247673;Erythrocytes take up oxygen and release carbon dioxide;5;8;62,5
+R-HSA-446210;Synthesis of UDP-N-acetyl-glucosamine;5;8;62,5
+R-HSA-8850843;Phosphate bond hydrolysis by NTPDase proteins;5;8;62,5
+R-HSA-2408508;Metabolism of ingested SeMet, Sec, MeSec into H2Se;5;8;62,5
+R-HSA-2219530;Constitutive Signaling by Aberrant PI3K in Cancer;60;97;61,86
+R-HSA-8957275;Post-translational protein phosphorylation;66;107;61,68
+R-HSA-5654695;PI-3K cascade:FGFR2;16;26;61,54
+R-HSA-1679131;Trafficking and processing of endosomal TLR;8;13;61,54
+R-HSA-190372;FGFR3c ligand binding and activation;8;13;61,54
+R-HSA-2892247;POU5F1 (OCT4), SOX2, NANOG activate genes related to proliferation;8;13;61,54
+R-HSA-1250196;SHC1 events in ERBB2 signaling;17;28;60,71
+R-HSA-381426;Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs);75;124;60,48
+R-HSA-6806667;Metabolism of fat-soluble vitamins;29;48;60,42
+R-HSA-451927;Interleukin-2 family signaling;27;45;60
+R-HSA-5654696;Downstream signaling of activated FGFR2;21;35;60
+R-HSA-8854691;Interleukin-20 family signaling;15;25;60
+R-HSA-933542;TRAF6 mediated NF-kB activation;15;25;60
+R-HSA-1059683;Interleukin-6 signaling;9;15;60
+R-HSA-209822;Glycoprotein hormones;6;10;60
+R-HSA-5654720;PI-3K cascade:FGFR4;12;20;60
+R-HSA-9686114;Non-canonical inflammasome activation;9;15;60
+R-HSA-8875656;MET receptor recycling;6;10;60
+R-HSA-8952158;RUNX3 regulates BCL2L11 (BIM) transcription;3;5;60
+R-HSA-5083630;Defective LFNG causes SCDO3;3;5;60
+R-HSA-8963888;Chylomicron assembly;6;10;60
+R-HSA-9034864;Activated NTRK3 signals through RAS;6;10;60
+R-HSA-390648;Muscarinic acetylcholine receptors;3;5;60
+R-HSA-9617629;Regulation of FOXO transcriptional activity by acetylation;6;10;60
+R-HSA-187024;NGF-independant TRKA activation;3;5;60
+R-HSA-8852405;Signaling by MST1;3;5;60
+R-HSA-8964011;HDL clearance;3;5;60
+R-HSA-2855086;Ficolins bind to repetitive carbohydrate structures on the target cell surface;3;5;60
+R-HSA-77348;Beta oxidation of octanoyl-CoA to hexanoyl-CoA;3;5;60
+R-HSA-5661270;Formation of xylulose-5-phosphate;3;5;60
+R-HSA-6785807;Interleukin-4 and Interleukin-13 signaling;66;111;59,46
+R-HSA-8863795;Downregulation of ERBB2 signaling;19;32;59,38
+R-HSA-912526;Interleukin receptor SHC signaling;16;27;59,26
+R-HSA-3000170;Syndecan interactions;16;27;59,26
+R-HSA-9660826;Purinergic signaling in leishmaniasis infection;16;27;59,26
+R-HSA-9664424;Cell recruitment (pro-inflammatory response);16;27;59,26
+R-HSA-5686938;Regulation of TLR by endogenous ligand;13;22;59,09
+R-HSA-216083;Integrin cell surface interactions;50;85;58,82
+R-HSA-9665348;Signaling by ERBB2 ECD mutants;10;17;58,82
+R-HSA-5654700;FRS-mediated FGFR2 signaling;17;29;58,62
+R-HSA-5654716;Downstream signaling of activated FGFR4;17;29;58,62
+R-HSA-190873;Gap junction degradation;7;12;58,33
+R-HSA-9634638;Estrogen-dependent nuclear events downstream of ESR-membrane signaling;14;24;58,33
+R-HSA-209952;Peptide hormone biosynthesis;7;12;58,33
+R-HSA-2022923;DS-GAG biosynthesis;7;12;58,33
+R-HSA-1839122;Signaling by activated point mutants of FGFR1;7;12;58,33
+R-HSA-196108;Pregnenolone biosynthesis;7;12;58,33
+R-HSA-2219528;PI3K/AKT Signaling in Cancer;72;124;58,06
+R-HSA-111465;Apoptotic cleavage of cellular proteins;22;38;57,89
+R-HSA-416700;Other semaphorin interactions;11;19;57,89
+R-HSA-140534;Caspase activation via Death Receptors in the presence of ligand;11;19;57,89
+R-HSA-1643713;Signaling by EGFR in Cancer;15;26;57,69
+R-HSA-1592389;Activation of Matrix Metalloproteinases;19;33;57,58
+R-HSA-419037;NCAM1 interactions;24;42;57,14
+R-HSA-6807004;Negative regulation of MET activity;12;21;57,14
+R-HSA-1358803;Downregulation of ERBB2:ERBB3 signaling;8;14;57,14
+R-HSA-447038;NrCAM interactions;4;7;57,14
+R-HSA-420597;Nectin/Necl  trans heterodimerization;4;7;57,14
+R-HSA-5603029;IkBA variant leads to EDA-ID;4;7;57,14
+R-HSA-171007;p38MAPK events;8;14;57,14
+R-HSA-190239;FGFR3 ligand binding and activation;8;14;57,14
+R-HSA-9645135;STAT5 Activation;4;7;57,14
+R-HSA-9662001;Defective factor VIII causes hemophilia A;4;7;57,14
+R-HSA-187015;Activation of TRKA receptors;4;7;57,14
+R-HSA-9028335;Activated NTRK2 signals through PI3K;4;7;57,14
+R-HSA-9032500;Activated NTRK2 signals through FYN;4;7;57,14
+R-HSA-6803205;TP53 regulates transcription of several additional cell death genes whose specific roles in p53-dependent apoptosis remain uncertain;8;14;57,14
+R-HSA-192456;Digestion of dietary lipid;4;7;57,14
+R-HSA-5652084;Fructose metabolism;4;7;57,14
+R-HSA-2129379;Molecules associated with elastic fibres;21;37;56,76
+R-HSA-5654712;FRS-mediated FGFR4 signaling;13;23;56,52
+R-HSA-75892;Platelet Adhesion to exposed collagen;9;16;56,25
+R-HSA-2173791;TGF-beta receptor signaling in EMT (epithelial to mesenchymal transition);9;16;56,25
+R-HSA-9734779;Developmental Cell Lineages of the Integumentary System;41;73;56,16
+R-HSA-9694614;Attachment and Entry;14;25;56
+R-HSA-9734009;Defective Intrinsic Pathway for Apoptosis;14;25;56
+R-HSA-8985947;Interleukin-9 signaling;5;9;55,56
+R-HSA-8941332;RUNX2 regulates genes involved in cell migration;5;9;55,56
+R-HSA-9841251;Mitochondrial unfolded protein response (UPRmt);10;18;55,56
+R-HSA-2142688;Synthesis of 5-eicosatetraenoic acids;5;9;55,56
+R-HSA-5357769;Caspase activation via extrinsic apoptotic signalling pathway;16;29;55,17
+R-HSA-1971475;Glycosaminoglycan-protein linkage region biosynthesis;16;29;55,17
+R-HSA-182971;EGFR downregulation;17;31;54,84
+R-HSA-6811558;PI5P, PP2A and IER3 Regulate PI3K/AKT Signaling;69;126;54,76
+R-HSA-1566948;Elastic fibre formation;24;44;54,55
+R-HSA-177929;Signaling by EGFR;30;55;54,55
+R-HSA-5675482;Regulation of necroptotic cell death;18;33;54,55
+R-HSA-196025;Formation of annular gap junctions;6;11;54,55
+R-HSA-110056;MAPK3 (ERK1) activation;6;11;54,55
+R-HSA-8863678;Neurodegenerative Diseases;12;22;54,55
+R-HSA-8862803;Deregulated CDK5 triggers multiple neurodegenerative pathways in Alzheimer's disease models;12;22;54,55
+R-HSA-1234158;Regulation of gene expression by Hypoxia-inducible Factor;6;11;54,55
+R-HSA-9818030;NFE2L2 regulating tumorigenic genes;6;11;54,55
+R-HSA-380108;Chemokine receptors bind chemokines;31;57;54,39
+R-HSA-9734767;Developmental Cell Lineages;83;153;54,25
+R-HSA-199418;Negative regulation of the PI3K/AKT network;72;133;54,14
+R-HSA-111461;Cytochrome c-mediated apoptotic response;7;13;53,85
+R-HSA-3299685;Detoxification of Reactive Oxygen Species;21;39;53,85
+R-HSA-174403;Glutathione synthesis and recycling;7;13;53,85
+R-HSA-3560782;Diseases associated with glycosaminoglycan metabolism;22;41;53,66
+R-HSA-1614635;Sulfur amino acid metabolism;15;28;53,57
+R-HSA-9615017;FOXO-mediated transcription of oxidative stress, metabolic and neuronal genes;16;30;53,33
+R-HSA-114608;Platelet degranulation ;68;128;53,12
+R-HSA-9925561;Developmental Lineage of Pancreatic Acinar Cells;17;32;53,12
+R-HSA-1810476;RIP-mediated NFkB activation via ZBP1;9;17;52,94
+R-HSA-844456;The NLRP3 inflammasome;9;17;52,94
+R-HSA-9856532;Mechanical load activates signaling by PIEZO1 and integrins in osteocytes;9;17;52,94
+R-HSA-76005;Response to elevated platelet cytosolic Ca2+;70;133;52,63
+R-HSA-9034015;Signaling by NTRK3 (TRKC);10;19;52,63
+R-HSA-389513;Co-inhibition by CTLA4;11;21;52,38
+R-HSA-5654704;SHC-mediated cascade:FGFR3;11;21;52,38
+R-HSA-167044;Signalling to RAS;11;21;52,38
+R-HSA-9820448;Developmental Cell Lineages of the Exocrine Pancreas;44;84;52,38
+R-HSA-525793;Myogenesis;15;29;51,72
+R-HSA-186797;Signaling by PDGF;31;60;51,67
+R-HSA-5213460;RIPK1-mediated regulated necrosis;18;35;51,43
+R-HSA-5654727;Negative regulation of FGFR2 signaling;19;37;51,35
+R-HSA-5668541;TNFR2 non-canonical NF-kB pathway;45;89;50,56
+R-HSA-449147;Signaling by Interleukins;231;458;50,44
+R-HSA-1442490;Collagen degradation;32;64;50
+R-HSA-512988;Interleukin-3, Interleukin-5 and GM-CSF signaling;24;48;50
+R-HSA-5357786;TNFR1-induced proapoptotic signaling;13;26;50
+R-HSA-9613829;Chaperone Mediated Autophagy;11;22;50
+R-HSA-5218859;Regulated Necrosis;31;62;50
+R-HSA-1227986;Signaling by ERBB2;28;56;50
+R-HSA-430116;GP1b-IX-V activation signalling;6;12;50
+R-HSA-2424491;DAP12 signaling;15;30;50
+R-HSA-110357;Displacement of DNA glycosylase by APEX1;5;10;50
+R-HSA-190242;FGFR1 ligand binding and activation;10;20;50
+R-HSA-111471;Apoptotic factor-mediated response;10;20;50
+R-HSA-1433559;Regulation of KIT signaling;8;16;50
+R-HSA-918233;TRAF3-dependent IRF activation pathway;9;18;50
+R-HSA-5688890;Defective CSF2RA causes SMDP4;4;8;50
+R-HSA-5632681;Ligand-receptor interactions;4;8;50
+R-HSA-5688849;Defective CSF2RB causes SMDP5;4;8;50
+R-HSA-5654708;Downstream signaling of activated FGFR3;14;28;50
+R-HSA-5654219;Phospholipase C-mediated cascade: FGFR1;9;18;50
+R-HSA-5626978;TNFR1-mediated ceramide production;3;6;50
+R-HSA-1306955;GRB7 events in ERBB2 signaling;3;6;50
+R-HSA-1839130;Signaling by activated point mutants of FGFR3;7;14;50
+R-HSA-2033514;FGFR3 mutant receptor activation;7;14;50
+R-HSA-422085;Synthesis, secretion, and deacylation of Ghrelin;10;20;50
+R-HSA-418889;Caspase activation via Dependence Receptors in the absence of ligand;5;10;50
+R-HSA-112411;MAPK1 (ERK2) activation;5;10;50
+R-HSA-376172;DSCAM interactions;2;4;50
+R-HSA-446343;Localization of the PINCH-ILK-PARVIN complex to focal adhesions;2;4;50
+R-HSA-1236977;Endosomal/Vacuolar pathway;6;12;50
+R-HSA-418886;Netrin mediated repulsion signals;4;8;50
+R-HSA-9948001;CASP4 inflammasome assembly;5;10;50
+R-HSA-2179392;EGFR Transactivation by Gastrin;5;10;50
+R-HSA-9028731;Activated NTRK2 signals through FRS2 and FRS3;6;12;50
+R-HSA-8851805;MET activates RAS signaling;6;12;50
+R-HSA-9820865;Z-decay: degradation of maternal mRNAs by zygotically expressed factors;6;12;50
+R-HSA-2428933;SHC-related events triggered by IGF1R;6;12;50
+R-HSA-9634285;Constitutive Signaling by Overexpressed ERBB2;6;12;50
+R-HSA-5637810;Constitutive Signaling by EGFRvIII;8;16;50
+R-HSA-5637812;Signaling by EGFRvIII in Cancer;8;16;50
+R-HSA-9670621;Defective Inhibition of DNA Recombination at Telomere;1;2;50
+R-HSA-9670615;Defective Inhibition of DNA Recombination at Telomere Due to ATRX Mutations;1;2;50
+R-HSA-5602415;UNC93B1 deficiency - HSE;1;2;50
+R-HSA-5579031;Defective ACTH causes obesity and POMCD;1;2;50
+R-HSA-9673013;Diseases of Telomere Maintenance;1;2;50
+R-HSA-9672393;Defective F8 binding to von Willebrand factor;1;2;50
+R-HSA-5602566;TICAM1 deficiency - HSE;1;2;50
+R-HSA-9763198;Impaired BRCA2 binding to SEM1 (DSS1);1;2;50
+R-HSA-211728;Regulation of PAK-2p34 activity by PS-GAP/RHG10;1;2;50
+R-HSA-9709275;Impaired BRCA2 translocation to the nucleus;1;2;50
+R-HSA-9645722;Defective Intrinsic Pathway for Apoptosis Due to p14ARF Loss of Function;1;2;50
+R-HSA-9006821;Alternative Lengthening of Telomeres (ALT);1;2;50
+R-HSA-114294;Activation, translocation and oligomerization of BAX;1;2;50
+R-HSA-9670613;Defective Inhibition of DNA Recombination at Telomere Due to DAXX Mutations;1;2;50
+R-HSA-373756;SDK interactions;1;2;50
+R-HSA-169131;Inhibition of PKR;1;2;50
+R-HSA-8941237;Invadopodia formation;2;4;50
+R-HSA-5660668;CLEC7A/inflammasome pathway;3;6;50
+R-HSA-190370;FGFR1b ligand binding and activation;4;8;50
+R-HSA-5685939;HDR through MMEJ (alt-NHEJ);6;12;50
+R-HSA-399955;SEMA3A-Plexin repulsion signaling by inhibiting Integrin adhesion;7;14;50
+R-HSA-428543;Inactivation of CDC42 and RAC1;4;8;50
+R-HSA-8939256;RUNX1 regulates transcription of genes involved in WNT signaling;3;6;50
+R-HSA-191650;Regulation of gap junction activity;2;4;50
+R-HSA-1296025;ATP sensitive Potassium channels;2;4;50
+R-HSA-9022927;MECP2 regulates transcription of genes involved in GABA signaling;2;4;50
+R-HSA-1236973;Cross-presentation of particulate exogenous antigens (phagosomes);4;8;50
+R-HSA-3359485;Defective CD320 causes MMATC;1;2;50
+R-HSA-3359475;Defective MMAA causes MMA, cblA type;1;2;50
+R-HSA-5083628;Defective POMGNT1 causes MDDGA3, MDDGB3 and MDDGC3;1;2;50
+R-HSA-5678420;Defective ABCC9 causes CMD10, ATFB12 and Cantu syndrome;1;2;50
+R-HSA-9603381;Activated NTRK3 signals through PI3K;3;6;50
+R-HSA-8851907;MET activates PI3K/AKT signaling;3;6;50
+R-HSA-6803207;TP53 Regulates Transcription of Caspase Activators and Caspases;6;12;50
+R-HSA-9945266;Differentiation of T cells;6;12;50
+R-HSA-9942503;Differentiation of naive CD+ T cells to T helper 1 cells (Th1 cells);6;12;50
+R-HSA-8877330;RUNX1 and FOXP3 control the development of regulatory T lymphocytes (Tregs);5;10;50
+R-HSA-5250971;Toxicity of botulinum toxin type C (botC);2;4;50
+R-HSA-9854909;Regulation of MITF-M dependent genes involved in invasion;2;4;50
+R-HSA-9758890;Transport of RCbl within the body;4;8;50
+R-HSA-3814836;Glycogen storage disease type XV (GYG1);1;2;50
+R-HSA-5619049;Defective SLC40A1 causes hemochromatosis 4 (HFE4) (macrophages);1;2;50
+R-HSA-9759774;Diseases of mitochondrial beta oxidation;1;2;50
+R-HSA-68881;Mitotic Metaphase/Anaphase Transition;1;2;50
+R-HSA-9759785;Diseases of propionyl-CoA catabolism;1;2;50
+R-HSA-3359478;Defective MUT causes MMAM;1;2;50
+R-HSA-9918438;Defective visual phototransduction due to RDH5 loss of function;1;2;50
+R-HSA-5083627;Defective LARGE causes MDDGA6 and MDDGB6;1;2;50
+R-HSA-3828062;Glycogen storage disease type 0 (muscle GYS1);1;2;50
+R-HSA-6804754;Regulation of TP53 Expression;1;2;50
+R-HSA-433137;Sodium-coupled sulphate, di- and tri-carboxylate transporters;1;2;50
+R-HSA-211736;Stimulation of the cell death response by PAK-2p34;1;2;50
+R-HSA-416550;Sema4D mediated inhibition of cell attachment and migration;4;8;50
+R-HSA-110362;POLB-Dependent Long Patch Base Excision Repair;4;8;50
+R-HSA-111957;Cam-PDE 1 activation;2;4;50
+R-HSA-163560;Triglyceride catabolism;12;24;50
+R-HSA-9926550;Regulation of MITF-M-dependent genes involved in extracellular matrix, focal adhesion and epithelial-to-mesenchymal transition;6;12;50
+R-HSA-1237044;Erythrocytes take up carbon dioxide and release oxygen;6;12;50
+R-HSA-1480926;O2/CO2 exchange in erythrocytes;6;12;50
+R-HSA-451307;Activation of Na-permeable kainate receptors;1;2;50
+R-HSA-5578999;Defective GCLC causes HAGGSD;1;2;50
+R-HSA-9673240;Defective gamma-carboxylation of F9;1;2;50
+R-HSA-5682113;Defective ABCA1 causes TGD;1;2;50
+R-HSA-9909438;3-Methylcrotonyl-CoA carboxylase deficiency;1;2;50
+R-HSA-452723;Transcriptional regulation of pluripotent stem cells;12;24;50
+R-HSA-9702518;STAT5 activation downstream of FLT3 ITD mutants;5;10;50
+R-HSA-5619060;Defective CP causes aceruloplasminemia (ACERULOP);1;2;50
+R-HSA-433692;Proton-coupled monocarboxylate transport;3;6;50
+R-HSA-9918442;Defective visual phototransduction due to LRAT loss of function;1;2;50
+R-HSA-9768777;Regulation of NPAS4 gene transcription;2;4;50
+R-HSA-6803544;Ion influx/efflux at host-pathogen interface;2;4;50
+R-HSA-3359467;Defective MTRR causes HMAE;1;2;50
+R-HSA-165160;PDE3B signalling;1;2;50
+R-HSA-6791465;Pentose phosphate pathway disease;1;2;50
+R-HSA-109703;PKB-mediated events;1;2;50
+R-HSA-3359469;Defective MTR causes HMAG;1;2;50
+R-HSA-480985;Synthesis of dolichyl-phosphate-glucose;1;2;50
+R-HSA-177162;Conjugation of phenylacetate with glutamine;1;2;50
+R-HSA-163754;Insulin effects increased synthesis of Xylulose-5-Phosphate;1;2;50
+R-HSA-9026762;Biosynthesis of maresin conjugates in tissue regeneration (MCTR);1;2;50
+R-HSA-77288;mitochondrial fatty acid beta-oxidation of unsaturated fatty acids;3;6;50
+R-HSA-111995;phospho-PLA2 pathway;1;2;50
+R-HSA-379398;Enzymatic degradation of Dopamine by monoamine oxidase;1;2;50
+R-HSA-916853;Degradation of GABA;1;2;50
+R-HSA-1855191;Synthesis of IPs in the nucleus;2;4;50
+R-HSA-9018681;Biosynthesis of protectins;2;4;50
+R-HSA-9023661;Biosynthesis of E-series 18(R)-resolvins;2;4;50
+R-HSA-380612;Metabolism of serotonin;1;2;50
+R-HSA-141334;PAOs oxidise polyamines to amines;1;2;50
+R-HSA-71262;Carnitine synthesis;2;4;50
+R-HSA-2408550;Metabolism of ingested H2SeO4 and H2SeO3 into H2Se;2;4;50
+R-HSA-9018676;Biosynthesis of D-series resolvins;2;4;50
+R-HSA-9026395;Biosynthesis of DHA-derived sulfido conjugates;1;2;50
+R-HSA-9845576;Glycosphingolipid transport;4;8;50
+R-HSA-5654743;Signaling by FGFR4;21;43;48,84
+R-HSA-1474244;Extracellular matrix organization;156;321;48,6
+R-HSA-8963899;Plasma lipoprotein remodeling;17;35;48,57
+R-HSA-375165;NCAM signaling for neurite out-growth;31;64;48,44
+R-HSA-5654733;Negative regulation of FGFR4 signaling;15;31;48,39
+R-HSA-186763;Downstream signal transduction;15;31;48,39
+R-HSA-9820960;Respiratory syncytial virus (RSV) attachment and entry;15;31;48,39
+R-HSA-9006115;Signaling by NTRK2 (TRKB);13;27;48,15
+R-HSA-380994;ATF4 activates genes in response to endoplasmic reticulum  stress;13;27;48,15
+R-HSA-5620971;Pyroptosis;13;27;48,15
+R-HSA-5654688;SHC-mediated cascade:FGFR1;12;25;48
+R-HSA-210745;Regulation of gene expression in beta cells;11;23;47,83
+R-HSA-9768919;NPAS4 regulates expression of target genes;11;23;47,83
+R-HSA-8956321;Nucleotide salvage;11;23;47,83
+R-HSA-5633008;TP53 Regulates Transcription of Cell Death Genes;21;44;47,73
+R-HSA-2404192;Signaling by Type 1 Insulin-like Growth Factor 1 Receptor (IGF1R);30;63;47,62
+R-HSA-1606322;ZBP1(DAI) mediated induction of type I IFNs;10;21;47,62
+R-HSA-6804115;TP53 regulates transcription of additional cell cycle genes whose exact role in the p53 pathway remain uncertain;10;21;47,62
+R-HSA-9008059;Interleukin-37 signaling;10;21;47,62
+R-HSA-6806834;Signaling by MET;38;80;47,5
+R-HSA-76009;Platelet Aggregation (Plug Formation);19;40;47,5
+R-HSA-1839126;FGFR2 mutant receptor activation;18;38;47,37
+R-HSA-5654710;PI-3K cascade:FGFR3;9;19;47,37
+R-HSA-174414;Processive synthesis on the C-strand of the telomere;9;19;47,37
+R-HSA-174437;Removal of the Flap Intermediate from the C-strand;8;17;47,06
+R-HSA-1251985;Nuclear signaling by ERBB4;16;34;47,06
+R-HSA-1482922;Acyl chain remodelling of PI;8;17;47,06
+R-HSA-9617828;FOXO-mediated transcription of cell cycle genes;8;17;47,06
+R-HSA-9614085;FOXO-mediated transcription;31;66;46,97
+R-HSA-381042;PERK regulates gene expression;15;32;46,88
+R-HSA-2428924;IGF1R signaling cascade;29;62;46,77
+R-HSA-3000157;Laminin interactions;14;30;46,67
+R-HSA-8874081;MET activates PTK2 signaling;14;30;46,67
+R-HSA-2691232;Constitutive Signaling by NOTCH1 HD Domain Mutants;7;15;46,67
+R-HSA-2691230;Signaling by NOTCH1 HD Domain Mutants in Cancer;7;15;46,67
+R-HSA-1170546;Prolactin receptor signaling;7;15;46,67
+R-HSA-354194;GRB2:SOS provides linkage to MAPK signaling for Integrins ;7;15;46,67
+R-HSA-372708;p130Cas linkage to MAPK signaling for integrins;7;15;46,67
+R-HSA-9648895;Response of EIF2AK1 (HRI) to heme deficiency;7;15;46,67
+R-HSA-71336;Pentose phosphate pathway;7;15;46,67
+R-HSA-8848021;Signaling by PTK6;27;58;46,55
+R-HSA-9006927;Signaling by Non-Receptor Tyrosine Kinases;27;58;46,55
+R-HSA-15869;Metabolism of nucleotides;47;101;46,53
+R-HSA-8853659;RET signaling;19;41;46,34
+R-HSA-5655302;Signaling by FGFR1 in disease;19;41;46,34
+R-HSA-1638091;Heparan sulfate/heparin (HS-GAG) metabolism;19;41;46,34
+R-HSA-75153;Apoptotic execution phase;24;52;46,15
+R-HSA-2173788;Downregulation of TGF-beta receptor signaling;12;26;46,15
+R-HSA-9725554;Differentiation of Keratinocytes in Interfollicular Epidermis in Mammalian Skin;18;39;46,15
+R-HSA-2564830;Cytosolic iron-sulfur cluster assembly;6;13;46,15
+R-HSA-1362409;Mitochondrial iron-sulfur cluster biogenesis;6;13;46,15
+R-HSA-74217;Purine salvage;6;13;46,15
+R-HSA-168638;NOD1/2 Signaling Pathway;17;37;45,95
+R-HSA-9925563;Developmental Lineage of Pancreatic Ductal Cells;22;48;45,83
+R-HSA-5654687;Downstream signaling of activated FGFR1;16;35;45,71
+R-HSA-351906;Apoptotic cleavage of cell adhesion  proteins;5;11;45,45
+R-HSA-419812;Calcitonin-like ligand receptors;5;11;45,45
+R-HSA-1839124;FGFR1 mutant receptor activation;15;33;45,45
+R-HSA-5654706;FRS-mediated FGFR3 signaling;10;22;45,45
+R-HSA-8875555;MET activates RAP1 and RAC1;5;11;45,45
+R-HSA-9627069;Regulation of the apoptosome activity;5;11;45,45
+R-HSA-111458;Formation of apoptosome;5;11;45,45
+R-HSA-9669938;Signaling by KIT in disease;10;22;45,45
+R-HSA-9670439;Signaling by phosphorylated juxtamembrane, extracellular and kinase domain KIT mutants;10;22;45,45
+R-HSA-5607763;CLEC7A (Dectin-1) induces NFAT activation;5;11;45,45
+R-HSA-9690406;Transcriptional regulation of testis differentiation;5;11;45,45
+R-HSA-8964058;HDL remodeling;5;11;45,45
+R-HSA-196741;Cobalamin (Cbl, vitamin B12) transport and metabolism;10;22;45,45
+R-HSA-73614;Pyrimidine salvage;5;11;45,45
+R-HSA-8963691;Phenylalanine and tyrosine metabolism;5;11;45,45
+R-HSA-201451;Signaling by BMP;14;31;45,16
+R-HSA-9680350;Signaling by CSF1 (M-CSF) in myeloid cells;14;31;45,16
+R-HSA-1474228;Degradation of the extracellular matrix;63;140;45
+R-HSA-3000171;Non-integrin membrane-ECM interactions;36;80;45
+R-HSA-5625900;RHO GTPases activate CIT;9;20;45
+R-HSA-1236382;Constitutive Signaling by Ligand-Responsive EGFR Cancer Variants;9;20;45
+R-HSA-5637815;Signaling by Ligand-Responsive EGFR Variants in Cancer;9;20;45
+R-HSA-5603041;IRAK4 deficiency (TLR2/4);9;20;45
+R-HSA-5655253;Signaling by FGFR2 in disease;22;49;44,9
+R-HSA-2980736;Peptide hormone metabolism;39;87;44,83
+R-HSA-8856825;Cargo recognition for clathrin-mediated endocytosis;47;105;44,76
+R-HSA-2173789;TGF-beta receptor signaling activates SMADs;21;47;44,68
+R-HSA-9933937;Formation of the canonical BAF (cBAF) complex;8;18;44,44
+R-HSA-390522;Striated Muscle Contraction;16;36;44,44
+R-HSA-936964;Activation of IRF3, IRF7 mediated by TBK1, IKKÎµ (IKBKE);8;18;44,44
+R-HSA-139915;Activation of PUMA and translocation to mitochondria;4;9;44,44
+R-HSA-9010642;ROBO receptors bind AKAP5;4;9;44,44
+R-HSA-9020933;Interleukin-23 signaling;4;9;44,44
+R-HSA-193634;Axonal growth inhibition (RHOA activation);4;9;44,44
+R-HSA-444473;Formyl peptide receptors bind formyl peptides and many other ligands;4;9;44,44
+R-HSA-2025928;Calcineurin activates NFAT;4;9;44,44
+R-HSA-9830364;Formation of the nephric duct;8;18;44,44
+R-HSA-74751;Insulin receptor signalling cascade;27;61;44,26
+R-HSA-168643;Nucleotide-binding domain, leucine rich repeat containing receptor (NLR) signaling pathways;27;61;44,26
+R-HSA-5654741;Signaling by FGFR3;19;43;44,19
+R-HSA-1280215;Cytokine Signaling in Immune system;352;798;44,11
+R-HSA-2428928;IRS-related events triggered by IGF1R;26;59;44,07
+R-HSA-210991;Basigin interactions;11;25;44
+R-HSA-109704;PI3K Cascade;22;50;44
+R-HSA-9013507;NOTCH3 Activation and Transmission of Signal to the Nucleus;11;25;44
+R-HSA-5655332;Signaling by FGFR3 in disease;11;25;44
+R-HSA-622312;Inflammasomes;11;25;44
+R-HSA-8875878;MET promotes cell motility;18;41;43,9
+R-HSA-9614657;FOXO-mediated transcription of cell death genes;7;16;43,75
+R-HSA-429958;mRNA decay by 3' to 5' exoribonuclease;7;16;43,75
+R-HSA-9013026;RHOB GTPase cycle;31;71;43,66
+R-HSA-109606;Intrinsic Pathway for Apoptosis;24;55;43,64
+R-HSA-112399;IRS-mediated signalling;24;55;43,64
+R-HSA-73933;Resolution of Abasic Sites (AP sites);17;39;43,59
+R-HSA-937041;IKK complex recruitment mediated by RIP1;10;23;43,48
+R-HSA-2172127;DAP12 interactions;20;46;43,48
+R-HSA-373753;Nephrin family interactions;10;23;43,48
+R-HSA-8876384;Listeria monocytogenes entry into host cells;10;23;43,48
+R-HSA-5654689;PI-3K cascade:FGFR1;10;23;43,48
+R-HSA-77387;Insulin receptor recycling;13;30;43,33
+R-HSA-6798695;Neutrophil degranulation;207;478;43,31
+R-HSA-199992;trans-Golgi Network Vesicle Budding;32;74;43,24
+R-HSA-6802948;Signaling by high-kinase activity BRAF mutants;16;37;43,24
+R-HSA-380270;Recruitment of mitotic centrosome proteins and complexes;35;81;43,21
+R-HSA-380287;Centrosome maturation;35;81;43,21
+R-HSA-373752;Netrin-1 signaling;19;44;43,18
+R-HSA-8854518;AURKA Activation by TPX2;31;72;43,06
+R-HSA-5651801;PCNA-Dependent Long Patch Base Excision Repair;9;21;42,86
+R-HSA-9824878;Regulation of TBK1, IKKÎµ (IKBKE)-mediated activation of IRF3, IRF7 ;6;14;42,86
+R-HSA-9706377;FLT3 signaling by CBL mutants;3;7;42,86
+R-HSA-3134963;DEx/H-box helicases activate type I IFN and inflammatory cytokines production ;3;7;42,86
+R-HSA-69109;Leading Strand Synthesis;6;14;42,86
+R-HSA-69091;Polymerase switching;6;14;42,86
+R-HSA-198323;AKT phosphorylates targets in the cytosol;6;14;42,86
+R-HSA-8983432;Interleukin-15 signaling;6;14;42,86
+R-HSA-445144;Signal transduction by L1;9;21;42,86
+R-HSA-5576894;Phase 1 - inactivation of fast Na+ channels;3;7;42,86
+R-HSA-111457;Release of apoptotic factors from the mitochondria;3;7;42,86
+R-HSA-9764302;Regulation of CDH19 Expression and Function;3;7;42,86
+R-HSA-9605308;Diseases of Base Excision Repair;3;7;42,86
+R-HSA-9033500;TYSND1 cleaves peroxisomal proteins;3;7;42,86
+R-HSA-9671555;Signaling by PDGFR in disease;9;21;42,86
+R-HSA-69166;Removal of the Flap Intermediate;6;14;42,86
+R-HSA-5578768;Physiological factors;6;14;42,86
+R-HSA-447043;Neurofascin interactions;3;7;42,86
+R-HSA-9027283;Erythropoietin activates STAT5;3;7;42,86
+R-HSA-5602358;Diseases associated with the TLR signaling cascade;15;35;42,86
+R-HSA-5260271;Diseases of Immune System;15;35;42,86
+R-HSA-190371;FGFR3b ligand binding and activation;3;7;42,86
+R-HSA-354192;Integrin signaling;12;28;42,86
+R-HSA-9027277;Erythropoietin activates Phospholipase C gamma (PLCG);3;7;42,86
+R-HSA-9634815;Transcriptional Regulation by NPAS4;15;35;42,86
+R-HSA-3000484;Scavenging by Class F Receptors;3;7;42,86
+R-HSA-196843;Vitamin B2 (riboflavin) metabolism;3;7;42,86
+R-HSA-3296469;Defects in cobalamin (B12) metabolism;6;14;42,86
+R-HSA-1855183;Synthesis of IP2, IP, and Ins in the cytosol;6;14;42,86
+R-HSA-9759218;Cobalamin (Cbl) metabolism;3;7;42,86
+R-HSA-74752;Signaling by Insulin receptor;38;89;42,7
+R-HSA-9013420;RHOU GTPase cycle;17;40;42,5
+R-HSA-1226099;Signaling by FGFR in disease;31;73;42,47
+R-HSA-5357956;TNFR1-induced NF-kappa-B signaling pathway;14;33;42,42
+R-HSA-2022928;HS-GAG biosynthesis;14;33;42,42
+R-HSA-2187338;Visual phototransduction;42;99;42,42
+R-HSA-5684996;MAPK1/MAPK3 signaling;121;286;42,31
+R-HSA-912694;Regulation of IFNA/IFNB signaling;11;26;42,31
+R-HSA-5674400;Constitutive Signaling by AKT1 E17K in Cancer;11;26;42,31
+R-HSA-5654693;FRS-mediated FGFR1 signaling;11;26;42,31
+R-HSA-1855204;Synthesis of IP3 and IP4 in the cytosol;11;26;42,31
+R-HSA-5620912;Anchoring of the basal body to the plasma membrane;41;97;42,27
+R-HSA-168927;TICAM1, RIP1-mediated IKK complex recruitment;8;19;42,11
+R-HSA-9909505;Modulation of host responses by IFN-stimulated genes;8;19;42,11
+R-HSA-210993;Tie2 Signaling;8;19;42,11
+R-HSA-5602498;MyD88 deficiency (TLR2/4);8;19;42,11
+R-HSA-8964038;LDL clearance;8;19;42,11
+R-HSA-5423646;Aflatoxin activation and detoxification;8;19;42,11
+R-HSA-8956319;Nucleotide catabolism;16;38;42,11
+R-HSA-8856828;Clathrin-mediated endocytosis;61;145;42,07
+R-HSA-9006934;Signaling by Receptor Tyrosine Kinases;233;554;42,06
+R-HSA-380284;Loss of proteins required for interphase microtubule organization from the centrosome;29;69;42,03
+R-HSA-380259;Loss of Nlp from mitotic centrosomes;29;69;42,03
+R-HSA-2122948;Activated NOTCH1 Transmits Signal to the Nucleus;13;31;41,94
+R-HSA-445095;Interaction between L1 and Ankyrins;13;31;41,94
+R-HSA-1236394;Signaling by ERBB4;26;62;41,94
+R-HSA-9013408;RHOG GTPase cycle;31;74;41,89
+R-HSA-1433617;Regulation of signaling by NODAL;5;12;41,67
+R-HSA-8851680;Butyrophilin (BTN) family interactions;5;12;41,67
+R-HSA-187687;Signalling to ERKs;15;36;41,67
+R-HSA-9614399;Regulation of localization of FOXO transcription factors;5;12;41,67
+R-HSA-982772;Growth hormone receptor signaling;10;24;41,67
+R-HSA-5655291;Signaling by FGFR4 in disease;5;12;41,67
+R-HSA-196791;Vitamin D (calciferol) metabolism;5;12;41,67
+R-HSA-196071;Metabolism of steroid hormones;15;36;41,67
+R-HSA-73621;Pyrimidine catabolism;5;12;41,67
+R-HSA-5673001;RAF/MAP kinase cascade;116;279;41,58
+R-HSA-3928663;EPHA-mediated growth cone collapse;12;29;41,38
+R-HSA-933541;TRAF6 mediated IRF7 activation;12;29;41,38
+R-HSA-196807;Nicotinate metabolism;12;29;41,38
+R-HSA-8875360;InlB-mediated entry of Listeria monocytogenes into host cell;7;17;41,18
+R-HSA-450513;Tristetraprolin (TTP, ZFP36) binds and destabilizes mRNA;7;17;41,18
+R-HSA-450385;Butyrate Response Factor 1 (BRF1) binds and destabilizes mRNA;7;17;41,18
+R-HSA-432142;Platelet sensitization by LDL;7;17;41,18
+R-HSA-264642;Acetylcholine Neurotransmitter Release Cycle;7;17;41,18
+R-HSA-9703648;Signaling by FLT3 ITD and TKD mutants;7;17;41,18
+R-HSA-5654736;Signaling by FGFR1;23;56;41,07
+R-HSA-5689896;Ovarian tumor domain proteases;16;39;41,03
+R-HSA-9607240;FLT3 Signaling;16;39;41,03
+R-HSA-2022090;Assembly of collagen fibrils and other multimeric structures;25;61;40,98
+R-HSA-9609523;Insertion of tail-anchored proteins into the endoplasmic reticulum membrane;9;22;40,91
+R-HSA-163125;Post-translational modification: synthesis of GPI-anchored proteins;38;93;40,86
+R-HSA-381119;Unfolded Protein Response (UPR);38;93;40,86
+R-HSA-9013406;RHOQ GTPase cycle;24;59;40,68
+R-HSA-193648;NRAGE signals death through JNK;24;59;40,68
+R-HSA-5683057;MAPK family signaling cascades;132;325;40,62
+R-HSA-983189;Kinesins;26;64;40,62
+R-HSA-8864260;Transcriptional regulation by the AP-2 (TFAP2) family of transcription factors;15;37;40,54
+R-HSA-9772755;Formation of WDR5-containing histone-modifying complexes;17;42;40,48
+R-HSA-76002;Platelet activation, signaling and aggregation;107;265;40,38
+R-HSA-5357905;Regulation of TNFR1 signaling;21;52;40,38
+R-HSA-73887;Death Receptor Signaling;65;161;40,37
+R-HSA-190236;Signaling by FGFR;39;97;40,21
+R-HSA-380320;Recruitment of NuMA to mitotic centrosomes;38;95;40
+R-HSA-9013106;RHOC GTPase cycle;30;75;40
+R-HSA-936440;Negative regulators of DDX58/IFIH1 signaling;14;35;40
+R-HSA-3772470;Negative regulation of TCF-dependent signaling by WNT ligand antagonists;6;15;40
+R-HSA-5654726;Negative regulation of FGFR1 signaling;14;35;40
+R-HSA-5654732;Negative regulation of FGFR3 signaling;12;30;40
+R-HSA-9944971;Loss of Function of KMT2D in Kabuki Syndrome;2;5;40
+R-HSA-9944997;Loss of Function of KMT2D in MLL4 Complex Formation in Kabuki Syndrome;2;5;40
+R-HSA-429947;Deadenylation of mRNA;10;25;40
+R-HSA-450341;Activation of the AP-1 family of transcription factors;4;10;40
+R-HSA-198693;AKT phosphorylates targets in the nucleus;4;10;40
+R-HSA-9020958;Interleukin-21 signaling;4;10;40
+R-HSA-193697;p75NTR regulates axonogenesis;4;10;40
+R-HSA-9754119;Drug-mediated inhibition of CDK4/CDK6 activity;2;5;40
+R-HSA-9707587;Regulation of HMOX1 expression and activity;2;5;40
+R-HSA-8866911;TFAP2 (AP-2) family regulates transcription of cell cycle factors;2;5;40
+R-HSA-9027284;Erythropoietin activates RAS;6;15;40
+R-HSA-69183;Processive synthesis on the lagging strand;6;15;40
+R-HSA-2173795;Downregulation of SMAD2/3:SMAD4 transcriptional activity;12;30;40
+R-HSA-110373;Resolution of AP sites via the multiple-nucleotide patch replacement pathway;10;25;40
+R-HSA-69186;Lagging Strand Synthesis;8;20;40
+R-HSA-74713;IRS activation;2;5;40
+R-HSA-1606341;IRF3 mediated activation of type 1 IFN;2;5;40
+R-HSA-9032759;NTRK2 activates RAC1;2;5;40
+R-HSA-3134973;LRR FLII-interacting protein 1 (LRRFIP1) activates type I IFN production;2;5;40
+R-HSA-9931529;Phosphorylation and nuclear translocation of BMAL1 (ARNTL) and CLOCK;2;5;40
+R-HSA-8939247;RUNX1 regulates transcription of genes involved in interleukin signaling;2;5;40
+R-HSA-8876493;InlA-mediated entry of Listeria monocytogenes into host cells;4;10;40
+R-HSA-9758881;Uptake of dietary cobalamins into enterocytes;4;10;40
+R-HSA-381183;ATF6 (ATF6-alpha) activates chaperone genes;4;10;40
+R-HSA-9860927;Turbulent (oscillatory, disturbed) flow shear stress activates signaling by PIEZO1 and integrins in endothelial cells;12;30;40
+R-HSA-5250992;Toxicity of botulinum toxin type E (botE);2;5;40
+R-HSA-9758920;Formation of lateral plate mesoderm;2;5;40
+R-HSA-5687613;Diseases associated with surfactant metabolism;4;10;40
+R-HSA-8869496;TFAP2A acts as a transcriptional repressor during retinoic acid induced cell differentiation;2;5;40
+R-HSA-8866423;VLDL assembly;2;5;40
+R-HSA-9013425;RHOT1 GTPase cycle;2;5;40
+R-HSA-5218921;VEGFR2 mediated cell proliferation;8;20;40
+R-HSA-9956593;Microbial factors inhibit CASP4 activity;4;10;40
+R-HSA-2022857;Keratan sulfate degradation;6;15;40
+R-HSA-8849473;PTK6 Expression;2;5;40
+R-HSA-203641;NOSTRIN mediated eNOS trafficking;2;5;40
+R-HSA-114516;Disinhibition of SNARE formation;2;5;40
+R-HSA-6803204;TP53 Regulates Transcription of Genes Involved in Cytochrome C Release;8;20;40
+R-HSA-71032;Propionyl-CoA catabolism;2;5;40
+R-HSA-196819;Vitamin B1 (thiamin) metabolism;2;5;40
+R-HSA-77350;Beta oxidation of hexanoyl-CoA to butanoyl-CoA;2;5;40
+R-HSA-77310;Beta oxidation of lauroyl-CoA to decanoyl-CoA-CoA;2;5;40
+R-HSA-975578;Reactions specific to the complex N-glycan synthesis pathway;4;10;40
+R-HSA-77352;Beta oxidation of butanoyl-CoA to acetyl-CoA;2;5;40
+R-HSA-9836573;Mitochondrial RNA degradation;4;10;40
+R-HSA-70350;Fructose catabolism;2;5;40
+R-HSA-2142691;Synthesis of Leukotrienes (LT) and Eoxins (EX);8;20;40
+R-HSA-381070;IRE1alpha activates chaperones;20;50;40
+R-HSA-112311;Neurotransmitter clearance;4;10;40
+R-HSA-9018896;Biosynthesis of E-series 18(S)-resolvins;2;5;40
+R-HSA-74259;Purine catabolism;8;20;40
+R-HSA-5357801;Programmed Cell Death;81;203;39,9
+R-HSA-5654738;Signaling by FGFR2;31;78;39,74
+R-HSA-381038;XBP1(S) activates chaperone genes;19;48;39,58
+R-HSA-977225;Amyloid fiber formation;32;81;39,51
+R-HSA-5083635;Defective B3GALTL causes PpS;15;38;39,47
+R-HSA-3906995;Diseases associated with O-glycosylation of proteins;28;71;39,44
+R-HSA-9013423;RAC3 GTPase cycle;37;94;39,36
+R-HSA-9013148;CDC42 GTPase cycle;61;155;39,35
+R-HSA-1257604;PIP3 activates AKT signaling;109;277;39,35
+R-HSA-75893;TNF signaling;24;61;39,34
+R-HSA-8980692;RHOA GTPase cycle;59;150;39,33
+R-HSA-429914;Deadenylation-dependent mRNA decay;22;56;39,29
+R-HSA-447115;Interleukin-12 family signaling;22;56;39,29
+R-HSA-5663202;Diseases of signal transduction by growth factor receptors and second messengers;188;479;39,25
+R-HSA-8851708;Signaling by FGFR2 IIIa TM;9;23;39,13
+R-HSA-1181150;Signaling by NODAL;9;23;39,13
+R-HSA-392154;Nitric oxide stimulates guanylate cyclase;9;23;39,13
+R-HSA-9020591;Interleukin-12 signaling;18;46;39,13
+R-HSA-8935690;Digestion;9;23;39,13
+R-HSA-109581;Apoptosis;66;169;39,05
+R-HSA-202433;Generation of second messenger molecules;16;41;39,02
+R-HSA-5674135;MAP2K and MAPK activation;16;41;39,02
+R-HSA-5635838;Activation of SMO;7;18;38,89
+R-HSA-1839117;Signaling by cytosolic FGFR1 fusion mutants;7;18;38,89
+R-HSA-181429;Serotonin Neurotransmitter Release Cycle;7;18;38,89
+R-HSA-1482925;Acyl chain remodelling of PG;7;18;38,89
+R-HSA-181430;Norepinephrine Neurotransmitter Release Cycle;7;18;38,89
+R-HSA-9937080;Developmental Lineage of Multipotent Pancreatic Progenitor Cells;7;18;38,89
+R-HSA-196757;Metabolism of folate and pterines;7;18;38,89
+R-HSA-6811440;Retrograde transport at the Trans-Golgi-Network;19;49;38,78
+R-HSA-3781865;Diseases of glycosylation;57;147;38,78
+R-HSA-9009391;Extra-nuclear estrogen signaling;31;80;38,75
+R-HSA-446652;Interleukin-1 family signaling;55;142;38,73
+R-HSA-201556;Signaling by ALK;12;31;38,71
+R-HSA-196854;Metabolism of vitamins and cofactors;77;199;38,69
+R-HSA-8948216;Collagen chain trimerization;17;44;38,64
+R-HSA-445355;Smooth Muscle Contraction;17;44;38,64
+R-HSA-6794362;Protein-protein interactions at synapses;35;91;38,46
+R-HSA-5140745;WNT5A-dependent internalization of FZD2, FZD5 and ROR2;5;13;38,46
+R-HSA-5658623;FGFRL1 modulation of FGFR1 signaling;5;13;38,46
+R-HSA-5173214;O-glycosylation of TSR domain-containing proteins;15;39;38,46
+R-HSA-9013973;TICAM1-dependent activation of IRF3/IRF7;5;13;38,46
+R-HSA-9006335;Signaling by Erythropoietin;10;26;38,46
+R-HSA-1368108;BMAL1:CLOCK,NPAS2 activates circadian expression;10;26;38,46
+R-HSA-9840310;Glycosphingolipid catabolism;15;39;38,46
+R-HSA-9615710;Late endosomal microautophagy;13;34;38,24
+R-HSA-174417;Telomere C-strand (Lagging Strand) Synthesis;13;34;38,24
+R-HSA-9006925;Intracellular signaling by second messengers;121;317;38,17
+R-HSA-204998;Cell death signalling via NRAGE, NRIF and NADE;29;76;38,16
+R-HSA-2022854;Keratan sulfate biosynthesis;11;29;37,93
+R-HSA-189445;Metabolism of porphyrins;11;29;37,93
+R-HSA-9833109;Evasion by RSV of host interferon responses;14;37;37,84
+R-HSA-9013424;RHOV GTPase cycle;14;37;37,84
+R-HSA-8964043;Plasma lipoprotein clearance;14;37;37,84
+R-HSA-156590;Glutathione conjugation;14;37;37,84
+R-HSA-8950505;Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation;14;37;37,84
+R-HSA-1433557;Signaling by SCF-KIT;17;45;37,78
+R-HSA-1474290;Collagen formation;34;90;37,78
+R-HSA-168256;Immune System;877;2325;37,72
+R-HSA-8986944;Transcriptional Regulation by MECP2;23;61;37,7
+R-HSA-9700206;Signaling by ALK in cancer;35;93;37,63
+R-HSA-9725370;Signaling by ALK fusions and activated point mutants;35;93;37,63
+R-HSA-432722;Golgi Associated Vesicle Biogenesis;21;56;37,5
+R-HSA-444821;Relaxin receptors;3;8;37,5
+R-HSA-418457;cGMP effects;6;16;37,5
+R-HSA-6802953;RAS signaling downstream of NF1 loss-of-function variants;3;8;37,5
+R-HSA-72731;Recycling of eIF2:GDP;3;8;37,5
+R-HSA-9732724;IFNG signaling activates MAPKs;3;8;37,5
+R-HSA-400685;Sema4D in semaphorin signaling;9;24;37,5
+R-HSA-9761174;Formation of intermediate mesoderm;3;8;37,5
+R-HSA-804914;Transport of fatty acids;3;8;37,5
+R-HSA-2160916;Hyaluronan degradation;6;16;37,5
+R-HSA-73942;DNA Damage Reversal;3;8;37,5
+R-HSA-189483;Heme degradation;6;16;37,5
+R-HSA-9018682;Biosynthesis of maresins;3;8;37,5
+R-HSA-70921;Histidine catabolism;3;8;37,5
+R-HSA-198933;Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell;86;230;37,39
+R-HSA-168898;Toll-like Receptor Cascades;65;174;37,36
+R-HSA-9013149;RAC1 GTPase cycle;69;185;37,3
+R-HSA-194138;Signaling by VEGF;41;110;37,27
+R-HSA-3928665;EPH-ephrin mediated repulsion of cells;19;51;37,25
+R-HSA-9696270;RND2 GTPase cycle;16;43;37,21
+R-HSA-168928;DDX58/IFIH1-mediated induction of interferon-alpha/beta;32;86;37,21
+R-HSA-373760;L1CAM interactions;45;121;37,19
+R-HSA-166016;Toll Like Receptor 4 (TLR4) Cascade;55;148;37,16
+R-HSA-5693554;Resolution of D-loop Structures through Synthesis-Dependent Strand Annealing (SDSA);10;27;37,04
+R-HSA-1482788;Acyl chain remodelling of PC;10;27;37,04
+R-HSA-114508;Effects of PIP2 hydrolysis;10;27;37,04
+R-HSA-9772572;Early SARS-CoV-2 Infection Events;17;46;36,96
+R-HSA-5083625;Defective GALNT3 causes HFTC;7;19;36,84
+R-HSA-110320;Translesion Synthesis by POLH;7;19;36,84
+R-HSA-6803157;Antimicrobial peptides;35;95;36,84
+R-HSA-8963889;Assembly of active LPL and LIPC lipase complexes;7;19;36,84
+R-HSA-174824;Plasma lipoprotein assembly, remodeling, and clearance;28;76;36,84
+R-HSA-9018678;Biosynthesis of specialized proresolving mediators (SPMs);7;19;36,84
+R-HSA-2565942;Regulation of PLK1 Activity at G2/M Transition;32;87;36,78
+R-HSA-9012852;Signaling by NOTCH3;18;49;36,73
+R-HSA-166520;Signaling by NTRKs;51;139;36,69
+R-HSA-9674555;Signaling by CSF3 (G-CSF);11;30;36,67
+R-HSA-5683826;Surfactant metabolism;11;30;36,67
+R-HSA-5668914;Diseases of metabolism;97;265;36,6
+R-HSA-8866904;Negative regulation of activity of TFAP2 (AP-2) family transcription factors;4;11;36,36
+R-HSA-9828211;Regulation of TBK1, IKKÎµ-mediated activation of IRF3, IRF7 upon TLR3 ligation;4;11;36,36
+R-HSA-9637628;Modulation by Mtb of host immune system;4;11;36,36
+R-HSA-9013409;RHOJ GTPase cycle;20;55;36,36
+R-HSA-6802952;Signaling by BRAF and RAF1 fusions;24;66;36,36
+R-HSA-2534343;Interaction With Cumulus Cells And The Zona Pellucida;4;11;36,36
+R-HSA-193704;p75 NTR receptor-mediated signalling;36;99;36,36
+R-HSA-5694530;Cargo concentration in the ER;12;33;36,36
+R-HSA-2586552;Signaling by Leptin;4;11;36,36
+R-HSA-9764790;Positive Regulation of CDH1 Gene Transcription;4;11;36,36
+R-HSA-2514853;Condensation of Prometaphase Chromosomes;4;11;36,36
+R-HSA-1482801;Acyl chain remodelling of PS;8;22;36,36
+R-HSA-9931510;Phosphorylated BMAL1:CLOCK (ARNTL:CLOCK) activates expression of core clock genes;8;22;36,36
+R-HSA-2514859;Inactivation, recovery and regulation of the phototransduction cascade;12;33;36,36
+R-HSA-3296482;Defects in vitamin and cofactor metabolism;8;22;36,36
+R-HSA-193048;Androgen biosynthesis;4;11;36,36
+R-HSA-9755088;Ribavirin ADME;4;11;36,36
+R-HSA-77286;mitochondrial fatty acid beta-oxidation of saturated fatty acids;4;11;36,36
+R-HSA-6802949;Signaling by RAS mutants;17;47;36,17
+R-HSA-6802946;Signaling by moderate kinase activity BRAF mutants;17;47;36,17
+R-HSA-9649948;Signaling downstream of RAS mutants;17;47;36,17
+R-HSA-6802955;Paradoxical activation of RAF signaling by kinase inactive BRAF;17;47;36,17
+R-HSA-9707616;Heme signaling;17;47;36,17
+R-HSA-2132295;MHC class II antigen presentation;47;130;36,15
+R-HSA-5693537;Resolution of D-Loop Structures;13;36;36,11
+R-HSA-1222556;ROS and RNS production in phagocytes;13;36;36,11
+R-HSA-9701193;Defective homologous recombination repair (HRR) due to PALB2 loss of function;9;25;36
+R-HSA-9934037;Formation of neuronal progenitor and neuronal BAF (npBAF and nBAF);9;25;36
+R-HSA-9701192;Defective homologous recombination repair (HRR) due to BRCA1 loss of function;9;25;36
+R-HSA-9704646;Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA2/RAD51/RAD51C binding function;9;25;36
+R-HSA-9704331;Defective HDR through Homologous Recombination Repair (HRR) due to PALB2 loss of BRCA1 binding function;9;25;36
+R-HSA-2979096;NOTCH2 Activation and Transmission of Signal to the Nucleus;9;25;36
+R-HSA-5696397;Gap-filling DNA repair synthesis and ligation in GG-NER;9;25;36
+R-HSA-9705462;Inactivation of CSF3 (G-CSF) signaling;9;25;36
+R-HSA-9620244;Long-term potentiation;9;25;36
+R-HSA-8940973;RUNX2 regulates osteoblast differentiation;9;25;36
+R-HSA-9820841;M-decay: degradation of maternal mRNAs by maternally stored factors;9;25;36
+R-HSA-373755;Semaphorin interactions;23;64;35,94
+R-HSA-6811442;Intra-Golgi and retrograde Golgi-to-ER traffic;74;206;35,92
+R-HSA-8853884;Transcriptional Regulation by VENTX;14;39;35,9
+R-HSA-5617833;Cilium Assembly;72;201;35,82
+R-HSA-1650814;Collagen biosynthesis and modifying enzymes;24;67;35,82
+R-HSA-209543;p75NTR recruits signalling complexes;5;14;35,71
+R-HSA-937039;IRAK1 recruits IKK complex;5;14;35,71
+R-HSA-975144;IRAK1 recruits IKK complex upon TLR7/8 or 9 stimulation;5;14;35,71
+R-HSA-9656223;Signaling by RAF1 mutants;15;42;35,71
+R-HSA-177504;Retrograde neurotrophin signalling;5;14;35,71
+R-HSA-418885;DCC mediated attractive signaling;5;14;35,71
+R-HSA-6804116;TP53 Regulates Transcription of Genes Involved in G1 Cell Cycle Arrest;5;14;35,71
+R-HSA-166662;Lectin pathway of complement activation;5;14;35,71
+R-HSA-3371568;Attenuation phase;5;14;35,71
+R-HSA-71240;Tryptophan catabolism;5;14;35,71
+R-HSA-156581;Methylation;5;14;35,71
+R-HSA-9759194;Nuclear events mediated by NFE2L2;31;87;35,63
+R-HSA-9012999;RHO GTPase cycle;161;452;35,62
+R-HSA-917977;Transferrin endocytosis and recycling;11;31;35,48
+R-HSA-166166;MyD88-independent TLR4 cascade ;39;110;35,45
+R-HSA-937061;TRIF (TICAM1)-mediated TLR4 signaling ;39;110;35,45
+R-HSA-109582;Hemostasis;257;727;35,35
+R-HSA-9933947;Formation of the non-canonical BAF (ncBAF) complex;6;17;35,29
+R-HSA-193639;p75NTR signals via NF-kB;6;17;35,29
+R-HSA-1502540;Signaling by Activin;6;17;35,29
+R-HSA-9754189;Germ layer formation at gastrulation;6;17;35,29
+R-HSA-8934593;Regulation of RUNX1 Expression and Activity;6;17;35,29
+R-HSA-2514856;The phototransduction cascade;12;34;35,29
+R-HSA-5663084;Diseases of carbohydrate metabolism;12;34;35,29
+R-HSA-9018677;Biosynthesis of DHA-derived SPMs;6;17;35,29
+R-HSA-168249;Innate Immune System;423;1201;35,22
+R-HSA-5620924;Intraflagellar transport;19;54;35,19
+R-HSA-432720;Lysosome Vesicle Biogenesis;13;37;35,14
+R-HSA-1793185;Chondroitin sulfate/dermatan sulfate metabolism;13;37;35,14
+R-HSA-170834;Signaling by TGF-beta Receptor Complex;33;94;35,11
+R-HSA-3371497;HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand;20;57;35,09
+R-HSA-5083632;Defective C1GALT1C1 causes TNPS;7;20;35
+R-HSA-2028269;Signaling by Hippo;7;20;35
+R-HSA-9013695;NOTCH4 Intracellular Domain Regulates Transcription;7;20;35
+R-HSA-9854311;Maturation of TCA enzymes and regulation of TCA cycle;7;20;35
+R-HSA-9830369;Kidney development;16;46;34,78
+R-HSA-448424;Interleukin-17 signaling;25;72;34,72
+R-HSA-1236975;Antigen processing-Cross presentation;35;101;34,65
+R-HSA-174411;Polymerase switching on the C-strand of the telomere;9;26;34,62
+R-HSA-9833482;PKR-mediated signaling;28;81;34,57
+R-HSA-9638630;Attachment of bacteria to epithelial cells;10;29;34,48
+R-HSA-389357;CD28 dependent PI3K/Akt signaling;10;29;34,48
+R-HSA-5218920;VEGFR2 mediated vascular permeability;10;29;34,48
+R-HSA-5656169;Termination of translesion DNA synthesis;11;32;34,38
+R-HSA-8941326;RUNX2 regulates bone development;11;32;34,38
+R-HSA-196849;Metabolism of water-soluble vitamins and cofactors;44;128;34,38
+R-HSA-8856688;Golgi-to-ER retrograde transport;47;137;34,31
+R-HSA-5693568;Resolution of D-loop Structures through Holliday Junction Intermediates;12;35;34,29
+R-HSA-114604;GPVI-mediated activation cascade;12;35;34,29
+R-HSA-9833110;RSV-host interactions;37;108;34,26
+R-HSA-9755511;KEAP1-NFE2L2 pathway;39;114;34,21
+R-HSA-77289;Mitochondrial Fatty Acid Beta-Oxidation;13;38;34,21
+R-HSA-202733;Cell surface interactions at the vascular wall;84;246;34,15
+R-HSA-6811438;Intra-Golgi traffic;15;44;34,09
+R-HSA-199991;Membrane Trafficking;217;637;34,07
+R-HSA-9855142;Cellular responses to mechanical stimuli;35;103;33,98
+R-HSA-168164;Toll Like Receptor 3 (TLR3) Cascade;36;106;33,96
+R-HSA-181438;Toll Like Receptor 2 (TLR2) Cascade;40;118;33,9
+R-HSA-168179;Toll Like Receptor TLR1:TLR2 Cascade;40;118;33,9
+R-HSA-2142753;Arachidonate metabolism;20;59;33,9
+R-HSA-68877;Mitotic Prometaphase;69;204;33,82
+R-HSA-162582;Signal Transduction;881;2612;33,73
+R-HSA-9006936;Signaling by TGFB family members;53;158;33,54
+R-HSA-9711123;Cellular response to chemical stress;67;200;33,5
+R-HSA-110314;Recognition of DNA damage by PCNA-containing replication complex;10;30;33,33
+R-HSA-9709603;Impaired BRCA2 binding to PALB2;8;24;33,33
+R-HSA-4755510;SUMOylation of immune response proteins;4;12;33,33
+R-HSA-426486;Small interfering RNA (siRNA) biogenesis;3;9;33,33
+R-HSA-9913351;Formation of the dystrophin-glycoprotein complex (DGC);12;36;33,33
+R-HSA-9692913;SARS-CoV-1-mediated effects on programmed cell death;2;6;33,33
+R-HSA-5339717;Signaling by LRP5 mutants ;2;6;33,33
+R-HSA-3065679;SUMO is proteolytically processed;2;6;33,33
+R-HSA-9705677;SARS-CoV-2 targets PDZ proteins in cell-cell junction;2;6;33,33
+R-HSA-5689877;Josephin domain DUBs;4;12;33,33
+R-HSA-9762292;Regulation of CDH11 function;4;12;33,33
+R-HSA-8942233;Intestinal infectious diseases;1;3;33,33
+R-HSA-205017;NFG and proNGF binds to p75NTR;1;3;33,33
+R-HSA-163282;Mitochondrial transcription initiation;1;3;33,33
+R-HSA-164939;Nef mediated downregulation of CD28 cell surface expression;1;3;33,33
+R-HSA-9636667;Manipulation of host energy metabolism;1;3;33,33
+R-HSA-190827;Transport of connexins along the secretory pathway;1;3;33,33
+R-HSA-9635644;Inhibition of membrane repair;1;3;33,33
+R-HSA-190704;Oligomerization of connexins into connexons;1;3;33,33
+R-HSA-352238;Breakdown of the nuclear lamina;1;3;33,33
+R-HSA-8849932;Synaptic adhesion-like molecules;7;21;33,33
+R-HSA-447041;CHL1 interactions;3;9;33,33
+R-HSA-8948747;Regulation of PTEN localization;3;9;33,33
+R-HSA-5666185;RHO GTPases Activate Rhotekin and Rhophilins;3;9;33,33
+R-HSA-9758274;Regulation of NF-kappa B signaling;6;18;33,33
+R-HSA-9035034;RHOF GTPase cycle;14;42;33,33
+R-HSA-111453;BH3-only proteins associate with and inactivate anti-apoptotic BCL-2 members;3;9;33,33
+R-HSA-975163;IRAK2 mediated activation of TAK1 complex upon TLR7/8 or 9 stimulation;5;15;33,33
+R-HSA-5620916;VxPx cargo-targeting to cilium;7;21;33,33
+R-HSA-5083633;Defective POMT1 causes MDDGA1, MDDGB1 and MDDGC1;1;3;33,33
+R-HSA-5627083;RHO GTPases regulate CFTR trafficking;1;3;33,33
+R-HSA-5083629;Defective POMT2 causes MDDGA2, MDDGB2 and MDDGC2;1;3;33,33
+R-HSA-9708296;tRNA-derived small RNA (tsRNA or tRNA-related fragment, tRF) biogenesis;1;3;33,33
+R-HSA-844615;The AIM2 inflammasome;1;3;33,33
+R-HSA-171286;Synthesis and processing of ENV and VPU;1;3;33,33
+R-HSA-8849470;PTK6 Regulates Cell Cycle;2;6;33,33
+R-HSA-9860276;SLC15A4:TASL-dependent IRF5 activation;2;6;33,33
+R-HSA-111447;Activation of BAD and translocation to mitochondria ;5;15;33,33
+R-HSA-114452;Activation of BH3-only proteins;10;30;33,33
+R-HSA-9613354;Lipophagy;3;9;33,33
+R-HSA-9840373;Cellular response to mitochondrial stress;3;9;33,33
+R-HSA-422475;Axon guidance;180;540;33,33
+R-HSA-6804757;Regulation of TP53 Degradation;12;36;33,33
+R-HSA-163615;PKA activation;6;18;33,33
+R-HSA-9027276;Erythropoietin activates Phosphoinositide-3-kinase (PI3K);4;12;33,33
+R-HSA-73893;DNA Damage Bypass;16;48;33,33
+R-HSA-442982;Ras activation upon Ca2+ influx through NMDA receptor;7;21;33,33
+R-HSA-2022870;CS-GAG biosynthesis;7;21;33,33
+R-HSA-9706369;Negative regulation of FLT3;5;15;33,33
+R-HSA-169893;Prolonged ERK activation events;5;15;33,33
+R-HSA-8849471;PTK6 Regulates RHO GTPases, RAS GTPase and MAP kinases;5;15;33,33
+R-HSA-9022702;MECP2 regulates transcription of neuronal ligands;3;9;33,33
+R-HSA-110313;Translesion synthesis by Y family DNA polymerases bypasses lesions on DNA template;13;39;33,33
+R-HSA-2243919;Crosslinking of collagen fibrils;6;18;33,33
+R-HSA-1912420;Pre-NOTCH Processing in Golgi;6;18;33,33
+R-HSA-9673766;Signaling by cytosolic PDGFRA and PDGFRB fusion proteins;1;3;33,33
+R-HSA-392023;Adrenaline signalling through Alpha-2 adrenergic receptor;1;3;33,33
+R-HSA-111446;Activation of BIM and translocation to mitochondria ;1;3;33,33
+R-HSA-8853336;Signaling by plasma membrane FGFR1 fusions;1;3;33,33
+R-HSA-198745;Signalling to STAT3;1;3;33,33
+R-HSA-427589;Type II Na+/Pi cotransporters;1;3;33,33
+R-HSA-9854907;Regulation of MITF-M dependent genes involved in metabolism;1;3;33,33
+R-HSA-445989;TAK1-dependent IKK and NF-kappa-B activation  ;15;45;33,33
+R-HSA-170968;Frs2-mediated activation;4;12;33,33
+R-HSA-389359;CD28 dependent Vav1 pathway;4;12;33,33
+R-HSA-381033;ATF6 (ATF6-alpha) activates chaperones;4;12;33,33
+R-HSA-9683610;Maturation of nucleoprotein;4;12;33,33
+R-HSA-430039;mRNA decay by 5' to 3' exoribonuclease;5;15;33,33
+R-HSA-9824585;Regulation of MITF-M-dependent genes involved in pigmentation;14;42;33,33
+R-HSA-8964046;VLDL clearance;2;6;33,33
+R-HSA-8931987;RUNX1 regulates estrogen receptor mediated transcription;2;6;33,33
+R-HSA-9032845;Activated NTRK2 signals through CDK5;2;6;33,33
+R-HSA-8949275;RUNX3 Regulates Immune Response and Cell Migration;2;6;33,33
+R-HSA-9830674;Formation of the ureteric bud;7;21;33,33
+R-HSA-5660489;MTF1 activates gene expression;1;3;33,33
+R-HSA-1169092;Activation of RAS in B cells;2;6;33,33
+R-HSA-180024;DARPP-32 events;8;24;33,33
+R-HSA-180786;Extension of Telomeres;17;51;33,33
+R-HSA-8951936;RUNX3 regulates p14-ARF;3;9;33,33
+R-HSA-8849472;PTK6 Down-Regulation;1;3;33,33
+R-HSA-9682385;FLT3 signaling in disease;10;30;33,33
+R-HSA-6811555;PI5P Regulates TP53 Acetylation;3;9;33,33
+R-HSA-901032;ER Quality Control Compartment (ERQC);7;21;33,33
+R-HSA-6799990;Metal sequestration by antimicrobial proteins;2;6;33,33
+R-HSA-5635851;GLI proteins bind promoters of Hh responsive genes to promote transcription;1;3;33,33
+R-HSA-193681;Ceramide signalling;1;3;33,33
+R-HSA-9031628;NGF-stimulated transcription;13;39;33,33
+R-HSA-1483115;Hydrolysis of LPC;3;9;33,33
+R-HSA-9831926;Nephron development;4;12;33,33
+R-HSA-5653890;Lactose synthesis;1;3;33,33
+R-HSA-434313;Intracellular metabolism of fatty acids regulates insulin secretion;1;3;33,33
+R-HSA-9754706;Atorvastatin ADME;3;9;33,33
+R-HSA-964827;Progressive trimming of alpha-1,2-linked mannose residues from Man9/8/7GlcNAc2 to produce Man5GlcNAc2;1;3;33,33
+R-HSA-446205;Synthesis of GDP-mannose;2;6;33,33
+R-HSA-193144;Estrogen biosynthesis;2;6;33,33
+R-HSA-71384;Ethanol oxidation;4;12;33,33
+R-HSA-9858328;OADH complex synthesizes glutaryl-CoA from 2-OA;1;3;33,33
+R-HSA-379397;Enzymatic degradation of dopamine by COMT;1;3;33,33
+R-HSA-428359;Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) bind RNA;1;3;33,33
+R-HSA-5676934;Protein repair;2;6;33,33
+R-HSA-9909620;Regulation of PD-L1(CD274) translation;3;9;33,33
+R-HSA-6782861;Synthesis of wybutosine at G37 of tRNA(Phe);2;6;33,33
+R-HSA-70370;Galactose catabolism;2;6;33,33
+R-HSA-9027307;Biosynthesis of maresin-like SPMs;2;6;33,33
+R-HSA-211916;Vitamins;2;6;33,33
+R-HSA-1614517;Sulfide oxidation to sulfate;2;6;33,33
+R-HSA-2142770;Synthesis of 15-eicosatetraenoic acid derivatives;2;6;33,33
+R-HSA-380615;Serotonin clearance from the synaptic cleft;1;3;33,33
+R-HSA-8943723;Regulation of PTEN mRNA translation;3;9;33,33
+R-HSA-9033807;ABO blood group biosynthesis;1;3;33,33
+R-HSA-500753;Pyrimidine biosynthesis;1;3;33,33
+R-HSA-189451;Heme biosynthesis;5;15;33,33
+R-HSA-9018679;Biosynthesis of EPA-derived SPMs;2;6;33,33
+R-HSA-1614558;Degradation of cysteine and homocysteine;5;15;33,33
+R-HSA-1630316;Glycosaminoglycan metabolism;45;136;33,09
+R-HSA-168188;Toll Like Receptor TLR6:TLR2 Cascade;38;115;33,04
+R-HSA-166058;MyD88:MAL(TIRAP) cascade initiated on plasma membrane;38;115;33,04
+R-HSA-6811434;COPI-dependent Golgi-to-ER retrograde traffic;34;103;33,01
+R-HSA-9856651;MITF-M-dependent gene expression;34;103;33,01
+R-HSA-69275;G2/M Transition;63;191;32,98
+R-HSA-917937;Iron uptake and transport;19;58;32,76
+R-HSA-6791312;TP53 Regulates Transcription of Cell Cycle Genes;16;49;32,65
+R-HSA-453274;Mitotic G2-G2/M phases;63;193;32,64
+R-HSA-187037;Signaling by NTRK1 (TRKA);38;117;32,48
+R-HSA-1852241;Organelle biogenesis and maintenance;97;299;32,44
+R-HSA-5685938;HDR through Single Strand Annealing (SSA);12;37;32,43
+R-HSA-6806003;Regulation of TP53 Expression and Degradation;12;37;32,43
+R-HSA-1638074;Keratan sulfate/keratin metabolism;12;37;32,43
+R-HSA-975138;TRAF6 mediated induction of NFkB and MAP kinases upon TLR7/8 or 9 activation;33;102;32,35
+R-HSA-5579029;Metabolic disorders of biological oxidation enzymes;11;34;32,35
+R-HSA-9675108;Nervous system development;183;566;32,33
+R-HSA-9932451;SWI/SNF chromatin remodelers;10;31;32,26
+R-HSA-9932444;ATP-dependent chromatin remodelers;10;31;32,26
+R-HSA-917729;Endosomal Sorting Complex Required For Transport (ESCRT);10;31;32,26
+R-HSA-350054;Notch-HLH transcription pathway;9;28;32,14
+R-HSA-6802957;Oncogenic MAPK signaling;27;84;32,14
+R-HSA-8963743;Digestion and absorption;9;28;32,14
+R-HSA-9692916;SARS-CoV-1 activates/modulates innate immune responses;17;53;32,08
+R-HSA-6811436;COPI-independent Golgi-to-ER retrograde traffic;17;53;32,08
+R-HSA-975155;MyD88 dependent cascade initiated on endosome;33;103;32,04
+R-HSA-375276;Peptide ligand-binding receptors;64;200;32
+R-HSA-389356;Co-stimulation by CD28;16;50;32
+R-HSA-1266695;Interleukin-7 signaling;8;25;32
+R-HSA-9013508;NOTCH3 Intracellular Domain Regulates Transcription;8;25;32
+R-HSA-4420097;VEGFA-VEGFR2 Pathway;32;100;32
+R-HSA-5653656;Vesicle-mediated transport;243;763;31,85
+R-HSA-164938;Nef-mediates down modulation of cell surface receptors by recruiting them to clathrin adapters;7;22;31,82
+R-HSA-3899300;SUMOylation of transcription cofactors;14;44;31,82
+R-HSA-912631;Regulation of signaling by CBL;7;22;31,82
+R-HSA-9646399;Aggrephagy;14;44;31,82
+R-HSA-9013404;RAC2 GTPase cycle;28;88;31,82
+R-HSA-5621575;CD209 (DC-SIGN) signaling;7;22;31,82
+R-HSA-186712;Regulation of beta-cell development;14;44;31,82
+R-HSA-1280218;Adaptive Immune System;315;991;31,79
+R-HSA-8878166;Transcriptional regulation by RUNX2;34;107;31,78
+R-HSA-1236974;ER-Phagosome pathway;27;85;31,76
+R-HSA-165159;MTOR signalling;13;41;31,71
+R-HSA-1483249;Inositol phosphate metabolism;26;82;31,71
+R-HSA-6794361;Neurexins and neuroligins;19;60;31,67
+R-HSA-9933946;Formation of the embryonic stem cell BAF (esBAF) complex;6;19;31,58
+R-HSA-5083636;Defective GALNT12 causes CRCS1;6;19;31,58
+R-HSA-6804760;Regulation of TP53 Activity through Methylation;6;19;31,58
+R-HSA-881907;Gastrin-CREB signalling pathway via PKC and MAPK;6;19;31,58
+R-HSA-9820952;Respiratory Syncytial Virus Infection Pathway;42;133;31,58
+R-HSA-8963898;Plasma lipoprotein assembly;6;19;31,58
+R-HSA-888590;GABA synthesis, release, reuptake and degradation;6;19;31,58
+R-HSA-9029569;NR1H3 & NR1H2 regulate gene expression linked to cholesterol transport and efflux;12;38;31,58
+R-HSA-8979227;Triglyceride metabolism;12;38;31,58
+R-HSA-156584;Cytosolic sulfonation of small molecules;6;19;31,58
+R-HSA-2682334;EPH-Ephrin signaling;29;92;31,52
+R-HSA-9931509;Expression of BMAL (ARNTL), CLOCK, and NPAS2;11;35;31,43
+R-HSA-532668;N-glycan trimming in the ER and Calnexin/Calreticulin cycle;11;35;31,43
+R-HSA-9020702;Interleukin-1 signaling;32;102;31,37
+R-HSA-2559584;Formation of Senescence-Associated Heterochromatin Foci (SAHF);5;16;31,25
+R-HSA-5576892;Phase 0 - rapid depolarisation;10;32;31,25
+R-HSA-5684264;MAP3K8 (TPL2)-dependent MAPK1/3 activation;5;16;31,25
+R-HSA-399956;CRMPs in Sema3A signaling;5;16;31,25
+R-HSA-937072;TRAF6-mediated induction of TAK1 complex within TLR4 complex;5;16;31,25
+R-HSA-1295596;Spry regulation of FGF signaling;5;16;31,25
+R-HSA-110312;Translesion synthesis by REV1;5;16;31,25
+R-HSA-399954;Sema3A PAK dependent Axon repulsion;5;16;31,25
+R-HSA-392517;Rap1 signalling;5;16;31,25
+R-HSA-9694631;Maturation of nucleoprotein;5;16;31,25
+R-HSA-9024446;NR1H2 and NR1H3-mediated signaling;15;48;31,25
+R-HSA-9860931;Response of endothelial cells to shear stress;29;93;31,18
+R-HSA-163841;Gamma carboxylation, hypusinylation, hydroxylation, and arylsulfatase activation;19;61;31,15
+R-HSA-8854214;TBC/RABGAPs;14;45;31,11
+R-HSA-1482839;Acyl chain remodelling of PE;9;29;31,03
+R-HSA-9730414;MITF-M-regulated melanocyte development;48;155;30,97
+R-HSA-9696264;RND3 GTPase cycle;13;42;30,95
+R-HSA-3769402;Deactivation of the beta-catenin transactivating complex;13;42;30,95
+R-HSA-373080;Class B/2 (Secretin family receptors);30;97;30,93
+R-HSA-397014;Muscle contraction;63;204;30,88
+R-HSA-168181;Toll Like Receptor 7/8 (TLR7/8) Cascade;33;107;30,84
+R-HSA-9693928;Defective RIPK1-mediated regulated necrosis;4;13;30,77
+R-HSA-179409;APC-Cdc20 mediated degradation of Nek2A;8;26;30,77
+R-HSA-375281;Hormone ligand-binding receptors;4;13;30,77
+R-HSA-428540;Activation of RAC1;4;13;30,77
+R-HSA-209560;NF-kB is activated and signals survival;4;13;30,77
+R-HSA-977068;Termination of O-glycan biosynthesis;8;26;30,77
+R-HSA-879415;Advanced glycosylation endproduct receptor signaling;4;13;30,77
+R-HSA-9673767;Signaling by PDGFRA transmembrane, juxtamembrane and kinase domain mutants;4;13;30,77
+R-HSA-9673770;Signaling by PDGFRA extracellular domain mutants;4;13;30,77
+R-HSA-9768759;Regulation of NPAS4 gene expression;4;13;30,77
+R-HSA-901042;Calnexin/calreticulin cycle;8;26;30,77
+R-HSA-2474795;Diseases associated with visual transduction;4;13;30,77
+R-HSA-9675143;Diseases of the neuronal system;4;13;30,77
+R-HSA-2453864;Retinoid cycle disease events;4;13;30,77
+R-HSA-1483213;Synthesis of PE;4;13;30,77
+R-HSA-2046106;alpha-linolenic acid (ALA) metabolism;4;13;30,77
+R-HSA-2046104;alpha-linolenic (omega3) and linoleic (omega6) acid metabolism;4;13;30,77
+R-HSA-194315;Signaling by Rho GTPases;208;677;30,72
+R-HSA-1980143;Signaling by NOTCH1;23;75;30,67
+R-HSA-975871;MyD88 cascade initiated on plasma membrane;30;98;30,61
+R-HSA-168142;Toll Like Receptor 10 (TLR10) Cascade;30;98;30,61
+R-HSA-168176;Toll Like Receptor 5 (TLR5) Cascade;30;98;30,61
+R-HSA-9716542;Signaling by Rho GTPases, Miro GTPases and RHOBTB3;212;693;30,59
+R-HSA-1980145;Signaling by NOTCH2;11;36;30,56
+R-HSA-9705671;SARS-CoV-2 activates/modulates innate and adaptive immune responses;44;144;30,56
+R-HSA-9013422;RHOBTB1 GTPase cycle;7;23;30,43
+R-HSA-450302;activated TAK1 mediates p38 MAPK activation;7;23;30,43
+R-HSA-5685942;HDR through Homologous Recombination (HRR);21;69;30,43
+R-HSA-212676;Dopamine Neurotransmitter Release Cycle;7;23;30,43
+R-HSA-204005;COPII-mediated vesicle transport;21;69;30,43
+R-HSA-9662361;Sensory processing of sound by outer hair cells of the cochlea;17;56;30,36
+R-HSA-4085001;Sialic acid metabolism;10;33;30,3
+R-HSA-9013405;RHOD GTPase cycle;16;53;30,19
+R-HSA-167590;Nef Mediated CD4 Down-regulation;3;10;30
+R-HSA-2470946;Cohesin Loading onto Chromatin;3;10;30
+R-HSA-1462054;Alpha-defensins;3;10;30
+R-HSA-2151209;Activation of PPARGC1A (PGC-1alpha) by phosphorylation;3;10;30
+R-HSA-451308;Activation of Ca-permeable Kainate Receptor;3;10;30
+R-HSA-74749;Signal attenuation;3;10;30
+R-HSA-3215018;Processing and activation of SUMO;3;10;30
+R-HSA-416572;Sema4D induced cell migration and growth-cone collapse;6;20;30
+R-HSA-451306;Ionotropic activity of kainate receptors;3;10;30
+R-HSA-9706019;RHOBTB3 ATPase cycle;3;10;30
+R-HSA-111931;PKA-mediated phosphorylation of CREB;6;20;30
+R-HSA-418890;Role of second messengers in netrin-1 signaling;3;10;30
+R-HSA-6804758;Regulation of TP53 Activity through Acetylation;9;30;30
+R-HSA-168138;Toll Like Receptor 9 (TLR9) Cascade;33;110;30
+R-HSA-9857492;Protein lipoylation;3;10;30
+R-HSA-399997;Acetylcholine regulates insulin secretion;3;10;30
+R-HSA-9913635;Strand-asynchronous mitochondrial DNA replication;3;10;30
+R-HSA-71288;Creatine metabolism;3;10;30
+R-HSA-199220;Vitamin B5 (pantothenate) metabolism;6;20;30
+R-HSA-2142845;Hyaluronan metabolism;6;20;30
+R-HSA-194002;Glucocorticoid biosynthesis;3;10;30
+R-HSA-1855167;Synthesis of pyrophosphates in the cytosol;3;10;30
+R-HSA-74182;Ketone body metabolism;3;10;30
+R-HSA-70635;Urea cycle;3;10;30
+R-HSA-9757110;Prednisone ADME;3;10;30
+R-HSA-1474151;Tetrahydrobiopterin (BH4) synthesis, recycling, salvage and regulation;3;10;30
+R-HSA-2393930;Phosphate bond hydrolysis by NUDT proteins;3;10;30
+R-HSA-2990846;SUMOylation;54;181;29,83
+R-HSA-438064;Post NMDA receptor activation events;25;84;29,76
+R-HSA-597592;Post-translational protein modification;441;1483;29,74
+R-HSA-111996;Ca-dependent events;11;37;29,73
+R-HSA-3108232;SUMO E3 ligases SUMOylate target proteins;52;175;29,71
+R-HSA-5693532;DNA Double-Strand Break Repair;45;152;29,61
+R-HSA-877300;Interferon gamma signaling;29;98;29,59
+R-HSA-5693538;Homology Directed Repair;36;122;29,51
+R-HSA-1266738;Developmental Biology;437;1483;29,47
+R-HSA-9661069;Defective binding of RB1 mutants to E2F1,(E2F2, E2F3);5;17;29,41
+R-HSA-9659787;Aberrant regulation of mitotic G1/S transition in cancer due to RB1 defects;5;17;29,41
+R-HSA-5656121;Translesion synthesis by POLI;5;17;29,41
+R-HSA-450604;KSRP (KHSRP) binds and destabilizes mRNA;5;17;29,41
+R-HSA-5655862;Translesion synthesis by POLK;5;17;29,41
+R-HSA-6807878;COPI-mediated anterograde transport;30;102;29,41
+R-HSA-8953750;Transcriptional Regulation by E2F6;10;34;29,41
+R-HSA-202131;Metabolism of nitric oxide: NOS3 activation and regulation;5;17;29,41
+R-HSA-71403;Citric acid cycle (TCA cycle);10;34;29,41
+R-HSA-3371453;Regulation of HSF1-mediated heat shock response;22;75;29,33
+R-HSA-1660662;Glycosphingolipid metabolism;17;58;29,31
+R-HSA-9701190;Defective homologous recombination repair (HRR) due to BRCA2 loss of function;12;41;29,27
+R-HSA-9675136;Diseases of DNA Double-Strand Break Repair;12;41;29,27
+R-HSA-1489509;DAG and IP3 signaling;12;41;29,27
+R-HSA-8939211;ESR-mediated signaling;57;195;29,23
+R-HSA-446219;Synthesis of substrates in N-glycan biosythesis;19;65;29,23
+R-HSA-202403;TCR signaling;33;113;29,2
+R-HSA-166208;mTORC1-mediated signalling;7;24;29,17
+R-HSA-5632684;Hedgehog 'on' state;21;72;29,17
+R-HSA-1445148;Translocation of SLC2A4 (GLUT4) to the plasma membrane;21;72;29,17
+R-HSA-210500;Glutamate Neurotransmitter Release Cycle;7;24;29,17
+R-HSA-379716;Cytosolic tRNA aminoacylation;7;24;29,17
+R-HSA-5173105;O-linked glycosylation;37;127;29,13
+R-HSA-450282;MAPK targets/ Nuclear events mediated by MAP kinases;9;31;29,03
+R-HSA-983170;Antigen Presentation: Folding, assembly and peptide loading of class I MHC;9;31;29,03
+R-HSA-5688426;Deubiquitination;78;269;29
+R-HSA-9675126;Diseases of mitotic cell cycle;11;38;28,95
+R-HSA-913531;Interferon Signaling;85;294;28,91
+R-HSA-8953897;Cellular responses to stimuli;256;888;28,83
+R-HSA-392499;Metabolism of proteins;609;2113;28,82
+R-HSA-416482;G alpha (12/13) signalling events;23;80;28,75
+R-HSA-983231;Factors involved in megakaryocyte development and platelet production;46;160;28,75
+R-HSA-157118;Signaling by NOTCH;57;199;28,64
+R-HSA-426496;Post-transcriptional silencing by small RNAs;2;7;28,57
+R-HSA-3065678;SUMO is transferred from E1 to E2 (UBE2I, UBC9);2;7;28,57
+R-HSA-5682910;LGI-ADAM interactions;4;14;28,57
+R-HSA-141430;Inactivation of APC/C via direct inhibition of the APC/C complex;6;21;28,57
+R-HSA-141405;Inhibition of the proteolytic activity of APC/C required for the onset of anaphase by mitotic spindle checkpoint components;6;21;28,57
+R-HSA-9709570;Impaired BRCA2 binding to RAD51;10;35;28,57
+R-HSA-4641263;Regulation of FZD by ubiquitination;6;21;28,57
+R-HSA-9833576;CDH11 homotypic and heterotypic interactions;2;7;28,57
+R-HSA-9842663;Signaling by LTK;4;14;28,57
+R-HSA-9931530;Phosphorylation and nuclear translocation of the CRY:PER:kinase complex;4;14;28,57
+R-HSA-199920;CREB phosphorylation;2;7;28,57
+R-HSA-162658;Golgi Cisternae Pericentriolar Stack Reorganization;4;14;28,57
+R-HSA-9930044;Nuclear RNA decay;10;35;28,57
+R-HSA-5336415;Uptake and function of diphtheria toxin;2;7;28,57
+R-HSA-426117;Cation-coupled Chloride cotransporters;2;7;28,57
+R-HSA-5673000;RAF activation;10;35;28,57
+R-HSA-437239;Recycling pathway of L1;14;49;28,57
+R-HSA-450294;MAP kinase activation;18;63;28,57
+R-HSA-9013419;RHOT2 GTPase cycle;2;7;28,57
+R-HSA-9617324;Negative regulation of NMDA receptor-mediated neuronal transmission;6;21;28,57
+R-HSA-111933;Calmodulin induced events;10;35;28,57
+R-HSA-111997;CaM pathway;10;35;28,57
+R-HSA-170984;ARMS-mediated activation;2;7;28,57
+R-HSA-9619229;Activation of RAC1 downstream of NMDARs;2;7;28,57
+R-HSA-9634635;Estrogen-stimulated signaling through PRKCZ;2;7;28,57
+R-HSA-5358606;Mismatch repair (MMR) directed by MSH2:MSH3 (MutSbeta);4;14;28,57
+R-HSA-5358565;Mismatch repair (MMR) directed by MSH2:MSH6 (MutSalpha);4;14;28,57
+R-HSA-73943;Reversal of alkylation damage by DNA dioxygenases;2;7;28,57
+R-HSA-6814848;Glycerophospholipid catabolism;2;7;28,57
+R-HSA-112043;PLC beta mediated events;14;49;28,57
+R-HSA-2142712;Synthesis of 12-eicosatetraenoic acid derivatives;2;7;28,57
+R-HSA-1483191;Synthesis of PC;8;28;28,57
+R-HSA-70895;Branched-chain amino acid catabolism;6;21;28,57
+R-HSA-2262752;Cellular responses to stress;221;777;28,44
+R-HSA-3108214;SUMOylation of DNA damage response and repair proteins;23;81;28,4
+R-HSA-1169410;Antiviral mechanism by IFN-stimulated genes;46;162;28,4
+R-HSA-5663220;RHO GTPases Activate Formins;40;141;28,37
+R-HSA-9764561;Regulation of CDH1 Function;17;60;28,33
+R-HSA-9675135;Diseases of DNA repair;15;53;28,3
+R-HSA-9766229;Degradation of CDH1;15;53;28,3
+R-HSA-8955332;Carboxyterminal post-translational modifications of tubulin;13;46;28,26
+R-HSA-5607764;CLEC7A (Dectin-1) signaling;24;85;28,24
+R-HSA-390471;Association of TriC/CCT with target proteins during biosynthesis;11;39;28,21
+R-HSA-199977;ER to Golgi Anterograde Transport;44;156;28,21
+R-HSA-1483166;Synthesis of PA;11;39;28,21
+R-HSA-69190;DNA strand elongation;9;32;28,12
+R-HSA-9668328;Sealing of the nuclear envelope (NE) by ESCRT-III;9;32;28,12
+R-HSA-2151201;Transcriptional activation of mitochondrial biogenesis;16;57;28,07
+R-HSA-69618;Mitotic Spindle Checkpoint;31;111;27,93
+R-HSA-5693579;Homologous DNA Pairing and Strand Exchange;12;43;27,91
+R-HSA-6809371;Formation of the cornified envelope;36;129;27,91
+R-HSA-8878159;Transcriptional regulation by RUNX3;24;86;27,91
+R-HSA-198725;Nuclear Events (kinase and transcription factor activation);17;61;27,87
+R-HSA-422356;Regulation of insulin secretion;22;79;27,85
+R-HSA-442755;Activation of NMDA receptors and postsynaptic events;27;97;27,84
+R-HSA-69278;Cell Cycle, Mitotic;147;528;27,84
+R-HSA-948021;Transport to the Golgi and subsequent modification;52;187;27,81
+R-HSA-9933939;Formation of the polybromo-BAF (pBAF) complex;5;18;27,78
+R-HSA-9687139;Aberrant regulation of mitotic cell cycle due to RB1 defects;10;36;27,78
+R-HSA-6804114;TP53 Regulates Transcription of Genes Involved in G2 Cell Cycle Arrest;5;18;27,78
+R-HSA-164378;PKA activation in glucagon signalling;5;18;27,78
+R-HSA-9931953;Biofilm formation;10;36;27,78
+R-HSA-3700989;Transcriptional Regulation by TP53;100;361;27,7
+R-HSA-913709;O-linked glycosylation of mucins;18;65;27,69
+R-HSA-141444;Amplification  of signal from unattached  kinetochores via a MAD2  inhibitory signal;26;94;27,66
+R-HSA-141424;Amplification of signal from the kinetochores;26;94;27,66
+R-HSA-71387;Metabolism of carbohydrates and carbohydrate derivatives;84;304;27,63
+R-HSA-202427;Phosphorylation of CD3 and TCR zeta chains;8;29;27,59
+R-HSA-5693567;HDR through Homologous Recombination (HRR) or Single Strand Annealing (SSA);32;116;27,59
+R-HSA-5693616;Presynaptic phase of homologous DNA pairing and strand exchange;11;40;27,5
+R-HSA-1169408;ISG15 antiviral mechanism;22;80;27,5
+R-HSA-909733;Interferon alpha/beta signaling;22;80;27,5
+R-HSA-400206;Regulation of lipid metabolism by PPARalpha;33;120;27,5
+R-HSA-2173793;Transcriptional activity of SMAD2/SMAD3:SMAD4 heterotrimer;14;51;27,45
+R-HSA-9006931;Signaling by Nuclear Receptors;74;270;27,41
+R-HSA-73884;Base Excision Repair;20;73;27,4
+R-HSA-381340;Transcriptional regulation of white adipocyte differentiation;23;84;27,38
+R-HSA-68886;M Phase;104;380;27,37
+R-HSA-3371556;Cellular response to heat stress;26;95;27,37
+R-HSA-1640170;Cell Cycle;182;665;27,37
+R-HSA-9648025;EML4 and NUDC in mitotic spindle formation;32;117;27,35
+R-HSA-164940;Nef mediated downregulation of MHC class I complex cell surface expression;3;11;27,27
+R-HSA-446107;Type I hemidesmosome assembly;3;11;27,27
+R-HSA-9839383;TGFBR3 PTM regulation;3;11;27,27
+R-HSA-2468052;Establishment of Sister Chromatid Cohesion;3;11;27,27
+R-HSA-9014325;TICAM1,TRAF6-dependent induction of TAK1 complex;3;11;27,27
+R-HSA-9020956;Interleukin-27 signaling;3;11;27,27
+R-HSA-8934903;Receptor Mediated Mitophagy;3;11;27,27
+R-HSA-9764562;Regulation of CDH1 mRNA translation by microRNAs;3;11;27,27
+R-HSA-196780;Biotin transport and metabolism;3;11;27,27
+R-HSA-9701898;STAT3 nuclear events downstream of ALK signaling;3;11;27,27
+R-HSA-2485179;Activation of the phototransduction cascade;3;11;27,27
+R-HSA-1660517;Synthesis of PIPs at the late endosome membrane;3;11;27,27
+R-HSA-400451;Free fatty acids regulate insulin secretion;3;11;27,27
+R-HSA-9937008;Mitochondrial mRNA modification;3;11;27,27
+R-HSA-390247;Beta-oxidation of very long chain fatty acids;3;11;27,27
+R-HSA-209776;Metabolism of amine-derived hormones;6;22;27,27
+R-HSA-9662360;Sensory processing of sound by inner hair cells of the cochlea;19;70;27,14
+R-HSA-1989781;PPARA activates gene expression;32;118;27,12
+R-HSA-9634597;GPER1 signaling;13;48;27,08
+R-HSA-5628897;TP53 Regulates Metabolic Genes;23;85;27,06
+R-HSA-9909396;Circadian clock;30;111;27,03
+R-HSA-5358351;Signaling by Hedgehog;37;137;27,01
+R-HSA-1234174;Cellular response to hypoxia;17;63;26,98
+R-HSA-9856649;Transcriptional and post-translational regulation of MITF-M expression and activity;17;63;26,98
+R-HSA-2467813;Separation of Sister Chromatids;48;178;26,97
+R-HSA-9907900;Proteasome assembly;14;52;26,92
+R-HSA-157858;Gap junction trafficking and regulation;14;52;26,92
+R-HSA-975576;N-glycan antennae elongation in the medial/trans-Golgi;7;26;26,92
+R-HSA-1500931;Cell-Cell communication;83;309;26,86
+R-HSA-5696400;Dual Incision in GG-NER;11;41;26,83
+R-HSA-2500257;Resolution of Sister Chromatid Cohesion;34;127;26,77
+R-HSA-983169;Class I MHC mediated antigen processing & presentation;101;378;26,72
+R-HSA-2214320;Anchoring fibril formation;4;15;26,67
+R-HSA-3134975;Regulation of innate immune responses to cytosolic DNA;4;15;26,67
+R-HSA-5358508;Mismatch Repair;4;15;26,67
+R-HSA-9663891;Selective autophagy;24;90;26,67
+R-HSA-2555396;Mitotic Metaphase and Anaphase;60;225;26,67
+R-HSA-2162123;Synthesis of Prostaglandins (PG) and Thromboxanes (TX);4;15;26,67
+R-HSA-446203;Asparagine N-linked glycosylation;83;312;26,6
+R-HSA-1834949;Cytosolic sensors of pathogen-associated DNA ;17;64;26,56
+R-HSA-418555;G alpha (s) signalling events;43;162;26,54
+R-HSA-190828;Gap junction trafficking;13;49;26,53
+R-HSA-8878171;Transcriptional regulation by RUNX1;51;193;26,42
+R-HSA-68882;Mitotic Anaphase;59;224;26,34
+R-HSA-5696394;DNA Damage Recognition in GG-NER;10;38;26,32
+R-HSA-3928664;Ephrin signaling;5;19;26,32
+R-HSA-5627117;RHO GTPases Activate ROCKs;5;19;26,32
+R-HSA-9612973;Autophagy;42;160;26,25
+R-HSA-5633007;Regulation of TP53 Activity;42;160;26,25
+R-HSA-1430728;Metabolism;581;2214;26,24
+R-HSA-9696273;RND1 GTPase cycle;11;42;26,19
+R-HSA-5696399;Global Genome Nucleotide Excision Repair (GG-NER);22;84;26,19
+R-HSA-3928662;EPHB-mediated forward signaling;11;42;26,19
+R-HSA-5689880;Ub-specific processing proteases;50;191;26,18
+R-HSA-156580;Phase II - Conjugation of compounds;28;107;26,17
+R-HSA-8873719;RAB geranylgeranylation;17;65;26,15
+R-HSA-9839373;Signaling by TGFBR3;12;46;26,09
+R-HSA-1168372;Downstream signaling events of B Cell Receptor (BCR);18;69;26,09
+R-HSA-171319;Telomere Extension By Telomerase;6;23;26,09
+R-HSA-9748787;Azathioprine ADME;6;23;26,09
+R-HSA-4615885;SUMOylation of DNA replication proteins;13;50;26
+R-HSA-8978868;Fatty acid metabolism;46;177;25,99
+R-HSA-9694516;SARS-CoV-2 Infection;83;320;25,94
+R-HSA-112040;G-protein mediated events;14;54;25,93
+R-HSA-372790;Signaling by GPCR;185;715;25,87
+R-HSA-73894;DNA Repair;81;314;25,8
+R-HSA-9705683;SARS-CoV-2-host interactions;57;221;25,79
+R-HSA-4839726;Chromatin organization;65;253;25,69
+R-HSA-9659379;Sensory processing of sound;20;78;25,64
+R-HSA-1632852;Macroautophagy;37;145;25,52
+R-HSA-9837999;Mitochondrial protein degradation;25;98;25,51
+R-HSA-1592230;Mitochondrial biogenesis;25;98;25,51
+R-HSA-5621481;C-type lectin receptors (CLRs);41;161;25,47
+R-HSA-388396;GPCR downstream signalling;162;638;25,39
+R-HSA-450531;Regulation of mRNA stability by proteins that bind AU-rich elements;19;75;25,33
+R-HSA-4086400;PCP/CE pathway;20;79;25,32
+R-HSA-70171;Glycolysis;20;79;25,32
+R-HSA-9018519;Estrogen-dependent gene expression;30;119;25,21
+R-HSA-9007101;Rab regulation of trafficking;31;123;25,2
+R-HSA-5658034;HHAT G278V doesn't palmitoylate Hh-Np;1;4;25
+R-HSA-9839406;TGFBR3 regulates activin signaling;1;4;25
+R-HSA-75944;Transcription from mitochondrial promoters;1;4;25
+R-HSA-168277;Influenza Virus Induced Apoptosis;1;4;25
+R-HSA-75094;Formation of the Editosome;2;8;25
+R-HSA-5340588;Signaling by RNF43 mutants;2;8;25
+R-HSA-5362798;Release of Hh-Np from the secreting cell;2;8;25
+R-HSA-8866427;VLDLR internalisation and degradation;4;16;25
+R-HSA-4655427;SUMOylation of DNA methylation proteins;4;16;25
+R-HSA-9687136;Aberrant regulation of mitotic exit in cancer due to RB1 defects;5;20;25
+R-HSA-176412;Phosphorylation of the APC/C;5;20;25
+R-HSA-3232118;SUMOylation of transcription factors;5;20;25
+R-HSA-9818749;Regulation of NFE2L2 gene expression;2;8;25
+R-HSA-390666;Serotonin receptors;3;12;25
+R-HSA-174048;APC/C:Cdc20 mediated degradation of Cyclin B;6;24;25
+R-HSA-209563;Axonal growth stimulation;1;4;25
+R-HSA-8866906;TFAP2 (AP-2) family regulates transcription of other transcription factors;1;4;25
+R-HSA-390650;Histamine receptors;1;4;25
+R-HSA-167060;NGF processing;1;4;25
+R-HSA-9036866;Expression and Processing of Neurotrophins;1;4;25
+R-HSA-9636249;Inhibition of nitric oxide production;1;4;25
+R-HSA-112308;Presynaptic depolarization and calcium channel opening;3;12;25
+R-HSA-72200;mRNA Editing: C to U Conversion;2;8;25
+R-HSA-9726840;SHOC2 M1731 mutant abolishes MRAS complex function;2;8;25
+R-HSA-112412;SOS-mediated signalling;2;8;25
+R-HSA-190840;Microtubule-dependent trafficking of connexons from Golgi to the plasma membrane;5;20;25
+R-HSA-176407;Conversion from APC/C:Cdc20 to APC/C:Cdh1 in late anaphase;5;20;25
+R-HSA-9652169;Signaling by MAP2K mutants;1;4;25
+R-HSA-69200;Phosphorylation of proteins involved in G1/S transition by active Cyclin E:Cdk2 complexes;1;4;25
+R-HSA-9007892;Interleukin-38 signaling;1;4;25
+R-HSA-9726842;Gain-of-function MRAS complexes activate RAF signaling;2;8;25
+R-HSA-9660537;Signaling by MRAS-complex mutants;2;8;25
+R-HSA-442729;CREB1 phosphorylation through the activation of CaMKII/CaMKK/CaMKIV cascasde;2;8;25
+R-HSA-8939246;RUNX1 regulates transcription of genes involved in differentiation of myeloid cells;2;8;25
+R-HSA-8939242;RUNX1 regulates transcription of genes involved in differentiation of keratinocytes;2;8;25
+R-HSA-2197563;NOTCH2 intracellular domain regulates transcription;3;12;25
+R-HSA-8984722;Interleukin-35 Signalling;3;12;25
+R-HSA-190374;FGFR1c and Klotho ligand binding and activation;1;4;25
+R-HSA-165158;Activation of AKT2;1;4;25
+R-HSA-5250989;Toxicity of botulinum toxin type G (botG);1;4;25
+R-HSA-8849474;PTK6 Activates STAT3;1;4;25
+R-HSA-112409;RAF-independent MAPK1/3 activation;6;24;25
+R-HSA-9715370;Miro GTPase Cycle;2;8;25
+R-HSA-3323169;Defects in biotin (Btn) metabolism;2;8;25
+R-HSA-5658442;Regulation of RAS by GAPs;14;56;25
+R-HSA-9629569;Protein hydroxylation;5;20;25
+R-HSA-442720;CREB1 phosphorylation through the activation of Adenylate Cyclase;3;12;25
+R-HSA-9033241;Peroxisomal protein import;16;64;25
+R-HSA-5675221;Negative regulation of MAPK pathway;11;44;25
+R-HSA-156711;Polo-like kinase mediated events;4;16;25
+R-HSA-9818028;NFE2L2 regulates pentose phosphate pathway genes;2;8;25
+R-HSA-3214847;HATs acetylate histones;27;108;25
+R-HSA-9634600;Regulation of glycolysis by fructose 2,6-bisphosphate metabolism;3;12;25
+R-HSA-8932506;DAG1 core M1 glycosylations;1;4;25
+R-HSA-8943724;Regulation of PTEN gene transcription;15;60;25
+R-HSA-9931521;The CRY:PER:kinase complex represses transactivation by the BMAL:CLOCK (ARNTL:CLOCK) complex;3;12;25
+R-HSA-112126;ALKBH3 mediated reversal of alkylation damage;1;4;25
+R-HSA-9827857;Specification of primordial germ cells;3;12;25
+R-HSA-9703465;Signaling by FLT3 fusion proteins;5;20;25
+R-HSA-9911233;Expression of NOTCH2NL genes;1;4;25
+R-HSA-8853383;Lysosomal oligosaccharide catabolism;1;4;25
+R-HSA-5221030;TET1,2,3 and TDG demethylate DNA;1;4;25
+R-HSA-8948700;Competing endogenous RNAs (ceRNAs) regulate PTEN translation;2;8;25
+R-HSA-69205;G1/S-Specific Transcription;7;28;25
+R-HSA-434316;Fatty Acids bound to GPR40 (FFAR1) regulate insulin secretion;2;8;25
+R-HSA-77108;Utilization of Ketone Bodies;1;4;25
+R-HSA-1660516;Synthesis of PIPs at the early endosome membrane;4;16;25
+R-HSA-9931512;Phosphorylation of CLOCK, acetylation of BMAL1 (ARNTL) at target gene promoters;1;4;25
+R-HSA-9857377;Regulation of MITF-M-dependent genes involved in lysosome biogenesis and autophagy;3;12;25
+R-HSA-2142670;Synthesis of epoxy (EET) and dihydroxyeicosatrienoic acids (DHET);2;8;25
+R-HSA-9853506;OGDH complex synthesizes succinyl-CoA from 2-OG;1;4;25
+R-HSA-77111;Synthesis of Ketone Bodies;2;8;25
+R-HSA-379401;Dopamine clearance from the synaptic cleft;1;4;25
+R-HSA-947581;Molybdenum cofactor biosynthesis;2;8;25
+R-HSA-5609975;Diseases associated with glycosylation precursor biosynthesis;4;16;25
+R-HSA-8963693;Aspartate and asparagine metabolism;3;12;25
+R-HSA-140179;Amine Oxidase reactions;1;4;25
+R-HSA-388841;Regulation of T cell activation by CD28 family;61;244;25
+R-HSA-3371571;HSF1-dependent transactivation;6;24;25
+R-HSA-3371511;HSF1 activation;3;12;25
+R-HSA-71064;Lysine catabolism;3;12;25
+R-HSA-163685;Integration of energy metabolism;27;109;24,77
+R-HSA-211859;Biological oxidations;54;218;24,77
+R-HSA-5610787;Hedgehog 'off' state;25;101;24,75
+R-HSA-5576891;Cardiac conduction;32;130;24,62
+R-HSA-69580;p53-Dependent G1/S DNA damage checkpoint;13;53;24,53
+R-HSA-69563;p53-Dependent G1 DNA Damage Response;13;53;24,53
+R-HSA-1234176;Oxygen-dependent proline hydroxylation of Hypoxia-inducible Factor Alpha;13;53;24,53
+R-HSA-1461973;Defensins;12;49;24,49
+R-HSA-2122947;NOTCH1 Intracellular Domain Regulates Transcription;12;49;24,49
+R-HSA-1643685;Disease;576;2353;24,48
+R-HSA-8941858;Regulation of RUNX3 expression and activity;11;45;24,44
+R-HSA-3247509;Chromatin modifying enzymes;58;238;24,37
+R-HSA-9013407;RHOH GTPase cycle;9;37;24,32
+R-HSA-8939243;RUNX1 interacts with co-factors whose precise effect on RUNX1 targets is not known;9;37;24,32
+R-HSA-9843745;Adipogenesis;27;111;24,32
+R-HSA-9748784;Drug ADME;27;111;24,32
+R-HSA-9856530;High laminar flow shear stress activates signaling by PIEZO1 and PECAM1:CDH5:KDR in endothelial cells;17;70;24,29
+R-HSA-2559583;Cellular Senescence;40;165;24,24
+R-HSA-6782210;Gap-filling DNA repair synthesis and ligation in TC-NER;15;62;24,19
+R-HSA-556833;Metabolism of lipids;185;765;24,18
+R-HSA-164952;The role of Nef in HIV-1 replication and disease pathogenesis;7;29;24,14
+R-HSA-9619483;Activation of AMPK downstream of NMDARs;7;29;24,14
+R-HSA-380972;Energy dependent regulation of mTOR by LKB1-AMPK;7;29;24,14
+R-HSA-442742;CREB1 phosphorylation through NMDA receptor-mediated activation of RAS signaling;7;29;24,14
+R-HSA-5696398;Nucleotide Excision Repair;26;108;24,07
+R-HSA-9645723;Diseases of programmed cell death;19;79;24,05
+R-HSA-264876;Insulin processing;6;25;24
+R-HSA-418594;G alpha (i) signalling events;76;317;23,97
+R-HSA-3214841;PKMTs methylate histone lysines;11;46;23,91
+R-HSA-351202;Metabolism of polyamines;11;46;23,91
+R-HSA-190872;Transport of connexons to the plasma membrane;5;21;23,81
+R-HSA-176409;APC/C:Cdc20 mediated degradation of mitotic proteins;15;63;23,81
+R-HSA-9931295;PD-L1(CD274) glycosylation and translocation to plasma membrane;5;21;23,81
+R-HSA-1236978;Cross-presentation of soluble exogenous antigens (endosomes);10;42;23,81
+R-HSA-177243;Interactions of Rev with host cellular proteins;10;42;23,81
+R-HSA-6782135;Dual incision in TC-NER;15;63;23,81
+R-HSA-6807070;PTEN Regulation;30;126;23,81
+R-HSA-9679506;SARS-CoV Infections;122;513;23,78
+R-HSA-446193;Biosynthesis of the N-glycan precursor (dolichol lipid-linked oligosaccharide, LLO) and transfer to a nascent protein;19;80;23,75
+R-HSA-2894862;Constitutive Signaling by NOTCH1 HD+PEST Domain Mutants;14;59;23,73
+R-HSA-2644606;Constitutive Signaling by NOTCH1 PEST Domain Mutants;14;59;23,73
+R-HSA-2644603;Signaling by NOTCH1 in Cancer;14;59;23,73
+R-HSA-2894858;Signaling by NOTCH1 HD+PEST Domain Mutants in Cancer;14;59;23,73
+R-HSA-2644602;Signaling by NOTCH1 PEST Domain Mutants in Cancer;14;59;23,73
+R-HSA-9707564;Cytoprotection by HMOX1;14;59;23,73
+R-HSA-6783310;Fanconi Anemia Pathway;9;38;23,68
+R-HSA-5687128;MAPK6/MAPK4 signaling;18;76;23,68
+R-HSA-166658;Complement cascade;36;152;23,68
+R-HSA-3858494;Beta-catenin independent WNT signaling;31;131;23,66
+R-HSA-174154;APC/C:Cdc20 mediated degradation of Securin;13;55;23,64
+R-HSA-9931269;AMPK-induced ERAD and lysosome mediated degradation of PD-L1(CD274);13;55;23,64
+R-HSA-8957322;Metabolism of steroids;37;157;23,57
+R-HSA-8876725;Protein methylation;4;17;23,53
+R-HSA-420092;Glucagon-type ligand receptors;8;34;23,53
+R-HSA-4608870;Asymmetric localization of PCP proteins;12;51;23,53
+R-HSA-8868766;rRNA processing in the mitochondrion;4;17;23,53
+R-HSA-9917777;Epigenetic regulation by WDR5-containing histone modifying complexes;32;136;23,53
+R-HSA-391251;Protein folding;23;98;23,47
+R-HSA-176814;Activation of APC/C and APC/C:Cdc20 mediated degradation of mitotic proteins;15;64;23,44
+R-HSA-69231;Cyclin D associated events in G1;11;47;23,4
+R-HSA-69236;G1 Phase;11;47;23,4
+R-HSA-421270;Cell-cell junction organization;57;244;23,36
+R-HSA-111885;Opioid Signalling;21;90;23,33
+R-HSA-9753281;Paracetamol ADME;7;30;23,33
+R-HSA-70326;Glucose metabolism;21;90;23,33
+R-HSA-983168;Antigen processing: Ubiquitination & Proteasome degradation;69;296;23,31
+R-HSA-450408;AUF1 (hnRNP D0) binds and destabilizes mRNA;10;43;23,26
+R-HSA-5696395;Formation of Incision Complex in GG-NER;10;43;23,26
+R-HSA-5362768;Hh mutants are degraded by ERAD;10;43;23,26
+R-HSA-381676;Glucagon-like Peptide-1 (GLP1) regulates insulin secretion;10;43;23,26
+R-HSA-446728;Cell junction organization;63;271;23,25
+R-HSA-418990;Adherens junctions interactions;49;211;23,22
+R-HSA-8948751;Regulation of PTEN stability and activity;13;56;23,21
+R-HSA-5689603;UCH proteinases;19;82;23,17
+R-HSA-195258;RHO GTPase Effectors;68;294;23,13
+R-HSA-212436;Generic Transcription Pathway;290;1255;23,11
+R-HSA-140342;Apoptosis induced DNA fragmentation;3;13;23,08
+R-HSA-68884;Mitotic Telophase/Cytokinesis;3;13;23,08
+R-HSA-1461957;Beta defensins;9;39;23,08
+R-HSA-6793080;rRNA modification in the mitochondrion;3;13;23,08
+R-HSA-202430;Translocation of ZAP-70 to Immunological synapse;6;26;23,08
+R-HSA-1663150;The activation of arylsulfatases;3;13;23,08
+R-HSA-174430;Telomere C-strand synthesis initiation;3;13;23,08
+R-HSA-975110;TRAF6 mediated IRF7 activation in TLR7/8 or 9 signaling;3;13;23,08
+R-HSA-5358346;Hedgehog ligand biogenesis;12;52;23,08
+R-HSA-202424;Downstream TCR signaling;21;91;23,08
+R-HSA-2995410;Nuclear Envelope (NE) Reassembly;18;78;23,08
+R-HSA-9648002;RAS processing;6;26;23,08
+R-HSA-9865118;Diseases of branched-chain amino acid catabolism;3;13;23,08
+R-HSA-70263;Gluconeogenesis;6;26;23,08
+R-HSA-203615;eNOS activation;3;13;23,08
+R-HSA-211976;Endogenous sterols;6;26;23,08
+R-HSA-453279;Mitotic G1 phase and G1/S transition;32;139;23,02
+R-HSA-373076;Class A/1 (Rhodopsin-like receptors);77;335;22,99
+R-HSA-179419;APC:Cdc20 mediated degradation of cell cycle proteins prior to satisfation of the cell cycle checkpoint;14;61;22,95
+R-HSA-5621480;Dectin-2 family;14;61;22,95
+R-HSA-9706574;RHOBTB GTPase Cycle;8;35;22,86
+R-HSA-195721;Signaling by WNT;65;285;22,81
+R-HSA-450321;JNK (c-Jun kinases) phosphorylation and  activation mediated by activated human TAK1;5;22;22,73
+R-HSA-69541;Stabilization of p53;10;44;22,73
+R-HSA-5365859;RA biosynthesis pathway;5;22;22,73
+R-HSA-418346;Platelet homeostasis;20;88;22,73
+R-HSA-9678108;SARS-CoV-1 Infection;35;154;22,73
+R-HSA-69620;Cell Cycle Checkpoints;62;273;22,71
+R-HSA-71291;Metabolism of amino acids and derivatives;81;357;22,69
+R-HSA-69242;S Phase;34;150;22,67
+R-HSA-500792;GPCR ligand binding;107;472;22,67
+R-HSA-74160;Gene expression (Transcription);363;1607;22,59
+R-HSA-420029;Tight junction interactions;7;31;22,58
+R-HSA-5689901;Metalloprotease DUBs;7;31;22,58
+R-HSA-5620920;Cargo trafficking to the periciliary membrane;16;71;22,54
+R-HSA-389948;Co-inhibition by PD-1;43;191;22,51
+R-HSA-165054;Rev-mediated nuclear export of HIV RNA;9;40;22,5
+R-HSA-376176;Signaling by ROBO receptors;46;205;22,44
+R-HSA-194441;Metabolism of non-coding RNA;13;58;22,41
+R-HSA-191859;snRNP Assembly;13;58;22,41
+R-HSA-6781827;Transcription-Coupled Nucleotide Excision Repair (TC-NER);17;76;22,37
+R-HSA-8874211;CREB3 factors activate genes;2;9;22,22
+R-HSA-3785653;Myoclonic epilepsy of Lafora;2;9;22,22
+R-HSA-9768778;Regulation of NPAS4 mRNA translation;2;9;22,22
+R-HSA-8849469;PTK6 Regulates RTKs and Their Effectors AKT1 and DOK1;2;9;22,22
+R-HSA-5250968;Toxicity of botulinum toxin type A (botA);2;9;22,22
+R-HSA-9675151;Disorders of Developmental Biology;4;18;22,22
+R-HSA-162588;Budding and maturation of HIV virion;8;36;22,22
+R-HSA-174084;Autodegradation of Cdh1 by Cdh1:APC/C;12;54;22,22
+R-HSA-9623433;NR1H2 & NR1H3 regulate gene expression to control bile acid homeostasis;2;9;22,22
+R-HSA-5663213;RHO GTPases Activate WASPs and WAVEs;8;36;22,22
+R-HSA-9824594;Regulation of MITF-M-dependent genes involved in apoptosis;4;18;22,22
+R-HSA-1169091;Activation of NF-kappaB in B cells;12;54;22,22
+R-HSA-9825892;Regulation of MITF-M-dependent genes involved in cell cycle and proliferation;4;18;22,22
+R-HSA-9824272;Somitogenesis;10;45;22,22
+R-HSA-9856872;Malate-aspartate shuttle;2;9;22,22
+R-HSA-5578775;Ion homeostasis;12;54;22,22
+R-HSA-9022699;MECP2 regulates neuronal receptors and channels;4;18;22,22
+R-HSA-977606;Regulation of Complement cascade;30;135;22,22
+R-HSA-159424;Conjugation of carboxylic acids;2;9;22,22
+R-HSA-156587;Amino Acid conjugation;2;9;22,22
+R-HSA-112316;Neuronal System;93;419;22,2
+R-HSA-73857;RNA Polymerase II Transcription;306;1379;22,19
+R-HSA-72172;mRNA Splicing;47;212;22,17
+R-HSA-9909615;Regulation of PD-L1(CD274) Post-translational modification;19;86;22,09
+R-HSA-72163;mRNA Splicing - Major Pathway;45;204;22,06
+R-HSA-9793380;Formation of paraxial mesoderm;13;59;22,03
+R-HSA-9692914;SARS-CoV-1-host interactions;24;109;22,02
+R-HSA-69202;Cyclin E associated events during G1/S transition ;16;73;21,92
+R-HSA-9013694;Signaling by NOTCH4;16;73;21,92
+R-HSA-211945;Phase I - Functionalization of compounds;23;105;21,9
+R-HSA-5626467;RHO GTPases activate IQGAPs;7;32;21,88
+R-HSA-9022692;Regulation of MECP2 expression and activity;7;32;21,88
+R-HSA-9764260;Regulation of Expression and Function of Type II Classical Cadherins;7;32;21,88
+R-HSA-69273;Cyclin A/B1/B2 associated events during G2/M transition;7;32;21,88
+R-HSA-9639288;Amino acids regulate mTORC1;12;55;21,82
+R-HSA-201681;TCF dependent signaling in response to WNT;41;188;21,81
+R-HSA-73980;RNA Polymerase III Transcription Termination;5;23;21,74
+R-HSA-389977;Post-chaperonin tubulin folding pathway;5;23;21,74
+R-HSA-159231;Transport of Mature mRNA Derived from an Intronless Transcript;10;46;21,74
+R-HSA-9929491;SPOP-mediated proteasomal degradation of PD-L1(CD274);10;46;21,74
+R-HSA-5676590;NIK-->noncanonical NF-kB signaling;10;46;21,74
+R-HSA-5387390;Hh mutants abrogate ligand secretion;10;46;21,74
+R-HSA-390466;Chaperonin-mediated protein folding;20;92;21,74
+R-HSA-9658195;Leishmania infection;55;253;21,74
+R-HSA-9824443;Parasitic Infection Pathways;55;253;21,74
+R-HSA-2173782;Binding and Uptake of Ligands by Scavenger Receptors;28;129;21,71
+R-HSA-1483206;Glycerophospholipid biosynthesis;28;129;21,71
+R-HSA-9609507;Protein localization;36;166;21,69
+R-HSA-174184;Cdc20:Phospho-APC/C mediated degradation of Cyclin A;13;60;21,67
+R-HSA-69017;CDK-mediated phosphorylation and removal of Cdc6;13;60;21,67
+R-HSA-5693565;Recruitment and ATM-mediated phosphorylation of repair and signaling proteins at DNA double strand breaks;13;60;21,67
+R-HSA-8939902;Regulation of RUNX2 expression and activity;13;60;21,67
+R-HSA-112315;Transmission across Chemical Synapses;59;273;21,61
+R-HSA-4570464;SUMOylation of RNA binding proteins;11;51;21,57
+R-HSA-112310;Neurotransmitter release cycle;11;51;21,57
+R-HSA-5619084;ABC transporter disorders;14;65;21,54
+R-HSA-69473;G2/M DNA damage checkpoint;17;79;21,52
+R-HSA-69206;G1/S Transition;26;121;21,49
+R-HSA-389957;Prefoldin mediated transfer of substrate  to CCT/TriC;6;28;21,43
+R-HSA-9796292;Formation of axial mesoderm;3;14;21,43
+R-HSA-4641257;Degradation of AXIN;9;42;21,43
+R-HSA-209968;Thyroxine biosynthesis;3;14;21,43
+R-HSA-8956320;Nucleotide biosynthesis;3;14;21,43
+R-HSA-191273;Cholesterol biosynthesis;6;28;21,43
+R-HSA-390918;Peroxisomal lipid metabolism;6;28;21,43
+R-HSA-1500620;Meiosis;19;89;21,35
+R-HSA-9909648;Regulation of PD-L1(CD274) expression;35;164;21,34
+R-HSA-174143;APC/C-mediated degradation of cell cycle proteins;16;75;21,33
+R-HSA-453276;Regulation of mitotic cell cycle;16;75;21,33
+R-HSA-69656;Cyclin A:Cdk2-associated events at S phase entry;16;75;21,33
+R-HSA-174178;APC/C:Cdh1 mediated degradation of Cdc20 and other APC/C:Cdh1 targeted proteins in late mitosis/early G1;13;61;21,31
+R-HSA-5693606;DNA Double Strand Break Response;13;61;21,31
+R-HSA-69239;Synthesis of DNA;23;108;21,3
+R-HSA-159234;Transport of Mature mRNAs Derived from Intronless Transcripts;10;47;21,28
+R-HSA-5610780;Degradation of GLI1 by the proteasome;10;47;21,28
+R-HSA-5607761;Dectin-1 mediated noncanonical NF-kB signaling;10;47;21,28
+R-HSA-1474165;Reproduction;27;127;21,26
+R-HSA-5693607;Processing of DNA double-strand break ends;17;80;21,25
+R-HSA-2559582;Senescence-Associated Secretory Phenotype (SASP);17;80;21,25
+R-HSA-1483257;Phospholipid metabolism;45;212;21,23
+R-HSA-8852276;The role of GTSE1 in G2/M progression after G2 checkpoint;14;66;21,21
+R-HSA-9912633;Antigen processing: Ub, ATP-independent proteasomal degradation;4;19;21,05
+R-HSA-350562;Regulation of ornithine decarboxylase (ODC);8;38;21,05
+R-HSA-1362277;Transcription of E2F targets under negative control by DREAM complex;4;19;21,05
+R-HSA-389661;Glyoxylate metabolism and glycine degradation;4;19;21,05
+R-HSA-6796648;TP53 Regulates Transcription of DNA Repair Genes;13;62;20,97
+R-HSA-375280;Amine ligand-binding receptors;9;43;20,93
+R-HSA-2426168;Activation of gene expression by SREBF (SREBP);9;43;20,93
+R-HSA-72203;Processing of Capped Intron-Containing Pre-mRNA;60;287;20,91
+R-HSA-416476;G alpha (q) signalling events;46;220;20,91
+R-HSA-69615;G1/S DNA Damage Checkpoints;14;67;20,9
+R-HSA-203927;MicroRNA (miRNA) biogenesis;5;24;20,83
+R-HSA-5678895;Defective CFTR causes cystic fibrosis;10;48;20,83
+R-HSA-9933387;RORA,B,C and NR1D1 (REV-ERBA) regulate gene expression;5;24;20,83
+R-HSA-5339562;Uptake and actions of bacterial toxins;10;48;20,83
+R-HSA-400508;Incretin synthesis, secretion, and inactivation;5;24;20,83
+R-HSA-9759475;Regulation of CDH11 Expression and Function;6;29;20,69
+R-HSA-6804756;Regulation of TP53 Activity through Phosphorylation;19;92;20,65
+R-HSA-157579;Telomere Maintenance;19;92;20,65
+R-HSA-8953854;Metabolism of RNA;153;742;20,62
+R-HSA-176408;Regulation of APC/C activators between G1/S and early anaphase;14;68;20,59
+R-HSA-9683701;Translation of Structural Proteins;7;34;20,59
+R-HSA-9725371;Nuclear events stimulated by ALK signaling in cancer;7;34;20,59
+R-HSA-428157;Sphingolipid metabolism;22;107;20,56
+R-HSA-75815;Ubiquitin-dependent degradation of Cyclin D;8;39;20,51
+R-HSA-180746;Nuclear import of Rev protein;8;39;20,51
+R-HSA-5205647;Mitophagy;8;39;20,51
+R-HSA-349425;Autodegradation of the E3 ubiquitin ligase COP1;8;39;20,51
+R-HSA-9929356;GSK3B-mediated proteasomal degradation of PD-L1(CD274);9;44;20,45
+R-HSA-9609736;Assembly and cell surface presentation of NMDA receptors;9;44;20,45
+R-HSA-432040;Vasopressin regulates renal water homeostasis via Aquaporins;9;44;20,45
+R-HSA-1483255;PI Metabolism;17;84;20,24
+R-HSA-5603037;IRAK4 deficiency (TLR5);1;5;20
+R-HSA-844623;The IPAF inflammasome;1;5;20
+R-HSA-9686347;Microbial modulation of RIPK1-mediated regulated necrosis;2;10;20
+R-HSA-9818035;NFE2L2 regulating ER-stress associated genes;1;5;20
+R-HSA-390651;Dopamine receptors;1;5;20
+R-HSA-8941333;RUNX2 regulates genes involved in differentiation of myeloid cells;1;5;20
+R-HSA-111448;Activation of NOXA and translocation to mitochondria;1;5;20
+R-HSA-9022535;Loss of phosphorylation of MECP2 at T308;1;5;20
+R-HSA-8866376;Reelin signalling pathway;1;5;20
+R-HSA-5624138;Trafficking of myristoylated proteins to the cilium;1;5;20
+R-HSA-9818026;NFE2L2 regulating inflammation associated genes;1;5;20
+R-HSA-8849468;PTK6 Regulates Proteins Involved in RNA Processing;1;5;20
+R-HSA-937042;IRAK2 mediated activation of TAK1 complex;2;10;20
+R-HSA-442380;Zinc influx into cells by the SLC39 gene family;2;10;20
+R-HSA-75072;mRNA Editing;2;10;20
+R-HSA-174490;Membrane binding and targetting of GAG proteins;3;15;20
+R-HSA-75035;Chk1/Chk2(Cds1) mediated inactivation of Cyclin B:Cdk1 complex;3;15;20
+R-HSA-111932;CaMK IV-mediated phosphorylation of CREB;2;10;20
+R-HSA-187706;Signalling to p38 via RIT and RIN;1;5;20
+R-HSA-3065676;SUMO is conjugated to E1 (UBA2:SAE1);1;5;20
+R-HSA-9683683;Maturation of protein E;1;5;20
+R-HSA-163358;PKA-mediated phosphorylation of key metabolic factors;1;5;20
+R-HSA-9694493;Maturation of protein E;1;5;20
+R-HSA-8935964;RUNX1 regulates expression of components of tight junctions;1;5;20
+R-HSA-174495;Synthesis And Processing Of GAG, GAGPOL Polyproteins;3;15;20
+R-HSA-9759811;Regulation of CDH11 mRNA translation by microRNAs;2;10;20
+R-HSA-210746;Regulation of gene expression in endocrine-committed (NEUROG3+) progenitor cells;1;5;20
+R-HSA-9755779;SARS-CoV-2 targets host intracellular signalling and regulatory pathways;3;15;20
+R-HSA-180534;Vpu mediated degradation of CD4;8;40;20
+R-HSA-9683673;Maturation of protein 3a;2;10;20
+R-HSA-9694719;Maturation of protein 3a;2;10;20
+R-HSA-975577;N-Glycan antennae elongation;3;15;20
+R-HSA-5099900;WNT5A-dependent internalization of FZD4;3;15;20
+R-HSA-8866652;Synthesis of active ubiquitin: roles of E1 and E2 enzymes;6;30;20
+R-HSA-9031528;NR1H2 & NR1H3 regulate gene expression linked to triglyceride lipolysis in adipose;1;5;20
+R-HSA-169911;Regulation of Apoptosis;8;40;20
+R-HSA-451326;Activation of kainate receptors upon glutamate binding;6;30;20
+R-HSA-5576893;Phase 2 - plateau phase;3;15;20
+R-HSA-8932504;DAG1 core M2 glycosylations;1;5;20
+R-HSA-9839394;TGFBR3 expression;5;25;20
+R-HSA-170660;Adenylate cyclase activating pathway;2;10;20
+R-HSA-187577;SCF(Skp2)-mediated degradation of p27/p21;10;50;20
+R-HSA-2995383;Initiation of Nuclear Envelope (NE) Reformation;4;20;20
+R-HSA-426048;Arachidonate production from DAG;1;5;20
+R-HSA-9823730;Formation of definitive endoderm;3;15;20
+R-HSA-9678110;Attachment and Entry;2;10;20
+R-HSA-192814;vRNA Synthesis;1;5;20
+R-HSA-9909649;Regulation of PD-L1(CD274) transcription;14;70;20
+R-HSA-8876198;RAB GEFs exchange GTP for GDP on RABs;18;90;20
+R-HSA-964739;N-glycan trimming and elongation in the cis-Golgi;1;5;20
+R-HSA-173599;Formation of the active cofactor, UDP-glucuronate;1;5;20
+R-HSA-209931;Serotonin and melatonin biosynthesis;1;5;20
+R-HSA-8963684;Tyrosine catabolism;1;5;20
+R-HSA-5662702;Melanin biosynthesis;1;5;20
+R-HSA-3781860;Diseases associated with N-glycosylation of proteins;4;20;20
+R-HSA-6785470;tRNA processing in the mitochondrion;1;5;20
+R-HSA-9758941;Gastrulation;23;115;20
+R-HSA-8978934;Metabolism of cofactors;5;25;20
+R-HSA-212165;Epigenetic regulation of gene expression;57;287;19,86
+R-HSA-162909;Host Interactions of HIV factors;26;131;19,85
+R-HSA-1912422;Pre-NOTCH Expression and Processing;16;81;19,75
+R-HSA-112314;Neurotransmitter receptors and postsynaptic signal transmission;41;208;19,71
+R-HSA-5693571;Nonhomologous End-Joining (NHEJ);10;51;19,61
+R-HSA-9679191;Potential therapeutics for SARS;32;164;19,51
+R-HSA-5619107;Defective TPR may confer susceptibility towards thyroid papillary carcinoma (TPC);7;36;19,44
+R-HSA-170822;Regulation of Glucokinase by Glucokinase Regulatory Protein;7;36;19,44
+R-HSA-69481;G2/M Checkpoints;27;139;19,42
+R-HSA-399719;Trafficking of AMPA receptors;6;31;19,35
+R-HSA-4551638;SUMOylation of chromatin organization proteins;12;62;19,35
+R-HSA-399721;Glutamate binding, activation of AMPA receptors and synaptic plasticity;6;31;19,35
+R-HSA-2559580;Oxidative Stress Induced Senescence;18;93;19,35
+R-HSA-73886;Chromosome Maintenance;23;119;19,33
+R-HSA-9764274;Regulation of Expression and Function of Type I Classical Cadherins;33;171;19,3
+R-HSA-9764265;Regulation of CDH1 Expression and Function;33;171;19,3
+R-HSA-3214842;HDMs demethylate histones;5;26;19,23
+R-HSA-1187000;Fertilization;5;26;19,23
+R-HSA-5610783;Degradation of GLI2 by the proteasome;9;47;19,15
+R-HSA-9759476;Regulation of Homotypic Cell-Cell Adhesion;36;188;19,15
+R-HSA-8854050;FBXL7 down-regulates AURKA during mitotic entry and in early mitosis;8;42;19,05
+R-HSA-174113;SCF-beta-TrCP mediated degradation of Emi1;8;42;19,05
+R-HSA-438066;Unblocking of NMDA receptors, glutamate binding and activation;4;21;19,05
+R-HSA-5627123;RHO GTPases activate PAKs;4;21;19,05
+R-HSA-381771;Synthesis, secretion, and inactivation of Glucagon-like Peptide-1 (GLP-1);4;21;19,05
+R-HSA-379724;tRNA Aminoacylation;8;42;19,05
+R-HSA-211733;Regulation of activated PAK-2p34 by proteasome mediated degradation;7;37;18,92
+R-HSA-176187;Activation of ATR in response to replication stress;7;37;18,92
+R-HSA-382556;ABC-family proteins mediated transport;17;90;18,89
+R-HSA-205043;NRIF signals cell death from the nucleus;3;16;18,75
+R-HSA-2032785;YAP1- and WWTR1 (TAZ)-stimulated gene expression;3;16;18,75
+R-HSA-5205685;PINK1-PRKN Mediated Mitophagy;6;32;18,75
+R-HSA-5210891;Uptake and function of anthrax toxins;3;16;18,75
+R-HSA-425397;Transport of vitamins, nucleosides, and related molecules;6;32;18,75
+R-HSA-72702;Ribosomal scanning and start codon recognition;11;59;18,64
+R-HSA-180585;Vif-mediated degradation of APOBEC3G;8;43;18,6
+R-HSA-162906;HIV Infection;43;232;18,53
+R-HSA-76066;RNA Polymerase III Transcription Initiation From Type 2 Promoter;5;27;18,52
+R-HSA-1538133;G0 and Early G1;5;27;18,52
+R-HSA-9733709;Cardiogenesis;5;27;18,52
+R-HSA-162587;HIV Life Cycle;30;162;18,52
+R-HSA-1912408;Pre-NOTCH Transcription and Translation;12;65;18,46
+R-HSA-190861;Gap junction assembly;7;38;18,42
+R-HSA-983705;Signaling by the B Cell Receptor (BCR);30;163;18,4
+R-HSA-72662;Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S;11;60;18,33
+R-HSA-4086398;Ca2+ pathway;11;60;18,33
+R-HSA-5663205;Infectious disease;274;1495;18,33
+R-HSA-69306;DNA Replication;28;153;18,3
+R-HSA-9818564;Epigenetic regulation of gene expression by MLL3 and MLL4 complexes;19;104;18,27
+R-HSA-9841922;MLL4 and MLL3 complexes regulate expression of PPARG target genes in adipogenesis and hepatic steatosis;19;104;18,27
+R-HSA-9851695;Epigenetic regulation of adipogenesis genes by MLL3 and MLL4 complexes;19;104;18,27
+R-HSA-9927354;Co-stimulation by ICOS;2;11;18,18
+R-HSA-193692;Regulated proteolysis of p75NTR;2;11;18,18
+R-HSA-9664873;Pexophagy;2;11;18,18
+R-HSA-9645460;Alpha-protein kinase 1 signaling pathway;2;11;18,18
+R-HSA-8949613;Cristae formation;6;33;18,18
+R-HSA-162594;Early Phase of HIV Life Cycle;4;22;18,18
+R-HSA-4641258;Degradation of DVL;8;44;18,18
+R-HSA-168799;Neurotoxicity of clostridium toxins;4;22;18,18
+R-HSA-389958;Cooperation of Prefoldin and TriC/CCT  in actin and tubulin folding;6;33;18,18
+R-HSA-9823739;Formation of the anterior neural plate;2;11;18,18
+R-HSA-9708530;Regulation of BACH1 activity;2;11;18,18
+R-HSA-6787450;tRNA modification in the mitochondrion;2;11;18,18
+R-HSA-189085;Digestion of dietary carbohydrate;2;11;18,18
+R-HSA-2453902;The canonical retinoid cycle in rods (twilight vision);4;22;18,18
+R-HSA-73817;Purine ribonucleoside monophosphate biosynthesis;2;11;18,18
+R-HSA-5619115;Disorders of transmembrane transporters;30;167;17,96
+R-HSA-4085377;SUMOylation of SUMOylation proteins;7;39;17,95
+R-HSA-159227;Transport of the SLBP independent Mature mRNA;7;39;17,95
+R-HSA-983712;Ion channel transport;33;184;17,93
+R-HSA-8951664;Neddylation;42;235;17,87
+R-HSA-76061;RNA Polymerase III Transcription Initiation From Type 1 Promoter;5;28;17,86
+R-HSA-9615933;Postmitotic nuclear pore complex (NPC) reformation;5;28;17,86
+R-HSA-400042;Adrenaline,noradrenaline inhibits insulin secretion;5;28;17,86
+R-HSA-3295583;TRP channels;5;28;17,86
+R-HSA-9604323;Negative regulation of NOTCH4 signaling;8;45;17,78
+R-HSA-9824446;Viral Infection Pathways;186;1047;17,77
+R-HSA-69052;Switching of origins to a post-replicative state;14;79;17,72
+R-HSA-416993;Trafficking of GluR2-containing AMPA receptors;3;17;17,65
+R-HSA-9679504;Translation of Replicase and Assembly of the Replication Transcription Complex;3;17;17,65
+R-HSA-1855196;IP3 and IP4 transport between cytosol and nucleus;6;34;17,65
+R-HSA-1855229;IP6 and IP7 transport between cytosol and nucleus;6;34;17,65
+R-HSA-9834899;Specification of the neural plate border;3;17;17,65
+R-HSA-4791275;Signaling by WNT in cancer;6;34;17,65
+R-HSA-1855170;IPs transport between nucleus and cytosol;6;34;17,65
+R-HSA-163359;Glucagon signaling in metabolic regulation;6;34;17,65
+R-HSA-69613;p53-Independent G1/S DNA Damage Checkpoint;9;51;17,65
+R-HSA-69601;Ubiquitin-Mediated Degradation of Phosphorylated Cdc25A;9;51;17,65
+R-HSA-2559585;Oncogene Induced Senescence;6;34;17,65
+R-HSA-9694676;Translation of Replicase and Assembly of the Replication Transcription Complex;3;17;17,65
+R-HSA-6799198;Complex I biogenesis;12;68;17,65
+R-HSA-9010553;Regulation of expression of SLITs and ROBOs;28;159;17,61
+R-HSA-382551;Transport of small molecules;127;723;17,57
+R-HSA-2454202;Fc epsilon receptor (FCERI) signaling;36;205;17,56
+R-HSA-159230;Transport of the SLBP Dependant Mature mRNA;7;40;17,5
+R-HSA-3301854;Nuclear Pore Complex (NPC) Disassembly;7;40;17,5
+R-HSA-162599;Late Phase of HIV Life Cycle;26;149;17,45
+R-HSA-9013418;RHOBTB2 GTPase cycle;4;23;17,39
+R-HSA-5620922;BBSome-mediated cargo-targeting to cilium;4;23;17,39
+R-HSA-168276;NS1 Mediated Effects on Host Pathways;8;46;17,39
+R-HSA-9637687;Suppression of phagosomal maturation;4;23;17,39
+R-HSA-5601884;PIWI-interacting RNA (piRNA) biogenesis;5;29;17,24
+R-HSA-9619665;EGR2 and SOX10-mediated initiation of Schwann cell myelination;5;29;17,24
+R-HSA-72202;Transport of Mature Transcript to Cytoplasm;15;87;17,24
+R-HSA-8936459;RUNX1 regulates genes involved in megakaryocyte differentiation and platelet function;11;64;17,19
+R-HSA-9958790;SLC-mediated transport of inorganic anions;6;35;17,14
+R-HSA-749476;RNA Polymerase III Abortive And Retractive Initiation;7;41;17,07
+R-HSA-74158;RNA Polymerase III Transcription;7;41;17,07
+R-HSA-5610785;GLI3 is processed to GLI3R by the proteasome;8;47;17,02
+R-HSA-445717;Aquaporin-mediated transport;9;53;16,98
+R-HSA-1660499;Synthesis of PIPs at the plasma membrane;9;53;16,98
+R-HSA-1221632;Meiotic synapsis;10;59;16,95
+R-HSA-72649;Translation initiation complex formation;10;59;16,95
+R-HSA-211897;Cytochrome P450 - arranged by substrate type;11;65;16,92
+R-HSA-2644605;FBXW7 Mutants and NOTCH1 in Cancer;1;6;16,67
+R-HSA-2644607;Loss of Function of FBXW7 in Cancer and NOTCH1 Signaling;1;6;16,67
+R-HSA-193670;p75NTR negatively regulates cell cycle via SC1;1;6;16,67
+R-HSA-1300645;Acrosome Reaction and Sperm:Oocyte Membrane Binding;1;6;16,67
+R-HSA-388479;Vasopressin-like receptors;1;6;16,67
+R-HSA-8941284;RUNX2 regulates chondrocyte maturation;1;6;16,67
+R-HSA-8866907;Activation of the TFAP2 (AP-2) family of transcription factors;2;12;16,67
+R-HSA-176417;Phosphorylation of Emi1;1;6;16,67
+R-HSA-5674499;Negative feedback regulation of MAPK pathway;1;6;16,67
+R-HSA-427652;Sodium-coupled phosphate cotransporters;1;6;16,67
+R-HSA-5250955;Toxicity of botulinum toxin type D (botD);1;6;16,67
+R-HSA-5250981;Toxicity of botulinum toxin type F (botF);1;6;16,67
+R-HSA-73780;RNA Polymerase III Chain Elongation;3;18;16,67
+R-HSA-446353;Cell-extracellular matrix interactions;3;18;16,67
+R-HSA-418359;Reduction of cytosolic Ca++ levels;2;12;16,67
+R-HSA-9022707;MECP2 regulates transcription factors;1;6;16,67
+R-HSA-175474;Assembly Of The HIV Virion;4;24;16,67
+R-HSA-8932505;DAG1 core M3 glycosylations;1;6;16,67
+R-HSA-177135;Conjugation of benzoate with glycine;1;6;16,67
+R-HSA-9762114;GSK3B and BTRC:CUL1-mediated-degradation of NFE2L2;7;42;16,67
+R-HSA-9636383;Prevention of phagosomal-lysosomal fusion;3;18;16,67
+R-HSA-9819196;Zygotic genome activation (ZGA);3;18;16,67
+R-HSA-5693548;Sensing of DNA Double Strand Breaks;1;6;16,67
+R-HSA-1369062;ABC transporters in lipid homeostasis;3;18;16,67
+R-HSA-1222449;Mtb iron assimilation by chelation;1;6;16,67
+R-HSA-2173796;SMAD2/SMAD3:SMAD4 heterotrimer regulates transcription;6;36;16,67
+R-HSA-1482798;Acyl chain remodeling of CL;1;6;16,67
+R-HSA-9939291;Matriglycan biosynthesis on DAG1;2;12;16,67
+R-HSA-193993;Mineralocorticoid biosynthesis;1;6;16,67
+R-HSA-6787639;GDP-fucose biosynthesis;1;6;16,67
+R-HSA-2559586;DNA Damage/Telomere Stress Induced Senescence;10;60;16,67
+R-HSA-2142700;Biosynthesis of Lipoxins (LX);1;6;16,67
+R-HSA-159418;Recycling of bile acids and salts;3;18;16,67
+R-HSA-83936;Transport of nucleosides and free purine and pyrimidine bases across the plasma membrane;2;12;16,67
+R-HSA-9694635;Translation of Structural Proteins;11;66;16,67
+R-HSA-389599;Alpha-oxidation of phytanate;1;6;16,67
+R-HSA-9816359;Maternal to zygotic transition (MZT);15;90;16,67
+R-HSA-6805567;Keratinization;36;217;16,59
+R-HSA-9932298;Degradation of CRY and PER proteins;8;49;16,33
+R-HSA-3232142;SUMOylation of ubiquitinylation proteins;7;43;16,28
+R-HSA-168274;Export of Viral Ribonucleoproteins from Nucleus;7;43;16,28
+R-HSA-75105;Fatty acyl-CoA biosynthesis;6;37;16,22
+R-HSA-72766;Translation;60;370;16,22
+R-HSA-5625740;RHO GTPases activate PKNs;10;62;16,13
+R-HSA-1655829;Regulation of cholesterol biosynthesis by SREBP (SREBF);9;56;16,07
+R-HSA-72165;mRNA Splicing - Minor Pathway;8;50;16
+R-HSA-9711097;Cellular response to starvation;25;157;15,92
+R-HSA-180910;Vpr-mediated nuclear import of PICs;7;44;15,91
+R-HSA-9660821;ADORA2B mediated anti-inflammatory cytokines production;7;44;15,91
+R-HSA-9749641;Aspirin ADME;7;44;15,91
+R-HSA-2672351;Stimuli-sensing channels;17;107;15,89
+R-HSA-912446;Meiotic recombination;9;57;15,79
+R-HSA-195253;Degradation of beta-catenin by the destruction complex;11;70;15,71
+R-HSA-72312;rRNA processing;33;210;15,71
+R-HSA-70268;Pyruvate metabolism;8;51;15,69
+R-HSA-5619102;SLC transporter disorders;16;102;15,69
+R-HSA-9772573;Late SARS-CoV-2 Infection Events;13;83;15,66
+R-HSA-167238;Pausing and recovery of Tat-mediated HIV elongation;5;32;15,62
+R-HSA-167243;Tat-mediated HIV elongation arrest and recovery;5;32;15,62
+R-HSA-397795;G-protein beta:gamma signalling;5;32;15,62
+R-HSA-9843743;Transcriptional regulation of brown and beige adipocyte differentiation;5;32;15,62
+R-HSA-9844594;Transcriptional regulation of brown and beige adipocyte differentiation by EBF2;5;32;15,62
+R-HSA-1428517;Aerobic respiration and respiratory electron transport;41;263;15,59
+R-HSA-9664433;Leishmania parasite growth and survival;26;167;15,57
+R-HSA-9662851;Anti-inflammatory response favouring Leishmania parasite infection;26;167;15,57
+R-HSA-73929;Base-Excision Repair, AP Site Formation;7;45;15,56
+R-HSA-6782315;tRNA modification in the nucleus and cytosol;7;45;15,56
+R-HSA-112382;Formation of RNA Pol II elongation complex ;9;58;15,52
+R-HSA-75955;RNA Polymerase II Transcription Elongation;9;58;15,52
+R-HSA-2980766;Nuclear Envelope Breakdown;9;58;15,52
+R-HSA-164843;2-LTR circle formation;2;13;15,38
+R-HSA-202670;ERKs are inactivated;2;13;15,38
+R-HSA-9005895;Pervasive developmental disorders;2;13;15,38
+R-HSA-9697154;Disorders of Nervous System Development;2;13;15,38
+R-HSA-9005891;Loss of function of MECP2 in Rett syndrome;2;13;15,38
+R-HSA-400511;Synthesis, secretion, and inactivation of Glucose-dependent Insulinotropic Polypeptide (GIP);2;13;15,38
+R-HSA-9637690;Response of Mtb to phagocytosis;6;39;15,38
+R-HSA-168325;Viral Messenger RNA Synthesis;8;52;15,38
+R-HSA-2142789;Ubiquinol biosynthesis;2;13;15,38
+R-HSA-72306;tRNA processing;18;117;15,38
+R-HSA-211000;Gene Silencing by RNA;17;111;15,32
+R-HSA-9764560;Regulation of CDH1 Gene Transcription;11;72;15,28
+R-HSA-167287;HIV elongation arrest and recovery;5;33;15,15
+R-HSA-167290;Pausing and recovery of HIV elongation;5;33;15,15
+R-HSA-68962;Activation of the pre-replicative complex;5;33;15,15
+R-HSA-9845323;Regulation of endogenous retroelements by Piwi-interacting RNAs (piRNAs);10;66;15,15
+R-HSA-8868773;rRNA processing in the nucleus and cytosol;29;193;15,03
+R-HSA-418217;G beta:gamma signalling through PLC beta;3;20;15
+R-HSA-163210;Formation of ATP by chemiosmotic coupling;3;20;15
+R-HSA-168271;Transport of Ribonucleoproteins into the Host Nucleus;6;40;15
+R-HSA-6790901;rRNA modification in the nucleus and cytosol;9;60;15
+R-HSA-72737;Cap-dependent Translation Initiation;18;120;15
+R-HSA-72613;Eukaryotic Translation Initiation;18;120;15
+R-HSA-176033;Interactions of Vpr with host cellular proteins;7;47;14,89
+R-HSA-6791226;Major pathway of rRNA processing in the nucleolus and cytosol;27;183;14,75
+R-HSA-5362517;Signaling by Retinoic Acid;6;41;14,63
+R-HSA-9954709;Ribosome Quality Control (RQC) complex extracts and degrades nascent peptide;15;103;14,56
+R-HSA-936837;Ion transport by P-type ATPases;8;55;14,55
+R-HSA-6784531;tRNA processing in the nucleus;9;62;14,52
+R-HSA-9842860;Regulation of endogenous retroelements;16;111;14,41
+R-HSA-69002;DNA Replication Pre-Initiation;17;118;14,41
+R-HSA-8937144;Aryl hydrocarbon receptor signalling;1;7;14,29
+R-HSA-5467337;APC truncation mutants have impaired AXIN binding;2;14;14,29
+R-HSA-5467340;AXIN missense mutants destabilize the destruction complex;2;14;14,29
+R-HSA-5467348;Truncations of AMER1 destabilize the destruction complex;2;14;14,29
+R-HSA-4839744;Signaling by APC mutants;2;14;14,29
+R-HSA-9754560;SARS-CoV-2 modulates autophagy;2;14;14,29
+R-HSA-2980767;Activation of NIMA Kinases NEK9, NEK6, NEK7;1;7;14,29
+R-HSA-4839735;Signaling by AXIN mutants;2;14;14,29
+R-HSA-4839748;Signaling by AMER1 mutants;2;14;14,29
+R-HSA-162791;Attachment of GPI anchor to uPAR;1;7;14,29
+R-HSA-3371599;Defective HLCS causes multiple carboxylase deficiency;1;7;14,29
+R-HSA-163767;PP2A-mediated dephosphorylation of key metabolic factors;1;7;14,29
+R-HSA-8941856;RUNX3 regulates NOTCH signaling;2;14;14,29
+R-HSA-77595;Processing of Intronless Pre-mRNAs;3;21;14,29
+R-HSA-9958517;SLC-mediated bile acid transport;1;7;14,29
+R-HSA-500657;Presynaptic function of Kainate receptors;3;21;14,29
+R-HSA-170670;Adenylate cyclase inhibitory pathway;2;14;14,29
+R-HSA-168330;Viral RNP Complexes in the Host Cell Nucleus;1;7;14,29
+R-HSA-1482883;Acyl chain remodeling of DAG and TAG;1;7;14,29
+R-HSA-3322077;Glycogen synthesis;2;14;14,29
+R-HSA-2187335;The retinoid cycle in cones (daylight vision);1;7;14,29
+R-HSA-166187;Mitochondrial Uncoupling;1;7;14,29
+R-HSA-6783984;Glycine degradation;1;7;14,29
+R-HSA-196783;Coenzyme A biosynthesis;1;7;14,29
+R-HSA-168333;NEP/NS2 Interacts with the Cellular Export Machinery;6;42;14,29
+R-HSA-193807;Synthesis of bile acids and bile salts via 27-hydroxycholesterol;2;14;14,29
+R-HSA-8939236;RUNX1 regulates transcription of genes involved in differentiation of HSCs;12;85;14,12
+R-HSA-159236;Transport of Mature mRNA derived from an Intron-Containing Transcript;11;78;14,1
+R-HSA-9824439;Bacterial Infection Pathways;42;300;14
+R-HSA-8852135;Protein ubiquitination;11;79;13,92
+R-HSA-76046;RNA Polymerase III Transcription Initiation;5;36;13,89
+R-HSA-1268020;Mitochondrial protein import;9;65;13,85
+R-HSA-611105;Respiratory electron transport;22;159;13,84
+R-HSA-6781823;Formation of TC-NER Pre-Incision Complex;7;51;13,73
+R-HSA-2871809;FCERI mediated Ca+2 mobilization;16;117;13,68
+R-HSA-198753;ERK/MAPK targets;3;22;13,64
+R-HSA-167200;Formation of HIV-1 elongation complex containing HIV-1 Tat;6;44;13,64
+R-HSA-167169;HIV Transcription Elongation;6;44;13,64
+R-HSA-167246;Tat-mediated elongation of the HIV-1 transcript;6;44;13,64
+R-HSA-5368286;Mitochondrial translation initiation;12;88;13,64
+R-HSA-194068;Bile acid and bile salt metabolism;6;44;13,64
+R-HSA-8866654;E3 ubiquitin ligases ubiquitinate target proteins;8;59;13,56
+R-HSA-68875;Mitotic Prophase;16;118;13,56
+R-HSA-1660661;Sphingolipid de novo biosynthesis;5;37;13,51
+R-HSA-9664407;Parasite infection;20;149;13,42
+R-HSA-9664422;FCGR3A-mediated phagocytosis;20;149;13,42
+R-HSA-9664417;Leishmania phagocytosis;20;149;13,42
+R-HSA-5339716;Signaling by GSK3beta mutants;2;15;13,33
+R-HSA-162592;Integration of provirus;2;15;13,33
+R-HSA-5358749;CTNNB1 S37 mutants aren't phosphorylated;2;15;13,33
+R-HSA-5358747;CTNNB1 S33 mutants aren't phosphorylated;2;15;13,33
+R-HSA-5358752;CTNNB1 T41 mutants aren't phosphorylated;2;15;13,33
+R-HSA-4839743;Signaling by CTNNB1 phospho-site mutants;2;15;13,33
+R-HSA-5358751;CTNNB1 S45 mutants aren't phosphorylated;2;15;13,33
+R-HSA-435354;Zinc transporters;2;15;13,33
+R-HSA-167152;Formation of HIV elongation complex in the absence of HIV Tat;6;45;13,33
+R-HSA-3214815;HDACs deacetylate histones;8;60;13,33
+R-HSA-8964539;Glutamate and glutamine metabolism;2;15;13,33
+R-HSA-72706;GTP hydrolysis and joining of the 60S ribosomal subunit;15;113;13,27
+R-HSA-5368287;Mitochondrial translation;15;113;13,27
+R-HSA-5617472;Activation of anterior HOX genes in hindbrain development during early embryogenesis;12;91;13,19
+R-HSA-5619507;Activation of HOX genes during differentiation;12;91;13,19
+R-HSA-110330;Recognition and association of DNA glycosylase with site containing an affected purine;5;38;13,16
+R-HSA-6814122;Cooperation of PDCL (PhLP1) and TRiC/CCT in G-protein beta folding;5;38;13,16
+R-HSA-73927;Depurination;5;38;13,16
+R-HSA-9955298;SLC-mediated transport of organic anions;5;38;13,16
+R-HSA-2029480;Fcgamma receptor (FCGR) dependent phagocytosis;23;175;13,14
+R-HSA-9948299;Ribosome-associated quality control;19;145;13,1
+R-HSA-167242;Abortive elongation of HIV-1 transcript in the absence of Tat;3;23;13,04
+R-HSA-8949215;Mitochondrial calcium ion transport;3;23;13,04
+R-HSA-193368;Synthesis of bile acids and bile salts via 7alpha-hydroxycholesterol;3;23;13,04
+R-HSA-4090294;SUMOylation of intracellular receptors;4;31;12,9
+R-HSA-68867;Assembly of the pre-replicative complex;13;101;12,87
+R-HSA-927802;Nonsense-Mediated Decay (NMD);15;117;12,82
+R-HSA-975957;Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC);15;117;12,82
+R-HSA-73762;RNA Polymerase I Transcription Initiation;6;47;12,77
+R-HSA-9633012;Response of EIF2AK4 (GCN2) to amino acid deficiency;13;102;12,75
+R-HSA-2408522;Selenoamino acid metabolism;15;118;12,71
+R-HSA-983695;Antigen activates B Cell Receptor (BCR) leading to generation of second messengers;12;95;12,63
+R-HSA-2871796;FCERI mediated MAPK activation;15;119;12,61
+R-HSA-9017802;Noncanonical activation of NOTCH3;1;8;12,5
+R-HSA-9022537;Loss of MECP2 binding ability to the NCoR/SMRT complex;1;8;12,5
+R-HSA-182218;Nef Mediated CD8 Down-regulation;1;8;12,5
+R-HSA-446388;Regulation of cytoskeletal remodeling and cell spreading by IPP complex components;1;8;12,5
+R-HSA-8951671;RUNX3 regulates YAP1-mediated transcription;1;8;12,5
+R-HSA-8951430;RUNX3 regulates WNT signaling;1;8;12,5
+R-HSA-5250958;Toxicity of botulinum toxin type B (botB);1;8;12,5
+R-HSA-8949664;Processing of SMDT1;2;16;12,5
+R-HSA-450520;HuR (ELAVL1) binds and stabilizes mRNA;1;8;12,5
+R-HSA-163680;AMPK inhibits chREBP transcriptional activation activity;1;8;12,5
+R-HSA-201688;WNT mediated activation of DVL;1;8;12,5
+R-HSA-9818032;NFE2L2 regulating MDR associated enzymes;1;8;12,5
+R-HSA-68952;DNA replication initiation;1;8;12,5
+R-HSA-210744;Regulation of gene expression in late stage (branching morphogenesis) pancreatic bud precursor cells;2;16;12,5
+R-HSA-163765;ChREBP activates metabolic gene expression;1;8;12,5
+R-HSA-3229121;Glycogen storage diseases;2;16;12,5
+R-HSA-177128;Conjugation of salicylate with glycine;1;8;12,5
+R-HSA-1834941;STING mediated induction of host immune responses;2;16;12,5
+R-HSA-8963896;HDL assembly;1;8;12,5
+R-HSA-456926;Thrombin signalling through proteinase activated receptors (PARs);4;32;12,5
+R-HSA-1483148;Synthesis of PG;1;8;12,5
+R-HSA-9768727;Regulation of CDH1 posttranslational processing and trafficking to plasma membrane;4;32;12,5
+R-HSA-3214858;RMTs methylate histone arginines;6;48;12,5
+R-HSA-196836;Vitamin C (ascorbate) metabolism;1;8;12,5
+R-HSA-6807062;Cholesterol biosynthesis via lathosterol;1;8;12,5
+R-HSA-2046105;Linoleic acid (LA) metabolism;1;8;12,5
+R-HSA-75876;Synthesis of very long-chain fatty acyl-CoAs;3;24;12,5
+R-HSA-156827;L13a-mediated translational silencing of Ceruloplasmin expression;14;112;12,5
+R-HSA-9664323;FCGR3A-mediated IL10 synthesis;16;128;12,5
+R-HSA-211981;Xenobiotics;3;24;12,5
+R-HSA-674695;RNA Polymerase II Pre-transcription Events;10;81;12,35
+R-HSA-418597;G alpha (z) signalling events;6;49;12,24
+R-HSA-9937383;Mitochondrial ribosome-associated quality control;11;90;12,22
+R-HSA-168255;Influenza Infection;21;172;12,21
+R-HSA-110328;Recognition and association of DNA glycosylase with site containing an affected pyrimidine;5;41;12,2
+R-HSA-110329;Cleavage of the damaged pyrimidine ;5;41;12,2
+R-HSA-73928;Depyrimidination;5;41;12,2
+R-HSA-9635486;Infection with Mycobacterium tuberculosis;10;82;12,2
+R-HSA-9717207;Sensory perception of sweet, bitter, and umami (glutamate) taste;5;41;12,2
+R-HSA-6807505;RNA polymerase II transcribes snRNA genes;9;74;12,16
+R-HSA-167158;Formation of the HIV-1 Early Elongation Complex;4;33;12,12
+R-HSA-113418;Formation of the Early Elongation Complex;4;33;12,12
+R-HSA-9861718;Regulation of pyruvate metabolism;4;33;12,12
+R-HSA-192105;Synthesis of bile acids and bile salts;4;33;12,12
+R-HSA-68949;Orc1 removal from chromatin;7;58;12,07
+R-HSA-392451;G beta:gamma signalling through PI3Kgamma;3;25;12
+R-HSA-418592;ADP signalling through P2Y purinoceptor 1;3;25;12
+R-HSA-9828806;Maturation of hRSV A proteins;3;25;12
+R-HSA-166663;Initial triggering of complement;14;117;11,97
+R-HSA-9694548;Maturation of spike protein;5;42;11,9
+R-HSA-72187;mRNA 3'-end processing;7;59;11,86
+R-HSA-196299;Beta-catenin phosphorylation cascade;2;17;11,76
+R-HSA-5419276;Mitochondrial translation termination;12;102;11,76
+R-HSA-383280;Nuclear Receptor transcription pathway;10;86;11,63
+R-HSA-6803529;FGFR2 alternative splicing;3;26;11,54
+R-HSA-3238698;WNT ligand biogenesis and trafficking;3;26;11,54
+R-HSA-389960;Formation of tubulin folding intermediates by CCT/TriC;3;26;11,54
+R-HSA-9865881;Complex III assembly;3;26;11,54
+R-HSA-72695;Formation of the ternary complex, and subsequently, the 43S complex;6;52;11,54
+R-HSA-5389840;Mitochondrial translation elongation;10;88;11,36
+R-HSA-2029482;Regulation of actin dynamics for phagocytic cup formation;17;150;11,33
+R-HSA-9754678;SARS-CoV-2 modulates host translation machinery;6;53;11,32
+R-HSA-9764725;Negative Regulation of CDH1 Gene Transcription;7;62;11,29
+R-HSA-177539;Autointegration results in viral DNA circles;1;9;11,11
+R-HSA-175567;Integration of viral DNA into host genomic DNA;1;9;11,11
+R-HSA-164944;Nef and signal transduction;1;9;11,11
+R-HSA-5576890;Phase 3 - rapid repolarisation;1;9;11,11
+R-HSA-390696;Adrenoceptors;1;9;11,11
+R-HSA-198203;PI3K/AKT activation;1;9;11,11
+R-HSA-9735871;SARS-CoV-1 targets host intracellular signalling and regulatory pathways;2;18;11,11
+R-HSA-77075;RNA Pol II CTD phosphorylation and interaction with CE;3;27;11,11
+R-HSA-167160;RNA Pol II CTD phosphorylation and interaction with CE during HIV infection;3;27;11,11
+R-HSA-9029558;NR1H2 & NR1H3 regulate gene expression linked to lipogenesis;1;9;11,11
+R-HSA-2142816;Synthesis of (16-20)-hydroxyeicosatetraenoic acids (HETE);1;9;11,11
+R-HSA-1660514;Synthesis of PIPs at the Golgi membrane;2;18;11,11
+R-HSA-8931838;DAG1 glycosylations;2;18;11,11
+R-HSA-389887;Beta-oxidation of pristanoyl-CoA;1;9;11,11
+R-HSA-2871837;FCERI mediated NF-kB activation;17;154;11,04
+R-HSA-110331;Cleavage of the damaged purine;4;37;10,81
+R-HSA-9709957;Sensory Perception;69;641;10,76
+R-HSA-76071;RNA Polymerase III Transcription Initiation From Type 3 Promoter;3;28;10,71
+R-HSA-418360;Platelet calcium homeostasis;3;28;10,71
+R-HSA-9717189;Sensory perception of taste;5;47;10,64
+R-HSA-9733458;Induction of Cell-Cell Fusion;2;19;10,53
+R-HSA-9840309;Glycosphingolipid biosynthesis;2;19;10,53
+R-HSA-168273;Influenza Viral RNA Transcription and Replication;16;152;10,53
+R-HSA-5250941;Negative epigenetic regulation of rRNA expression;8;77;10,39
+R-HSA-72086;mRNA Capping;3;29;10,34
+R-HSA-5223345;Miscellaneous transport and binding events;3;29;10,34
+R-HSA-9616222;Transcriptional regulation of granulopoiesis;6;58;10,34
+R-HSA-73856;RNA Polymerase II Transcription Termination;7;68;10,29
+R-HSA-9843970;Regulation of endogenous retroelements by the Human Silencing Hub (HUSH) complex;4;39;10,26
+R-HSA-5578749;Transcriptional regulation by small RNAs;8;79;10,13
+R-HSA-2465910;MASTL Facilitates Mitotic Progression;1;10;10
+R-HSA-390450;Folding of actin by CCT/TriC;1;10;10
+R-HSA-9603798;Class I peroxisomal membrane protein import;2;20;10
+R-HSA-9832991;Formation of the posterior neural plate;1;10;10
+R-HSA-425381;Bicarbonate transporters;1;10;10
+R-HSA-8983711;OAS antiviral response;1;10;10
+R-HSA-75067;Processing of Capped Intronless Pre-mRNA;3;30;10
+R-HSA-9820965;Respiratory syncytial virus (RSV) genome replication, transcription and translation;3;30;10
+R-HSA-167172;Transcription of the HIV genome;7;71;9,86
+R-HSA-4641262;Disassembly of the destruction complex and recruitment of AXIN to the membrane;3;31;9,68
+R-HSA-73863;RNA Polymerase I Transcription Termination;3;31;9,68
+R-HSA-427413;NoRC negatively regulates rRNA expression;7;74;9,46
+R-HSA-774815;Nucleosome assembly;5;53;9,43
+R-HSA-606279;Deposition of new CENPA-containing nucleosomes at the centromere;5;53;9,43
+R-HSA-425407;SLC-mediated transmembrane transport;23;244;9,43
+R-HSA-9013700;NOTCH4 Activation and Transmission of Signal to the Nucleus;1;11;9,09
+R-HSA-168275;Entry of Influenza Virion into Host Cell via Endocytosis;1;11;9,09
+R-HSA-977347;Serine metabolism;1;11;9,09
+R-HSA-425410;Metal ion SLC transporters;4;44;9,09
+R-HSA-9640148;Infection with Enterobacteria;14;154;9,09
+R-HSA-1799339;SRP-dependent cotranslational protein targeting to membrane;10;113;8,85
+R-HSA-72689;Formation of a pool of free 40S subunits;9;102;8,82
+R-HSA-9954714;PELO:HBS1L and ABCE1 dissociate a ribosome on a non-stop mRNA;8;91;8,79
+R-HSA-1296065;Inwardly rectifying K+ channels;3;35;8,57
+R-HSA-392518;Signal amplification;3;35;8,57
+R-HSA-5690714;CD22 mediated BCR regulation;6;70;8,57
+R-HSA-73779;RNA Polymerase II Transcription Pre-Initiation And Promoter Opening;4;47;8,51
+R-HSA-9670095;Inhibition of DNA recombination at telomere;4;47;8,51
+R-HSA-75953;RNA Polymerase II Transcription Initiation;4;47;8,51
+R-HSA-167161;HIV Transcription Initiation;4;47;8,51
+R-HSA-167162;RNA Polymerase II HIV Promoter Escape;4;47;8,51
+R-HSA-73776;RNA Polymerase II Promoter Escape;4;47;8,51
+R-HSA-76042;RNA Polymerase II Transcription Initiation And Promoter Clearance;4;47;8,51
+R-HSA-201722;Formation of the beta-catenin:TCF transactivating complex;5;59;8,47
+R-HSA-9609646;HCMV Infection;22;262;8,4
+R-HSA-176974;Unwinding of DNA;1;12;8,33
+R-HSA-173107;Binding and entry of HIV virion;1;12;8,33
+R-HSA-9635465;Suppression of apoptosis;1;12;8,33
+R-HSA-180689;APOBEC3G mediated resistance to HIV-1 infection;1;12;8,33
+R-HSA-4641265;Repression of WNT target genes;1;12;8,33
+R-HSA-202040;G-protein activation;2;24;8,33
+R-HSA-9664420;Killing mechanisms;1;12;8,33
+R-HSA-9673324;WNT5:FZD7-mediated leishmania damping;1;12;8,33
+R-HSA-211979;Eicosanoids;1;12;8,33
+R-HSA-211958;Miscellaneous substrates;1;12;8,33
+R-HSA-977443;GABA receptor activation;5;60;8,33
+R-HSA-975956;Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC);8;96;8,33
+R-HSA-2029481;FCGR activation;8;101;7,92
+R-HSA-113501;Inhibition of replication initiation of damaged DNA by RB1/E2F1;1;13;7,69
+R-HSA-3270619;IRF3-mediated induction of type I IFN;1;13;7,69
+R-HSA-432047;Passive transport by Aquaporins;1;13;7,69
+R-HSA-8982491;Glycogen metabolism;2;26;7,69
+R-HSA-193775;Synthesis of bile acids and bile salts via 24-hydroxycholesterol;1;13;7,69
+R-HSA-73854;RNA Polymerase I Promoter Clearance;6;78;7,69
+R-HSA-9609690;HCMV Early Events;16;208;7,69
+R-HSA-73864;RNA Polymerase I Transcription;6;79;7,59
+R-HSA-72764;Eukaryotic Translation Termination;7;94;7,45
+R-HSA-156842;Eukaryotic Translation Elongation;7;95;7,37
+R-HSA-166786;Creation of C4 and C2 activators;8;109;7,34
+R-HSA-9954716;ZNF598 and the Ribosome-associated Quality Trigger (RQT) complex dissociate a ribosome stalled on a no-go mRNA;7;97;7,22
+R-HSA-5660526;Response to metal ions;1;14;7,14
+R-HSA-2168880;Scavenging of heme from plasma;7;99;7,07
+R-HSA-1296072;Voltage gated Potassium channels;3;43;6,98
+R-HSA-991365;Activation of GABAB receptors;3;43;6,98
+R-HSA-977444;GABA B receptor activation;3;43;6,98
+R-HSA-9610379;HCMV Late Events;12;173;6,94
+R-HSA-192823;Viral mRNA Translation;7;101;6,93
+R-HSA-73772;RNA Polymerase I Promoter Escape;4;59;6,78
+R-HSA-211935;Fatty acids;1;15;6,67
+R-HSA-204174;Regulation of pyruvate dehydrogenase (PDH) complex;1;15;6,67
+R-HSA-156902;Peptide chain elongation;6;90;6,67
+R-HSA-2408557;Selenocysteine synthesis;6;94;6,38
+R-HSA-1362300;Transcription of E2F targets under negative control by p107 (RBL1) and p130 (RBL2) in complex with HDAC1;1;16;6,25
+R-HSA-139853;Elevation of cytosolic Ca2+ levels;1;16;6,25
+R-HSA-4419969;Depolymerization of the Nuclear Lamina;1;16;6,25
+R-HSA-171306;Packaging Of Telomere Ends;2;32;6,25
+R-HSA-9864848;Complex IV assembly;3;48;6,25
+R-HSA-2730905;Role of LAT2/NTAL/LAB on calcium mobilization;6;102;5,88
+R-HSA-1296071;Potassium Channels;6;103;5,83
+R-HSA-8964315;G beta:gamma signalling through BTK;1;18;5,56
+R-HSA-5250913;Positive epigenetic regulation of rRNA expression;4;74;5,41
+R-HSA-2029485;Role of phospholipids in phagocytosis;6;114;5,26
+R-HSA-9821002;Chromatin modifications during the maternal to zygotic transition (MZT);2;39;5,13
+R-HSA-5250924;B-WICH complex positively regulates rRNA expression;3;59;5,08
+R-HSA-8964616;G beta:gamma signalling through CDC42;1;20;5
+R-HSA-392851;Prostacyclin signalling through prostacyclin receptor;1;20;5
+R-HSA-9735869;SARS-CoV-1 modulates host translation machinery;2;40;5
+R-HSA-9033658;Blood group systems biosynthesis;1;20;5
+R-HSA-189200;Cellular hexose transport;1;21;4,76
+R-HSA-379726;Mitochondrial tRNA aminoacylation;1;21;4,76
+R-HSA-113510;E2F mediated regulation of DNA replication;1;22;4,55
+R-HSA-392170;ADP signalling through P2Y purinoceptor 12;1;22;4,55
+R-HSA-2299718;Condensation of Prophase Chromosomes;2;44;4,55
+R-HSA-5668599;RHO GTPases Activate NADPH Oxidases;1;24;4,17
+R-HSA-9843940;Regulation of endogenous retroelements by KRAB-ZFP proteins;3;76;3,95
+R-HSA-428930;Thromboxane signalling through TP receptor;1;26;3,85
+R-HSA-156588;Glucuronidation;1;27;3,7
+R-HSA-1296041;Activation of G protein gated Potassium channels;1;29;3,45
+R-HSA-1296059;G protein gated Potassium channels;1;29;3,45
+R-HSA-997272;Inhibition  of voltage gated Ca2+ channels via Gbeta/gamma subunits;1;29;3,45
+R-HSA-73728;RNA Polymerase I Promoter Opening;1;31;3,23
+R-HSA-173623;Classical antibody-mediated complement activation;3;95;3,16
+R-HSA-352230;Amino acid transport across the plasma membrane;1;33;3,03
+R-HSA-5625886;Activated PKN1 stimulates transcription of AR (androgen receptor) regulated genes KLK2 and KLK3;1;35;2,86
+R-HSA-1222499;Latent infection - Other responses of Mtb to phagocytosis;1;35;2,86
+R-HSA-427359;SIRT1 negatively regulates rRNA expression;1;36;2,78
+R-HSA-9958863;SLC-mediated transport of amino acids;1;38;2,63
+R-HSA-9710421;Defective pyroptosis;1;41;2,44
+R-HSA-427389;ERCC6 (CSB) and EHMT2 (G9a) positively regulate rRNA expression;1;44;2,27
+R-HSA-381753;Olfactory Signaling Pathway;2;421;0,48
+R-HSA-9752946;Expression and translocation of olfactory receptors;1;413;0,24
+R-HSA-5654221;Phospholipase C-mediated cascade;;;
+R-HSA-5654228;Phospholipase C-mediated cascade;;;
+R-HSA-5654227;Phospholipase C-mediated cascade;;;
+R-HSA-2660825;Signaling by NOTCH1 t(7;;;
+R-HSA-2660826;Constitutive Signaling by NOTCH1 t(7;;;

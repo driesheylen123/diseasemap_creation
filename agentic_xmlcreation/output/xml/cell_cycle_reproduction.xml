@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="ATR" name="ATR" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BLM" name="BLM" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DMC1" name="DMC1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NBN" name="NBN" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RBBP8" name="RBBP8" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RPA2" name="RPA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SMC3" name="SMC3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="STAG1" name="STAG1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="STAG3" name="STAG3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SYCP3" name="SYCP3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TERF1" name="TERF1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="LMNB1" name="LMNB1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MND1" name="MND1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RAD51" name="RAD51" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PSMC3IP" name="PSMC3IP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HSPA2" name="HSPA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TERF2IP" name="TERF2IP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TEX12" name="TEX12" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="ATR_to_BLM" name="ATR COMPILED_INTERACTS_WITH BLM" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_DMC1" name="ATR COMPILED_INTERACTS_WITH DMC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_NBN" name="ATR COMPILED_INTERACTS_WITH NBN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_RBBP8" name="ATR COMPILED_INTERACTS_WITH RBBP8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_RPA2" name="ATR COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_SMC3" name="ATR COMPILED_INTERACTS_WITH SMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_STAG1" name="ATR COMPILED_INTERACTS_WITH STAG1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_STAG3" name="ATR COMPILED_INTERACTS_WITH STAG3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_SYCP3" name="ATR COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATR_to_TERF1" name="ATR COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATR" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_DMC1" name="BLM COMPILED_INTERACTS_WITH DMC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_LMNB1" name="BLM COMPILED_INTERACTS_WITH LMNB1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_MND1" name="BLM COMPILED_INTERACTS_WITH MND1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MND1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_NBN" name="BLM COMPILED_INTERACTS_WITH NBN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_RAD51" name="BLM CURATED_INTERACTS_WITH RAD51" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RAD51" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_RBBP8" name="BLM COMPILED_INTERACTS_WITH RBBP8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_RPA2" name="BLM CURATED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_SMC3" name="BLM COMPILED_INTERACTS_WITH SMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLM_to_TERF1" name="BLM CURATED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLM" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_MND1" name="DMC1 COMPILED_INTERACTS_WITH MND1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MND1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_NBN" name="DMC1 ACTS_ON NBN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_PSMC3IP" name="DMC1 COMPILED_INTERACTS_WITH PSMC3IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_RAD51" name="DMC1 CURATED_INTERACTS_WITH RAD51" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RAD51" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_RPA2" name="DMC1 COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_SMC3" name="DMC1 COMPILED_INTERACTS_WITH SMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMC1_to_SYCP3" name="DMC1 COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_LMNB1" name="HSPA2 COMPILED_INTERACTS_WITH LMNB1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_SMC3" name="HSPA2 COMPILED_INTERACTS_WITH SMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_STAG1" name="HSPA2 COMPILED_INTERACTS_WITH STAG1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_STAG3" name="HSPA2 COMPILED_INTERACTS_WITH STAG3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_SYCP3" name="HSPA2 COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_TERF1" name="HSPA2 COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_TERF2IP" name="HSPA2 COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HSPA2_to_TEX12" name="HSPA2 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HSPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_SMC3" name="LMNB1 COMPILED_INTERACTS_WITH SMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_STAG1" name="LMNB1 COMPILED_INTERACTS_WITH STAG1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_STAG3" name="LMNB1 COMPILED_INTERACTS_WITH STAG3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_SYCP3" name="LMNB1 COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_TERF1" name="LMNB1 COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_TERF2IP" name="LMNB1 COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LMNB1_to_TEX12" name="LMNB1 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LMNB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MND1_to_PSMC3IP" name="MND1 CURATED_INTERACTS_WITH PSMC3IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MND1_to_RPA2" name="MND1 COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NBN_to_RBBP8" name="NBN CURATED_INTERACTS_WITH RBBP8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NBN_to_RPA2" name="NBN COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NBN_to_SMC3" name="NBN COMPILED_INTERACTS_WITH SMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NBN_to_TERF1" name="NBN COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NBN_to_TERF2IP" name="NBN COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NBN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMC3IP_to_RPA2" name="PSMC3IP COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMC3IP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RAD51_to_RPA2" name="RAD51 CURATED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RAD51" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP8_to_RPA2" name="RBBP8 COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP8_to_TERF1" name="RBBP8 COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMC3_to_STAG1" name="SMC3 CURATED_INTERACTS_WITH STAG1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMC3_to_STAG3" name="SMC3 COMPILED_INTERACTS_WITH STAG3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMC3_to_SYCP3" name="SMC3 COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMC3_to_TERF1" name="SMC3 COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMC3_to_TERF2IP" name="SMC3 COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMC3_to_TEX12" name="SMC3 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG1_to_STAG3" name="STAG1 COMPILED_INTERACTS_WITH STAG3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG1_to_SYCP3" name="STAG1 COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG1_to_TERF1" name="STAG1 CURATED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG1_to_TERF2IP" name="STAG1 COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG1_to_TEX12" name="STAG1 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG3_to_SYCP3" name="STAG3 COMPILED_INTERACTS_WITH SYCP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG3_to_TERF1" name="STAG3 COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG3_to_TERF2IP" name="STAG3 COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="STAG3_to_TEX12" name="STAG3 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="STAG3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SYCP3_to_TERF1" name="SYCP3 COMPILED_INTERACTS_WITH TERF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SYCP3_to_TERF2IP" name="SYCP3 COMPILED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SYCP3_to_TEX12" name="SYCP3 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SYCP3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TERF1_to_TERF2IP" name="TERF1 CURATED_INTERACTS_WITH TERF2IP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TERF1_to_TEX12" name="TERF1 COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TERF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TERF2IP_to_TEX12" name="TERF2IP COMPILED_INTERACTS_WITH TEX12" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TERF2IP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TEX12" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

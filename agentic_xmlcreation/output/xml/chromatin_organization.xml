@@ -1,0 +1,3114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="ARID1A" name="ARID1A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ATF2" name="ATF2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BCL7A" name="BCL7A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BCL7B" name="BCL7B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BCL7C" name="BCL7C" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CCND1" name="CCND1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CHD4" name="CHD4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DPF3" name="DPF3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EP400" name="EP400" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KAT2B" name="KAT2B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KDM3A" name="KDM3A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KMT2C" name="KMT2C" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NCOA1" name="NCOA1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SMARCA2" name="SMARCA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SMARCA4" name="SMARCA4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="WDR77" name="WDR77" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ARID4B" name="ARID4B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ASH1L" name="ASH1L" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BRD1" name="BRD1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BRPF1" name="BRPF1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DMAP1" name="DMAP1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EPC1" name="EPC1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HDAC8" name="HDAC8" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KAT6A" name="KAT6A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KDM5A" name="KDM5A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="OGT" name="OGT" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PHF20" name="PHF20" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RUVBL1" name="RUVBL1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SAP18" name="SAP18" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DPY30" name="DPY30" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EHMT1" name="EHMT1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KDM1A" name="KDM1A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KMT5B" name="KMT5B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MORF4L1" name="MORF4L1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MORF4L2" name="MORF4L2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RBBP5" name="RBBP5" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SETD7" name="SETD7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SMYD3" name="SMYD3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RCOR1" name="RCOR1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="REST" name="REST" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ATXN7" name="ATXN7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ENY2" name="ENY2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SGF29" name="SGF29" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SUPT20H" name="SUPT20H" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TADA3" name="TADA3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TAF5L" name="TAF5L" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BCL11B" name="BCL11B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BICRAL" name="BICRAL" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DPF1" name="DPF1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NFKB1" name="NFKB1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NFKB2" name="NFKB2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MCRS1" name="MCRS1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="JMJD6" name="JMJD6" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KAT14" name="KAT14" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MBIP" name="MBIP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MSL2" name="MSL2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KMT5A" name="KMT5A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PRMT3" name="PRMT3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TBL1X" name="TBL1X" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="JADE1" name="JADE1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="JADE3" name="JADE3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KANSL1" name="KANSL1" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="ARID1A_to_ATF2" name="ARID1A COMPILED_INTERACTS_WITH ATF2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_BCL7A" name="ARID1A COMPILED_INTERACTS_WITH BCL7A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BCL7A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_BCL7B" name="ARID1A COMPILED_INTERACTS_WITH BCL7B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BCL7B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_BCL7C" name="ARID1A CURATED_INTERACTS_WITH BCL7C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_CCND1" name="ARID1A COMPILED_INTERACTS_WITH CCND1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_CHD4" name="ARID1A COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_DPF3" name="ARID1A COMPILED_INTERACTS_WITH DPF3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_EP400" name="ARID1A COMPILED_INTERACTS_WITH EP400" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_KAT2B" name="ARID1A COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_KDM3A" name="ARID1A COMPILED_INTERACTS_WITH KDM3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_KMT2C" name="ARID1A COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_NCOA1" name="ARID1A COMPILED_INTERACTS_WITH NCOA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_SMARCA2" name="ARID1A CURATED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_SMARCA4" name="ARID1A CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID1A_to_WDR77" name="ARID1A COMPILED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_ASH1L" name="ARID4B COMPILED_INTERACTS_WITH ASH1L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_BRD1" name="ARID4B COMPILED_INTERACTS_WITH BRD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_BRPF1" name="ARID4B ACTS_ON BRPF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_CHD4" name="ARID4B COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_DMAP1" name="ARID4B COMPILED_INTERACTS_WITH DMAP1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_EP400" name="ARID4B ACTS_ON EP400" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_EPC1" name="ARID4B COMPILED_INTERACTS_WITH EPC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_HDAC8" name="ARID4B COMPILED_INTERACTS_WITH HDAC8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_KAT2B" name="ARID4B ACTS_ON KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_KAT6A" name="ARID4B COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_KDM5A" name="ARID4B COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_OGT" name="ARID4B COMPILED_INTERACTS_WITH OGT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_PHF20" name="ARID4B ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_RUVBL1" name="ARID4B ACTS_ON RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_SAP18" name="ARID4B COMPILED_INTERACTS_WITH SAP18" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SAP18" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_SMARCA2" name="ARID4B COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ARID4B_to_SMARCA4" name="ARID4B COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ARID4B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_BRD1" name="ASH1L COMPILED_INTERACTS_WITH BRD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_BRPF1" name="ASH1L COMPILED_INTERACTS_WITH BRPF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_CHD4" name="ASH1L COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_DPY30" name="ASH1L COMPILED_INTERACTS_WITH DPY30" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_EHMT1" name="ASH1L ACTS_ON EHMT1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_KAT6A" name="ASH1L COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_KDM1A" name="ASH1L COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_KDM5A" name="ASH1L COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_KMT2C" name="ASH1L COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_KMT5B" name="ASH1L COMPILED_INTERACTS_WITH KMT5B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_MORF4L1" name="ASH1L COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_MORF4L2" name="ASH1L COMPILED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_RBBP5" name="ASH1L COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_SETD7" name="ASH1L COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_SMARCA4" name="ASH1L COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ASH1L_to_SMYD3" name="ASH1L COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ASH1L" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_CCND1" name="ATF2 COMPILED_INTERACTS_WITH CCND1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_CHD4" name="ATF2 COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_KAT2B" name="ATF2 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_KDM1A" name="ATF2 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_RCOR1" name="ATF2 COMPILED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_REST" name="ATF2 COMPILED_INTERACTS_WITH REST" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="REST" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATF2_to_SMARCA4" name="ATF2 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATF2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATXN7_to_ENY2" name="ATXN7 CURATED_INTERACTS_WITH ENY2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATXN7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ENY2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATXN7_to_KAT2B" name="ATXN7 CURATED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATXN7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATXN7_to_SGF29" name="ATXN7 CURATED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATXN7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATXN7_to_SUPT20H" name="ATXN7 CURATED_INTERACTS_WITH SUPT20H" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATXN7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SUPT20H" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATXN7_to_TADA3" name="ATXN7 CURATED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATXN7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ATXN7_to_TAF5L" name="ATXN7 CURATED_INTERACTS_WITH TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ATXN7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL11B_to_CHD4" name="BCL11B COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL11B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL11B_to_KDM1A" name="BCL11B COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL11B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7A_to_BCL7C" name="BCL7A CURATED_INTERACTS_WITH BCL7C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7A_to_BICRAL" name="BCL7A COMPILED_INTERACTS_WITH BICRAL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BICRAL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7A_to_DPF3" name="BCL7A COMPILED_INTERACTS_WITH DPF3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7A_to_SMARCA2" name="BCL7A COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7A_to_SMARCA4" name="BCL7A COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7B_to_BCL7C" name="BCL7B COMPILED_INTERACTS_WITH BCL7C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7B_to_DPF3" name="BCL7B COMPILED_INTERACTS_WITH DPF3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7B_to_SMARCA2" name="BCL7B COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7B_to_SMARCA4" name="BCL7B COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7C_to_BICRAL" name="BCL7C COMPILED_INTERACTS_WITH BICRAL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BICRAL" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7C_to_DPF1" name="BCL7C CURATED_INTERACTS_WITH DPF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7C_to_DPF3" name="BCL7C CURATED_INTERACTS_WITH DPF3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7C_to_SMARCA2" name="BCL7C CURATED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BCL7C_to_SMARCA4" name="BCL7C CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BCL7C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BICRAL_to_SGF29" name="BICRAL COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BICRAL" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_BRPF1" name="BRD1 COMPILED_INTERACTS_WITH BRPF1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_CHD4" name="BRD1 COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_DPY30" name="BRD1 CURATED_INTERACTS_WITH DPY30" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_EHMT1" name="BRD1 ACTS_ON EHMT1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_KAT2B" name="BRD1 ACTS_ON KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_KAT6A" name="BRD1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_KDM5A" name="BRD1 COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_MORF4L1" name="BRD1 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRD1_to_MORF4L2" name="BRD1 ACTS_ON MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_CHD4" name="BRPF1 COMPILED_INTERACTS_WITH CHD4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_DPF3" name="BRPF1 COMPILED_INTERACTS_WITH DPF3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_DPY30" name="BRPF1 ACTS_ON DPY30" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_KAT2B" name="BRPF1 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_KAT6A" name="BRPF1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_KDM5A" name="BRPF1 ACTS_ON KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_MORF4L1" name="BRPF1 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BRPF1_to_MORF4L2" name="BRPF1 ACTS_ON MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BRPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_KAT2B" name="CCND1 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_KDM1A" name="CCND1 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_NCOA1" name="CCND1 COMPILED_INTERACTS_WITH NCOA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_NFKB1" name="CCND1 COMPILED_INTERACTS_WITH NFKB1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFKB1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_NFKB2" name="CCND1 COMPILED_INTERACTS_WITH NFKB2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFKB2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_SMARCA2" name="CCND1 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_SMARCA4" name="CCND1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CCND1_to_WDR77" name="CCND1 CURATED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CCND1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_DMAP1" name="CHD4 COMPILED_INTERACTS_WITH DMAP1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_EHMT1" name="CHD4 ACTS_ON EHMT1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_HDAC8" name="CHD4 COMPILED_INTERACTS_WITH HDAC8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_KAT6A" name="CHD4 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_KDM1A" name="CHD4 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_KDM5A" name="CHD4 ACTS_ON KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_MCRS1" name="CHD4 COMPILED_INTERACTS_WITH MCRS1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_MORF4L1" name="CHD4 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_RBBP5" name="CHD4 COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_RCOR1" name="CHD4 COMPILED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_REST" name="CHD4 COMPILED_INTERACTS_WITH REST" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="REST" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_RUVBL1" name="CHD4 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_SAP18" name="CHD4 COMPILED_INTERACTS_WITH SAP18" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SAP18" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_SMARCA4" name="CHD4 CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHD4_to_WDR77" name="CHD4 COMPILED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHD4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_EP400" name="DMAP1 COMPILED_INTERACTS_WITH EP400" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_EPC1" name="DMAP1 CURATED_INTERACTS_WITH EPC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_JMJD6" name="DMAP1 ACTS_ON JMJD6" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="JMJD6" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_KAT14" name="DMAP1 COMPILED_INTERACTS_WITH KAT14" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_KAT2B" name="DMAP1 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_KAT6A" name="DMAP1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_MBIP" name="DMAP1 COMPILED_INTERACTS_WITH MBIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_MCRS1" name="DMAP1 COMPILED_INTERACTS_WITH MCRS1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_MORF4L1" name="DMAP1 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_MORF4L2" name="DMAP1 CURATED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_MSL2" name="DMAP1 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_RCOR1" name="DMAP1 COMPILED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_RUVBL1" name="DMAP1 CURATED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_SGF29" name="DMAP1 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_SMARCA2" name="DMAP1 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_SMARCA4" name="DMAP1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DMAP1_to_TADA3" name="DMAP1 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DMAP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPF1_to_SMARCA2" name="DPF1 CURATED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPF1_to_SMARCA4" name="DPF1 CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPF1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPF3_to_KDM3A" name="DPF3 COMPILED_INTERACTS_WITH KDM3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPF3_to_SMARCA2" name="DPF3 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPF3_to_SMARCA4" name="DPF3 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPF3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_KAT2B" name="DPY30 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_KDM5A" name="DPY30 ACTS_ON KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_KMT2C" name="DPY30 CURATED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_KMT5A" name="DPY30 COMPILED_INTERACTS_WITH KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_OGT" name="DPY30 CURATED_INTERACTS_WITH OGT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_RBBP5" name="DPY30 CURATED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_SETD7" name="DPY30 COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DPY30_to_SMYD3" name="DPY30 COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DPY30" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_KAT6A" name="EHMT1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_KDM1A" name="EHMT1 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_KDM3A" name="EHMT1 COMPILED_INTERACTS_WITH KDM3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_KDM5A" name="EHMT1 COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_KMT5A" name="EHMT1 ACTS_ON KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_KMT5B" name="EHMT1 COMPILED_INTERACTS_WITH KMT5B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_NFKB1" name="EHMT1 COMPILED_INTERACTS_WITH NFKB1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFKB1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_PRMT3" name="EHMT1 COMPILED_INTERACTS_WITH PRMT3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_RBBP5" name="EHMT1 COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_RCOR1" name="EHMT1 COMPILED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_SETD7" name="EHMT1 COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_SMARCA2" name="EHMT1 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_SMARCA4" name="EHMT1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EHMT1_to_SMYD3" name="EHMT1 COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EHMT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ENY2_to_KAT2B" name="ENY2 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ENY2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ENY2_to_SGF29" name="ENY2 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ENY2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ENY2_to_TADA3" name="ENY2 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ENY2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ENY2_to_TAF5L" name="ENY2 COMPILED_INTERACTS_WITH TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ENY2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_EPC1" name="EP400 CURATED_INTERACTS_WITH EPC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_KAT14" name="EP400 COMPILED_INTERACTS_WITH KAT14" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_KAT2B" name="EP400 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_KAT6A" name="EP400 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_KDM1A" name="EP400 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_KDM5A" name="EP400 ACTS_ON KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_KMT2C" name="EP400 COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_MBIP" name="EP400 COMPILED_INTERACTS_WITH MBIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_MCRS1" name="EP400 COMPILED_INTERACTS_WITH MCRS1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_MORF4L1" name="EP400 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_MORF4L2" name="EP400 CURATED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_MSL2" name="EP400 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_PHF20" name="EP400 ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_RBBP5" name="EP400 COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_RUVBL1" name="EP400 CURATED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_SGF29" name="EP400 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_SMARCA2" name="EP400 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_SMARCA4" name="EP400 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EP400_to_TADA3" name="EP400 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EP400" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_KAT14" name="EPC1 COMPILED_INTERACTS_WITH KAT14" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_KAT2B" name="EPC1 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_KAT6A" name="EPC1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_MBIP" name="EPC1 COMPILED_INTERACTS_WITH MBIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_MORF4L1" name="EPC1 CURATED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_MORF4L2" name="EPC1 CURATED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_MSL2" name="EPC1 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_RUVBL1" name="EPC1 CURATED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_SGF29" name="EPC1 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPC1_to_TADA3" name="EPC1 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_KAT2B" name="HDAC8 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_KAT6A" name="HDAC8 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_KDM1A" name="HDAC8 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_KDM5A" name="HDAC8 ACTS_ON KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_KMT5A" name="HDAC8 COMPILED_INTERACTS_WITH KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_MORF4L1" name="HDAC8 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_MORF4L2" name="HDAC8 ACTS_ON MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_PHF20" name="HDAC8 ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_RCOR1" name="HDAC8 COMPILED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_SAP18" name="HDAC8 COMPILED_INTERACTS_WITH SAP18" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SAP18" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_SETD7" name="HDAC8 COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_SMARCA2" name="HDAC8 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_SMARCA4" name="HDAC8 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC8_to_TBL1X" name="HDAC8 COMPILED_INTERACTS_WITH TBL1X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TBL1X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="JADE1_to_KAT6A" name="JADE1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="JADE1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="JADE3_to_KAT6A" name="JADE3 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="JADE3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="JMJD6_to_KDM1A" name="JMJD6 COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="JMJD6" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="JMJD6_to_KDM3A" name="JMJD6 COMPILED_INTERACTS_WITH KDM3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="JMJD6" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="JMJD6_to_KDM5A" name="JMJD6 COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="JMJD6" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_KAT6A" name="KANSL1 COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_KDM1A" name="KANSL1 CURATED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_MCRS1" name="KANSL1 COMPILED_INTERACTS_WITH MCRS1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_MSL2" name="KANSL1 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_OGT" name="KANSL1 CURATED_INTERACTS_WITH OGT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_PHF20" name="KANSL1 CURATED_INTERACTS_WITH PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_RBBP5" name="KANSL1 COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KANSL1_to_RUVBL1" name="KANSL1 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KANSL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_KAT2B" name="KAT14 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_MBIP" name="KAT14 CURATED_INTERACTS_WITH MBIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_MORF4L1" name="KAT14 COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_MORF4L2" name="KAT14 COMPILED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_MSL2" name="KAT14 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_PHF20" name="KAT14 ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_RUVBL1" name="KAT14 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_SGF29" name="KAT14 CURATED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT14_to_TADA3" name="KAT14 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT14" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_KAT6A" name="KAT2B COMPILED_INTERACTS_WITH KAT6A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_KDM1A" name="KAT2B COMPILED_INTERACTS_WITH KDM1A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_KMT2C" name="KAT2B COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_KMT5A" name="KAT2B COMPILED_INTERACTS_WITH KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_MBIP" name="KAT2B COMPILED_INTERACTS_WITH MBIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_MORF4L1" name="KAT2B COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_MORF4L2" name="KAT2B COMPILED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_MSL2" name="KAT2B COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_NCOA1" name="KAT2B COMPILED_INTERACTS_WITH NCOA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_OGT" name="KAT2B COMPILED_INTERACTS_WITH OGT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_PHF20" name="KAT2B ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_PRMT3" name="KAT2B ACTS_ON PRMT3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_RBBP5" name="KAT2B COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_RUVBL1" name="KAT2B COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_SETD7" name="KAT2B COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_SGF29" name="KAT2B CURATED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_SMARCA2" name="KAT2B COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_SMARCA4" name="KAT2B COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_SMYD3" name="KAT2B COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_TADA3" name="KAT2B CURATED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_TAF5L" name="KAT2B CURATED_INTERACTS_WITH TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT2B_to_TBL1X" name="KAT2B COMPILED_INTERACTS_WITH TBL1X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT2B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TBL1X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_KDM5A" name="KAT6A COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_KMT2C" name="KAT6A COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_MORF4L1" name="KAT6A COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_MORF4L2" name="KAT6A ACTS_ON MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_MSL2" name="KAT6A COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_NCOA1" name="KAT6A COMPILED_INTERACTS_WITH NCOA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_PHF20" name="KAT6A ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_PRMT3" name="KAT6A ACTS_ON PRMT3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_RUVBL1" name="KAT6A COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_SMARCA2" name="KAT6A COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KAT6A_to_SMARCA4" name="KAT6A COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KAT6A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_KDM3A" name="KDM1A COMPILED_INTERACTS_WITH KDM3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_KDM5A" name="KDM1A COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_KMT2C" name="KDM1A COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_KMT5A" name="KDM1A COMPILED_INTERACTS_WITH KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_KMT5B" name="KDM1A COMPILED_INTERACTS_WITH KMT5B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_MCRS1" name="KDM1A CURATED_INTERACTS_WITH MCRS1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_RBBP5" name="KDM1A COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_RCOR1" name="KDM1A CURATED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_REST" name="KDM1A COMPILED_INTERACTS_WITH REST" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="REST" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_SETD7" name="KDM1A COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_SMARCA2" name="KDM1A ACTS_ON SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_SMARCA4" name="KDM1A CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_SMYD3" name="KDM1A COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM1A_to_TADA3" name="KDM1A CURATED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM1A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM3A_to_KDM5A" name="KDM3A COMPILED_INTERACTS_WITH KDM5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM3A_to_SETD7" name="KDM3A COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM3A_to_SMARCA2" name="KDM3A COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM3A_to_SMARCA4" name="KDM3A COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_KMT2C" name="KDM5A COMPILED_INTERACTS_WITH KMT2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_KMT5A" name="KDM5A COMPILED_INTERACTS_WITH KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_MORF4L1" name="KDM5A CURATED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_MORF4L2" name="KDM5A CURATED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_OGT" name="KDM5A ACTS_ON OGT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_RBBP5" name="KDM5A COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_RCOR1" name="KDM5A COMPILED_INTERACTS_WITH RCOR1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_RUVBL1" name="KDM5A ACTS_ON RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_SETD7" name="KDM5A COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_SMARCA4" name="KDM5A COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_SMYD3" name="KDM5A COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KDM5A_to_TBL1X" name="KDM5A ACTS_ON TBL1X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KDM5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TBL1X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_KMT5A" name="KMT2C ACTS_ON KMT5A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_KMT5B" name="KMT2C COMPILED_INTERACTS_WITH KMT5B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_RBBP5" name="KMT2C CURATED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_SETD7" name="KMT2C COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_SMARCA2" name="KMT2C COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_SMARCA4" name="KMT2C COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT2C_to_SMYD3" name="KMT2C COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT2C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5A_to_KMT5B" name="KMT5A COMPILED_INTERACTS_WITH KMT5B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5A_to_PRMT3" name="KMT5A COMPILED_INTERACTS_WITH PRMT3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5A_to_RBBP5" name="KMT5A COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5A_to_SETD7" name="KMT5A COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5A_to_SMYD3" name="KMT5A COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5B_to_PRMT3" name="KMT5B COMPILED_INTERACTS_WITH PRMT3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5B_to_SETD7" name="KMT5B COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="KMT5B_to_SMYD3" name="KMT5B COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="KMT5B" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MBIP_to_MORF4L1" name="MBIP COMPILED_INTERACTS_WITH MORF4L1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MBIP_to_MORF4L2" name="MBIP COMPILED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MBIP_to_MSL2" name="MBIP COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MBIP_to_RUVBL1" name="MBIP COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MBIP_to_SGF29" name="MBIP CURATED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MBIP_to_TADA3" name="MBIP COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MBIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCRS1_to_MSL2" name="MCRS1 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCRS1_to_OGT" name="MCRS1 CURATED_INTERACTS_WITH OGT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCRS1_to_PHF20" name="MCRS1 COMPILED_INTERACTS_WITH PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCRS1_to_RBBP5" name="MCRS1 COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCRS1_to_RUVBL1" name="MCRS1 CURATED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCRS1_to_SMARCA4" name="MCRS1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCRS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_MORF4L2" name="MORF4L1 CURATED_INTERACTS_WITH MORF4L2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_MSL2" name="MORF4L1 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_PHF20" name="MORF4L1 ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_RUVBL1" name="MORF4L1 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_SAP18" name="MORF4L1 COMPILED_INTERACTS_WITH SAP18" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SAP18" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_SGF29" name="MORF4L1 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_SMARCA2" name="MORF4L1 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_SMARCA4" name="MORF4L1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L1_to_TADA3" name="MORF4L1 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L2_to_MSL2" name="MORF4L2 COMPILED_INTERACTS_WITH MSL2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L2_to_PHF20" name="MORF4L2 ACTS_ON PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L2_to_RUVBL1" name="MORF4L2 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L2_to_SGF29" name="MORF4L2 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MORF4L2_to_TADA3" name="MORF4L2 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MORF4L2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MSL2_to_RUVBL1" name="MSL2 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MSL2_to_SGF29" name="MSL2 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MSL2_to_TADA3" name="MSL2 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MSL2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NCOA1_to_NFKB1" name="NCOA1 COMPILED_INTERACTS_WITH NFKB1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFKB1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NCOA1_to_SMARCA4" name="NCOA1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NCOA1_to_TBL1X" name="NCOA1 COMPILED_INTERACTS_WITH TBL1X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NCOA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TBL1X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NFKB1_to_NFKB2" name="NFKB1 CURATED_INTERACTS_WITH NFKB2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NFKB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFKB2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NFKB1_to_RUVBL1" name="NFKB1 CURATED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NFKB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NFKB2_to_SMARCA4" name="NFKB2 ACTS_ON SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NFKB2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="OGT_to_PHF20" name="OGT COMPILED_INTERACTS_WITH PHF20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="OGT_to_RBBP5" name="OGT CURATED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="OGT" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PHF20_to_RBBP5" name="PHF20 COMPILED_INTERACTS_WITH RBBP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PHF20_to_RUVBL1" name="PHF20 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PHF20_to_SGF29" name="PHF20 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PHF20_to_TADA3" name="PHF20 ACTS_ON TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PHF20_to_TAF5L" name="PHF20 COMPILED_INTERACTS_WITH TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PHF20_to_TBL1X" name="PHF20 ACTS_ON TBL1X" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PHF20" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TBL1X" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRMT3_to_SETD7" name="PRMT3 COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRMT3_to_SMYD3" name="PRMT3 COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRMT3_to_WDR77" name="PRMT3 COMPILED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRMT3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP5_to_RUVBL1" name="RBBP5 COMPILED_INTERACTS_WITH RUVBL1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP5_to_SETD7" name="RBBP5 COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP5_to_SMARCA4" name="RBBP5 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP5_to_SMYD3" name="RBBP5 COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RBBP5_to_WDR77" name="RBBP5 COMPILED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RBBP5" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RCOR1_to_REST" name="RCOR1 CURATED_INTERACTS_WITH REST" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="REST" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RCOR1_to_SAP18" name="RCOR1 COMPILED_INTERACTS_WITH SAP18" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SAP18" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RCOR1_to_SETD7" name="RCOR1 COMPILED_INTERACTS_WITH SETD7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RCOR1_to_SMARCA4" name="RCOR1 CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RCOR1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="REST_to_SMARCA4" name="REST CURATED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="REST" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RUVBL1_to_SGF29" name="RUVBL1 COMPILED_INTERACTS_WITH SGF29" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RUVBL1_to_SMARCA2" name="RUVBL1 COMPILED_INTERACTS_WITH SMARCA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RUVBL1_to_SMARCA4" name="RUVBL1 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RUVBL1_to_TADA3" name="RUVBL1 COMPILED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RUVBL1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SETD7_to_SMARCA4" name="SETD7 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SETD7_to_SMYD3" name="SETD7 COMPILED_INTERACTS_WITH SMYD3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SETD7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMYD3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SGF29_to_SUPT20H" name="SGF29 CURATED_INTERACTS_WITH SUPT20H" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SUPT20H" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SGF29_to_TADA3" name="SGF29 CURATED_INTERACTS_WITH TADA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SGF29_to_TAF5L" name="SGF29 CURATED_INTERACTS_WITH TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SGF29" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMARCA2_to_SMARCA4" name="SMARCA2 COMPILED_INTERACTS_WITH SMARCA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMARCA2_to_TAF5L" name="SMARCA2 ACTS_ON TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMARCA2_to_WDR77" name="SMARCA2 COMPILED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMARCA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMARCA4_to_TAF5L" name="SMARCA4 ACTS_ON TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="SMARCA4_to_WDR77" name="SMARCA4 CURATED_INTERACTS_WITH WDR77" reversible="false">
+        <listOfReactants>
+          <speciesReference species="SMARCA4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="WDR77" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TADA3_to_TAF5L" name="TADA3 CURATED_INTERACTS_WITH TAF5L" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TADA3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TAF5L" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

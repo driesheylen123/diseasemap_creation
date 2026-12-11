@@ -1,0 +1,1 @@
+All visuals can be downloaded from the minerva platform. 

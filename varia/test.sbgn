@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbgn xmlns="http://sbgn.org/libsbgn/0.3">
+  <map language="process description" id="map1">
+    
+    <!-- Macromolecules (Proteins/Genes) -->
+    <glyph id="CDC27" class="macromolecule">
+      <label text="CDC27"/>
+      <bbox x="100" y="100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="NEK7" class="macromolecule">
+      <label text="NEK7"/>
+      <bbox x="250" y="100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="UBAC1" class="macromolecule">
+      <label text="UBAC1"/>
+      <bbox x="250" y="180" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="PSMD9" class="macromolecule">
+      <label text="PSMD9"/>
+      <bbox x="250" y="260" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="FOXO3" class="macromolecule">
+      <label text="FOXO3"/>
+      <bbox x="100" y="400" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="TNRC6B" class="macromolecule">
+      <label text="TNRC6B"/>
+      <bbox x="250" y="380" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="KAT2B" class="macromolecule">
+      <label text="KAT2B"/>
+      <bbox x="250" y="460" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="TRIM58" class="macromolecule">
+      <label text="TRIM58"/>
+      <bbox x="100" y="700" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="HAGH" class="macromolecule">
+      <label text="HAGH"/>
+      <bbox x="400" y="100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="GLRX5" class="macromolecule">
+      <label text="GLRX5"/>
+      <bbox x="550" y="100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="GYPA" class="macromolecule">
+      <label text="GYPA"/>
+      <bbox x="700" y="100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="KEL" class="macromolecule">
+      <label text="KEL"/>
+      <bbox x="850" y="50" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="ICAM4" class="macromolecule">
+      <label text="ICAM4"/>
+      <bbox x="850" y="120" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="TFRC" class="macromolecule">
+      <label text="TFRC"/>
+      <bbox x="850" y="190" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="NFE2" class="macromolecule">
+      <label text="NFE2"/>
+      <bbox x="850" y="260" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="BLVRA" class="macromolecule">
+      <label text="BLVRA"/>
+      <bbox x="100" y="900" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="BLVRB" class="macromolecule">
+      <label text="BLVRB"/>
+      <bbox x="100" y="1100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="ACP5" class="macromolecule">
+      <label text="ACP5"/>
+      <bbox x="250" y="1100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="IGSF3" class="macromolecule">
+      <label text="IGSF3"/>
+      <bbox x="700" y="400" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="FBXO34" class="macromolecule">
+      <label text="FBXO34"/>
+      <bbox x="700" y="500" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="UROS" class="macromolecule">
+      <label text="UROS"/>
+      <bbox x="400" y="900" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="HMBS" class="macromolecule">
+      <label text="HMBS"/>
+      <bbox x="550" y="900" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="CPOX" class="macromolecule">
+      <label text="CPOX"/>
+      <bbox x="550" y="980" w="80" h="40"/>
+    </glyph>
+    
+    <!-- Simple Chemicals (Metabolites) -->
+    <glyph id="Glutathione" class="simple chemical">
+      <label text="Glutathione"/>
+      <bbox x="550" y="180" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="D_Lactic_acid" class="simple chemical">
+      <label text="D-Lactic acid"/>
+      <bbox x="550" y="260" w="90" h="40"/>
+    </glyph>
+    
+    <glyph id="S_Lactoylglutathione" class="simple chemical">
+      <label text="S-Lactoylglutathione"/>
+      <bbox x="550" y="340" w="120" h="40"/>
+    </glyph>
+    
+    <glyph id="Water" class="simple chemical">
+      <label text="Water"/>
+      <bbox x="550" y="420" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="NADP" class="simple chemical">
+      <label text="NADP"/>
+      <bbox x="250" y="850" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="NADPH" class="simple chemical">
+      <label text="NADPH"/>
+      <bbox x="250" y="920" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Bilirubin" class="simple chemical">
+      <label text="Bilirubin"/>
+      <bbox x="250" y="990" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Biliverdin" class="simple chemical">
+      <label text="Biliverdin"/>
+      <bbox x="250" y="1060" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="NAD" class="simple chemical">
+      <label text="NAD"/>
+      <bbox x="250" y="1130" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="NADH" class="simple chemical">
+      <label text="NADH"/>
+      <bbox x="250" y="1200" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Heme" class="simple chemical">
+      <label text="Heme"/>
+      <bbox x="250" y="1270" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Formyl_CoA" class="simple chemical">
+      <label text="Formyl-CoA"/>
+      <bbox x="250" y="1340" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Hydrogen_Ion" class="simple chemical">
+      <label text="H+"/>
+      <bbox x="250" y="1410" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Fe2" class="simple chemical">
+      <label text="Fe2+"/>
+      <bbox x="400" y="1100" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Riboflavin" class="simple chemical">
+      <label text="Riboflavin"/>
+      <bbox x="400" y="1170" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="FAD" class="simple chemical">
+      <label text="FAD"/>
+      <bbox x="400" y="1240" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Riboflavin_reduced" class="simple chemical">
+      <label text="Riboflavin (reduced)"/>
+      <bbox x="400" y="1310" w="120" h="40"/>
+    </glyph>
+    
+    <glyph id="FMN" class="simple chemical">
+      <label text="FMN"/>
+      <bbox x="400" y="1380" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="FADH" class="simple chemical">
+      <label text="FADH"/>
+      <bbox x="400" y="1450" w="80" h="40"/>
+    </glyph>
+    
+    <glyph id="Hydroxymethylbilane" class="simple chemical">
+      <label text="Hydroxymethylbilane"/>
+      <bbox x="700" y="900" w="130" h="40"/>
+    </glyph>
+    
+    <glyph id="Coproporphyrinogen_III" class="simple chemical">
+      <label text="Coproporphyrinogen III"/>
+      <bbox x="700" y="980" w="150" h="40"/>
+    </glyph>
+    
+    <glyph id="Uroporphyrinogen_III" class="simple chemical">
+      <label text="Uroporphyrinogen III"/>
+      <bbox x="700" y="1060" w="140" h="40"/>
+    </glyph>
+    
+    <glyph id="Uroporphyrinogen_I" class="simple chemical">
+      <label text="Uroporphyrinogen I"/>
+      <bbox x="700" y="1140" w="140" h="40"/>
+    </glyph>
+    
+    <!-- Process nodes for reactions -->
+    <glyph id="process1" class="process">
+      <bbox x="175" y="115" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process2" class="process">
+      <bbox x="175" y="195" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process3" class="process">
+      <bbox x="175" y="275" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process4" class="process">
+      <bbox x="175" y="415" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process5" class="process">
+      <bbox x="175" y="475" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process6" class="process">
+      <bbox x="475" y="115" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process7" class="process">
+      <bbox x="775" y="65" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process8" class="process">
+      <bbox x="775" y="135" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process9" class="process">
+      <bbox x="775" y="205" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process10" class="process">
+      <bbox x="775" y="275" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process11" class="process">
+      <bbox x="175" y="1115" w="20" h="20"/>
+    </glyph>
+    
+    <glyph id="process12" class="process">
+      <bbox x="475" y="915" w="20" h="20"/>
+    </glyph>
+    
+    <!-- Arcs (interactions) -->
+    <!-- CDC27 interactions -->
+    <arc id="arc1" class="consumption" source="CDC27" target="process1">
+      <start x="180" y="120"/>
+      <end x="175" y="120"/>
+    </arc>
+    <arc id="arc2" class="production" source="process1" target="NEK7">
+      <start x="195" y="120"/>
+      <end x="250" y="120"/>
+    </arc>
+    
+    <arc id="arc3" class="consumption" source="CDC27" target="process2">
+      <start x="180" y="140"/>
+      <end x="175" y="200"/>
+    </arc>
+    <arc id="arc4" class="production" source="process2" target="UBAC1">
+      <start x="195" y="200"/>
+      <end x="250" y="200"/>
+    </arc>
+    
+    <arc id="arc5" class="consumption" source="CDC27" target="process3">
+      <start x="180" y="140"/>
+      <end x="175" y="280"/>
+    </arc>
+    <arc id="arc6" class="production" source="process3" target="PSMD9">
+      <start x="195" y="280"/>
+      <end x="250" y="280"/>
+    </arc>
+    
+    <!-- FOXO3 interactions -->
+    <arc id="arc7" class="consumption" source="FOXO3" target="process4">
+      <start x="180" y="420"/>
+      <end x="175" y="420"/>
+    </arc>
+    <arc id="arc8" class="production" source="process4" target="TNRC6B">
+      <start x="195" y="420"/>
+      <end x="250" y="400"/>
+    </arc>
+    
+    <arc id="arc9" class="consumption" source="FOXO3" target="process5">
+      <start x="180" y="440"/>
+      <end x="175" y="480"/>
+    </arc>
+    <arc id="arc10" class="production" source="process5" target="KAT2B">
+      <start x="195" y="480"/>
+      <end x="250" y="480"/>
+    </arc>
+    
+    <!-- HAGH interactions -->
+    <arc id="arc11" class="consumption" source="HAGH" target="process6">
+      <start x="480" y="120"/>
+      <end x="475" y="120"/>
+    </arc>
+    <arc id="arc12" class="production" source="process6" target="GLRX5">
+      <start x="495" y="120"/>
+      <end x="550" y="120"/>
+    </arc>
+    
+    <arc id="arc13" class="modulation" source="HAGH" target="Glutathione">
+      <start x="480" y="140"/>
+      <end x="550" y="200"/>
+    </arc>
+    
+    <arc id="arc14" class="modulation" source="HAGH" target="D_Lactic_acid">
+      <start x="480" y="140"/>
+      <end x="550" y="280"/>
+    </arc>
+    
+    <arc id="arc15" class="modulation" source="HAGH" target="S_Lactoylglutathione">
+      <start x="480" y="140"/>
+      <end x="550" y="360"/>
+    </arc>
+    
+    <arc id="arc16" class="modulation" source="HAGH" target="Water">
+      <start x="480" y="140"/>
+      <end x="550" y="440"/>
+    </arc>
+    
+    <!-- GYPA interactions -->
+    <arc id="arc17" class="consumption" source="GYPA" target="process7">
+      <start x="780" y="110"/>
+      <end x="775" y="70"/>
+    </arc>
+    <arc id="arc18" class="production" source="process7" target="KEL">
+      <start x="795" y="70"/>
+      <end x="850" y="70"/>
+    </arc>
+    
+    <arc id="arc19" class="consumption" source="GYPA" target="process8">
+      <start x="780" y="120"/>
+      <end x="775" y="140"/>
+    </arc>
+    <arc id="arc20" class="production" source="process8" target="ICAM4">
+      <start x="795" y="140"/>
+      <end x="850" y="140"/>
+    </arc>
+    
+    <arc id="arc21" class="consumption" source="GYPA" target="process9">
+      <start x="780" y="130"/>
+      <end x="775" y="210"/>
+    </arc>
+    <arc id="arc22" class="production" source="process9" target="TFRC">
+      <start x="795" y="210"/>
+      <end x="850" y="210"/>
+    </arc>
+    
+    <arc id="arc23" class="consumption" source="GYPA" target="process10">
+      <start x="780" y="140"/>
+      <end x="775" y="280"/>
+    </arc>
+    <arc id="arc24" class="production" source="process10" target="NFE2">
+      <start x="795" y="280"/>
+      <end x="850" y="280"/>
+    </arc>
+    
+    <!-- BLVRA associations -->
+    <arc id="arc25" class="modulation" source="BLVRA" target="NADP">
+      <start x="180" y="920"/>
+      <end x="250" y="870"/>
+    </arc>
+    
+    <arc id="arc26" class="modulation" source="BLVRA" target="NADPH">
+      <start x="180" y="920"/>
+      <end x="250" y="940"/>
+    </arc>
+    
+    <arc id="arc27" class="modulation" source="BLVRA" target="Bilirubin">
+      <start x="180" y="930"/>
+      <end x="250" y="1010"/>
+    </arc>
+    
+    <arc id="arc28" class="modulation" source="BLVRA" target="Biliverdin">
+      <start x="180" y="940"/>
+      <end x="250" y="1080"/>
+    </arc>
+    
+    <arc id="arc29" class="modulation" source="BLVRA" target="NAD">
+      <start x="180" y="940"/>
+      <end x="250" y="1150"/>
+    </arc>
+    
+    <arc id="arc30" class="modulation" source="BLVRA" target="NADH">
+      <start x="180" y="940"/>
+      <end x="250" y="1220"/>
+    </arc>
+    
+    <arc id="arc31" class="modulation" source="BLVRA" target="Heme">
+      <start x="180" y="940"/>
+      <end x="250" y="1290"/>
+    </arc>
+    
+    <arc id="arc32" class="modulation" source="BLVRA" target="Formyl_CoA">
+      <start x="180" y="940"/>
+      <end x="250" y="1360"/>
+    </arc>
+    
+    <arc id="arc33" class="modulation" source="BLVRA" target="Hydrogen_Ion">
+      <start x="180" y="940"/>
+      <end x="250" y="1430"/>
+    </arc>
+    
+    <!-- BLVRB interactions -->
+    <arc id="arc34" class="consumption" source="BLVRB" target="process11">
+      <start x="180" y="1110"/>
+      <end x="175" y="1120"/>
+    </arc>
+    <arc id="arc35" class="production" source="process11" target="ACP5">
+      <start x="195" y="1120"/>
+      <end x="250" y="1120"/>
+    </arc>
+    
+    <arc id="arc36" class="stimulation" source="BLVRB" target="BLVRA">
+      <start x="140" y="1100"/>
+      <end x="140" y="940"/>
+    </arc>
+    
+    <arc id="arc37" class="modulation" source="BLVRB" target="Fe2">
+      <start x="180" y="1120"/>
+      <end x="400" y="1120"/>
+    </arc>
+    
+    <arc id="arc38" class="modulation" source="BLVRB" target="Riboflavin">
+      <start x="180" y="1130"/>
+      <end x="400" y="1190"/>
+    </arc>
+    
+    <arc id="arc39" class="modulation" source="BLVRB" target="FAD">
+      <start x="180" y="1130"/>
+      <end x="400" y="1260"/>
+    </arc>
+    
+    <!-- UROS interactions -->
+    <arc id="arc40" class="consumption" source="UROS" target="process12">
+      <start x="480" y="920"/>
+      <end x="475" y="920"/>
+    </arc>
+    <arc id="arc41" class="production" source="process12" target="HMBS">
+      <start x="495" y="920"/>
+      <end x="550" y="920"/>
+    </arc>
+    
+    <arc id="arc42" class="modulation" source="UROS" target="Hydroxymethylbilane">
+      <start x="480" y="920"/>
+      <end x="700" y="920"/>
+    </arc>
+    
+    <arc id="arc43" class="modulation" source="UROS" target="Coproporphyrinogen_III">
+      <start x="480" y="930"/>
+      <end x="700" y="1000"/>
+    </arc>
+    
+    <arc id="arc44" class="modulation" source="UROS" target="Uroporphyrinogen_III">
+      <start x="480" y="940"/>
+      <end x="700" y="1080"/>
+    </arc>
+    
+    <arc id="arc45" class="modulation" source="UROS" target="Uroporphyrinogen_I">
+      <start x="480" y="940"/>
+      <end x="700" y="1160"/>
+    </arc>
+    
+  </map>
+</sbgn>

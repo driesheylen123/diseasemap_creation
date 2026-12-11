@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2" level="2" version="1">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="ACTA2" name="ACTA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CTNNA3" name="CTNNA3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYH1" name="MYH1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYH13" name="MYH13" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYH15" name="MYH15" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYH4" name="MYH4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYH7" name="MYH7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYH7B" name="MYH7B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYO1G" name="MYO1G" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYO5C" name="MYO5C" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PLS3" name="PLS3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="S100A4" name="S100A4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SMTN" name="SMTN" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ACTG2" name="ACTG2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYBPH" name="MYBPH" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYOM1" name="MYOM1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYOM2" name="MYOM2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ANXA1" name="ANXA1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ANXA2" name="ANXA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ANXA6" name="ANXA6" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ATP2B3" name="ATP2B3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ATXN1" name="ATXN1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CABP7" name="CABP7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CALB2" name="CALB2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HPCAL4" name="HPCAL4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCGN" name="SCGN" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ATP2B4" name="ATP2B4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CACNA1C" name="CACNA1C" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CABP4" name="CABP4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CALML4" name="CALML4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CALML6" name="CALML6" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NCS1" name="NCS1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SLMAP" name="SLMAP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="STAC3" name="STAC3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CACNA1H" name="CACNA1H" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="AIF1" name="AIF1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EFCAB13" name="EFCAB13" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EFCAB2" name="EFCAB2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SPATA21" name="SPATA21" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CACNB1" name="CACNB1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CASQ2" name="CASQ2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CSRP3" name="CSRP3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="FGF12" name="FGF12" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ITGB5" name="ITGB5" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ITPR1" name="ITPR1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KAT2B" name="KAT2B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KCND2" name="KCND2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DPP6" name="DPP6" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KCNIP3" name="KCNIP3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PDZD2" name="PDZD2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KCNIP4" name="KCNIP4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="LMOD1" name="LMOD1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MME" name="MME" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NPPB" name="NPPB" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYL10" name="MYL10" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EGFLAM" name="EGFLAM" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYO18B" name="MYO18B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYL5" name="MYL5" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYL6B" name="MYL6B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MYLPF" name="MYLPF" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NOS1" name="NOS1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NPPC" name="NPPC" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NPR1" name="NPR1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PDE5A" name="PDE5A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PXN" name="PXN" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RANGRF" name="RANGRF" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RYR1" name="RYR1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCN2A" name="SCN2A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCN2B" name="SCN2B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCN3A" name="SCN3A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCN3B" name="SCN3B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SCN4A" name="SCN4A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SORBS1" name="SORBS1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TNNI3" name="TNNI3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TPM3" name="TPM3" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="ACTA2_to_CTNNA3" name="ACTA2 ACTS_ON CTNNA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CTNNA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYH1" name="ACTA2 COMPILED_INTERACTS_WITH MYH1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYH13" name="ACTA2 COMPILED_INTERACTS_WITH MYH13" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH13" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYH15" name="ACTA2 COMPILED_INTERACTS_WITH MYH15" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH15" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYH4" name="ACTA2 COMPILED_INTERACTS_WITH MYH4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYH7" name="ACTA2 COMPILED_INTERACTS_WITH MYH7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH7" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYH7B" name="ACTA2 COMPILED_INTERACTS_WITH MYH7B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH7B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYO1G" name="ACTA2 ACTS_ON MYO1G" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYO1G" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_MYO5C" name="ACTA2 COMPILED_INTERACTS_WITH MYO5C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYO5C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_PLS3" name="ACTA2 COMPILED_INTERACTS_WITH PLS3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PLS3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_S100A4" name="ACTA2 COMPILED_INTERACTS_WITH S100A4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="S100A4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTA2_to_SMTN" name="ACTA2 COMPILED_INTERACTS_WITH SMTN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SMTN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_CTNNA3" name="ACTG2 ACTS_ON CTNNA3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTG2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CTNNA3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_MYBPH" name="ACTG2 COMPILED_INTERACTS_WITH MYBPH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTG2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYBPH" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_MYH1" name="ACTG2 COMPILED_INTERACTS_WITH MYH1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTG2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_MYH13" name="ACTG2 COMPILED_INTERACTS_WITH MYH13" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTG2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH13" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_MYH15" name="ACTG2 COMPILED_INTERACTS_WITH MYH15" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTG2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH15" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_MYH4" name="ACTG2 COMPILED_INTERACTS_WITH MYH4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ACTG2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MYH4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ACTG2_to_MYH7" name="ACTG2 COMPILED_INTERACTS_WITH MYH7" reversible="false">
+        <listOfReactants>

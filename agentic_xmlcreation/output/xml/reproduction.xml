@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="B4GALT1" name="B4GALT1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="OVGP1" name="OVGP1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ZP3" name="ZP3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ZP4" name="ZP4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BMP4" name="BMP4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NANOG" name="NANOG" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="IZUMO1" name="IZUMO1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TET2" name="TET2" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="B4GALT1_to_OVGP1" name="B4GALT1 COMPILED_INTERACTS_WITH OVGP1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="B4GALT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="OVGP1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="B4GALT1_to_ZP3" name="B4GALT1 COMPILED_INTERACTS_WITH ZP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="B4GALT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="B4GALT1_to_ZP4" name="B4GALT1 COMPILED_INTERACTS_WITH ZP4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="B4GALT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZP4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BMP4_to_NANOG" name="BMP4 COMPILED_INTERACTS_WITH NANOG" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BMP4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NANOG" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="IZUMO1_to_ZP3" name="IZUMO1 COMPILED_INTERACTS_WITH ZP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IZUMO1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="NANOG_to_TET2" name="NANOG COMPILED_INTERACTS_WITH TET2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="NANOG" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TET2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="OVGP1_to_ZP3" name="OVGP1 COMPILED_INTERACTS_WITH ZP3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="OVGP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZP3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="OVGP1_to_ZP4" name="OVGP1 COMPILED_INTERACTS_WITH ZP4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="OVGP1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZP4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ZP3_to_ZP4" name="ZP3 CURATED_INTERACTS_WITH ZP4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ZP3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ZP4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="CDC27" name="CDC27" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NEK7" name="NEK7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UBAC1" name="UBAC1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PSMD9" name="PSMD9" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="FOXO3" name="FOXO3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="cell_division_cycle_protein_27_homolog_isoform_2" name="cell division cycle protein 27 homolog isoform 2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="cell_division_cycle_protein_27_homolog_isoform_1" name="cell division cycle protein 27 homolog isoform 1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TNRC6B" name="TNRC6B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KAT2B" name="KAT2B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="forkhead_box_protein_O3_isoform_X3" name="forkhead box protein O3 isoform X3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="forkhead_box_protein_O3" name="forkhead box protein O3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TRIM58" name="TRIM58" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="E3_ubiquitin_protein_ligase_TRIM58" name="E3 ubiquitin-protein ligase TRIM58" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HAGH" name="HAGH" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="GLRX5" name="GLRX5" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Glutathione" name="Glutathione" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="D_Lactic_acid" name="D-Lactic acid" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="S_Lactoylglutathione" name="S-Lactoylglutathione" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Water" name="Water" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_X3" name="hydroxyacylglutathione hydrolase, mitochondrial isoform X3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_1_precursor" name="hydroxyacylglutathione hydrolase, mitochondrial isoform 1 precursor" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_2" name="hydroxyacylglutathione hydrolase, mitochondrial isoform 2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_3_precursor" name="hydroxyacylglutathione hydrolase, mitochondrial isoform 3 precursor" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="GYPA" name="GYPA" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="KEL" name="KEL" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ICAM4" name="ICAM4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TFRC" name="TFRC" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NFE2" name="NFE2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="glycophorin_A_isoform_1_precursor" name="glycophorin-A isoform 1 precursor" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="glycophorin_A_isoform_3" name="glycophorin-A isoform 3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="glycophorin_A_isoform_X2" name="glycophorin-A isoform X2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BLVRA" name="BLVRA" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NADP" name="NADP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NADPH" name="NADPH" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Bilirubin" name="Bilirubin" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Biliverdin" name="Biliverdin" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NAD" name="NAD" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="NADH" name="NADH" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Heme" name="Heme" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Formyl_CoA" name="Formyl-CoA" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Hydrogen_Ion" name="Hydrogen Ion" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="biliverdin_reductase_A" name="biliverdin reductase A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="biliverdin_reductase_A_isoform_X1" name="biliverdin reductase A isoform X1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="BLVRB" name="BLVRB" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ACP5" name="ACP5" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Fe2_" name="Fe2+" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Riboflavin" name="Riboflavin" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="_3_Deoxy_D_glycero_D_galacto_2_nonulosonic_acid" name="3-Deoxy-D-glycero-D-galacto-2-nonulosonic acid" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="FAD" name="FAD" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Riboflavin_reduced" name="Riboflavin reduced" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Flavin_mononucleotide" name="Flavin mononucleotide" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="FADH" name="FADH" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="flavin_reductase__NADPH_" name="flavin reductase (NADPH)" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="IGSF3" name="IGSF3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="immunoglobulin_superfamily_member_3_isoform_1_precursor" name="immunoglobulin superfamily member 3 isoform 1 precursor" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="immunoglobulin_superfamily_member_3_isoform_2_precursor" name="immunoglobulin superfamily member 3 isoform 2 precursor" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="immunoglobulin_superfamily_member_3_isoform_X2" name="immunoglobulin superfamily member 3 isoform X2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="FBXO34" name="FBXO34" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="F_box_only_protein_34" name="F-box only protein 34" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="F_box_only_protein_34_isoform_X2" name="F-box only protein 34 isoform X2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UROS" name="UROS" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HMBS" name="HMBS" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CPOX" name="CPOX" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Hydroxymethylbilane" name="Hydroxymethylbilane" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Coproporphyrinogen_III" name="Coproporphyrinogen III" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Uroporphyrinogen_III" name="Uroporphyrinogen III" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="Uroporphyrinogen_I" name="Uroporphyrinogen I" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="uroporphyrinogen_III_synthase_isoform_2" name="uroporphyrinogen-III synthase isoform 2" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="CDC27_to_NEK7" name="CDC27 ACTS_ON NEK7" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NEK7" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_UBAC1" name="CDC27 ACTS_ON UBAC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBAC1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_UBAC1" name="CDC27 ACTS_ON UBAC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBAC1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_PSMD9" name="CDC27 COMPILED_INTERACTS_WITH PSMD9" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD9" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_UBAC1" name="CDC27 COMPILED_INTERACTS_WITH UBAC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBAC1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_UBAC1" name="CDC27 COMPILED_INTERACTS_WITH UBAC1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBAC1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_PSMD9" name="CDC27 COMPILED_INTERACTS_WITH PSMD9" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD9" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_FOXO3" name="CDC27 CURATED_INTERACTS_WITH FOXO3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_cell_division_cycle_protein_27_homolog_isoform_2" name="CDC27 TRANSLATED_INTO cell division cycle protein 27 homolog isoform 2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="cell_division_cycle_protein_27_homolog_isoform_2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_cell_division_cycle_protein_27_homolog_isoform_1" name="CDC27 TRANSLATED_INTO cell division cycle protein 27 homolog isoform 1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="cell_division_cycle_protein_27_homolog_isoform_1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_TNRC6B" name="FOXO3 ACTS_ON TNRC6B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TNRC6B" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_KAT2B" name="FOXO3 ACTS_ON KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_TNRC6B" name="FOXO3 COMPILED_INTERACTS_WITH TNRC6B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TNRC6B" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_KAT2B" name="FOXO3 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_KAT2B" name="FOXO3 COMPILED_INTERACTS_WITH KAT2B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KAT2B" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_TNRC6B" name="FOXO3 COMPILED_INTERACTS_WITH TNRC6B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TNRC6B" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_forkhead_box_protein_O3_isoform_X3" name="FOXO3 TRANSLATED_INTO forkhead box protein O3 isoform X3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="forkhead_box_protein_O3_isoform_X3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_forkhead_box_protein_O3" name="FOXO3 TRANSLATED_INTO forkhead box protein O3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="forkhead_box_protein_O3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_forkhead_box_protein_O3" name="FOXO3 TRANSLATED_INTO forkhead box protein O3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="forkhead_box_protein_O3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_forkhead_box_protein_O3_isoform_X3" name="FOXO3 TRANSLATED_INTO forkhead box protein O3 isoform X3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="forkhead_box_protein_O3_isoform_X3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_forkhead_box_protein_O3_isoform_X3" name="FOXO3 TRANSLATED_INTO forkhead box protein O3 isoform X3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="forkhead_box_protein_O3_isoform_X3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FOXO3_to_forkhead_box_protein_O3_isoform_X3" name="FOXO3 TRANSLATED_INTO forkhead box protein O3 isoform X3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FOXO3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="forkhead_box_protein_O3_isoform_X3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TRIM58_to_E3_ubiquitin_protein_ligase_TRIM58" name="TRIM58 TRANSLATED_INTO E3 ubiquitin-protein ligase TRIM58" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TRIM58" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="E3_ubiquitin_protein_ligase_TRIM58" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_GLRX5" name="HAGH COMPILED_INTERACTS_WITH GLRX5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="GLRX5" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_GLRX5" name="HAGH COMPILED_INTERACTS_WITH GLRX5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="GLRX5" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_Glutathione" name="HAGH ASSOCIATED_WITH Glutathione" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Glutathione" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_D_Lactic_acid" name="HAGH ASSOCIATED_WITH D-Lactic acid" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="D_Lactic_acid" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_S_Lactoylglutathione" name="HAGH ASSOCIATED_WITH S-Lactoylglutathione" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="S_Lactoylglutathione" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_Water" name="HAGH ASSOCIATED_WITH Water" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Water" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_hydroxyacylglutathione_hydrolase__mitochondrial_isoform_X3" name="HAGH TRANSLATED_INTO hydroxyacylglutathione hydrolase, mitochondrial isoform X3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_X3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_hydroxyacylglutathione_hydrolase__mitochondrial_isoform_1_precursor" name="HAGH TRANSLATED_INTO hydroxyacylglutathione hydrolase, mitochondrial isoform 1 precursor" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_1_precursor" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_hydroxyacylglutathione_hydrolase__mitochondrial_isoform_2" name="HAGH TRANSLATED_INTO hydroxyacylglutathione hydrolase, mitochondrial isoform 2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HAGH_to_hydroxyacylglutathione_hydrolase__mitochondrial_isoform_3_precursor" name="HAGH TRANSLATED_INTO hydroxyacylglutathione hydrolase, mitochondrial isoform 3 precursor" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HAGH" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="hydroxyacylglutathione_hydrolase__mitochondrial_isoform_3_precursor" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_KEL" name="GYPA COMPILED_INTERACTS_WITH KEL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KEL" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_ICAM4" name="GYPA COMPILED_INTERACTS_WITH ICAM4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ICAM4" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_TFRC" name="GYPA COMPILED_INTERACTS_WITH TFRC" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TFRC" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_NFE2" name="GYPA COMPILED_INTERACTS_WITH NFE2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFE2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_ICAM4" name="GYPA COMPILED_INTERACTS_WITH ICAM4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ICAM4" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_KEL" name="GYPA COMPILED_INTERACTS_WITH KEL" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="KEL" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_TFRC" name="GYPA COMPILED_INTERACTS_WITH TFRC" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TFRC" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_NFE2" name="GYPA COMPILED_INTERACTS_WITH NFE2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NFE2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_glycophorin_A_isoform_1_precursor" name="GYPA TRANSLATED_INTO glycophorin-A isoform 1 precursor" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="glycophorin_A_isoform_1_precursor" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_glycophorin_A_isoform_3" name="GYPA TRANSLATED_INTO glycophorin-A isoform 3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="glycophorin_A_isoform_3" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GYPA_to_glycophorin_A_isoform_X2" name="GYPA TRANSLATED_INTO glycophorin-A isoform X2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GYPA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="glycophorin_A_isoform_X2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_NADP" name="BLVRA ASSOCIATED_WITH NADP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NADP" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_NADPH" name="BLVRA ASSOCIATED_WITH NADPH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NADPH" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_Bilirubin" name="BLVRA ASSOCIATED_WITH Bilirubin" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Bilirubin" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_Biliverdin" name="BLVRA ASSOCIATED_WITH Biliverdin" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Biliverdin" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_NAD" name="BLVRA ASSOCIATED_WITH NAD" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NAD" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_NADH" name="BLVRA ASSOCIATED_WITH NADH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NADH" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_Heme" name="BLVRA ASSOCIATED_WITH Heme" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Heme" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_Formyl_CoA" name="BLVRA ASSOCIATED_WITH Formyl-CoA" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Formyl_CoA" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_Hydrogen_Ion" name="BLVRA ASSOCIATED_WITH Hydrogen Ion" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Hydrogen_Ion" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_biliverdin_reductase_A" name="BLVRA TRANSLATED_INTO biliverdin reductase A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="biliverdin_reductase_A" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_biliverdin_reductase_A_isoform_X1" name="BLVRA TRANSLATED_INTO biliverdin reductase A isoform X1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="biliverdin_reductase_A_isoform_X1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_biliverdin_reductase_A" name="BLVRA TRANSLATED_INTO biliverdin reductase A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="biliverdin_reductase_A" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRA_to_biliverdin_reductase_A_isoform_X1" name="BLVRA TRANSLATED_INTO biliverdin reductase A isoform X1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="biliverdin_reductase_A_isoform_X1" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_BLVRA" name="BLVRB ACTS_ON BLVRA" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_ACP5" name="BLVRB COMPILED_INTERACTS_WITH ACP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ACP5" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_BLVRA" name="BLVRB COMPILED_INTERACTS_WITH BLVRA" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_BLVRA" name="BLVRB COMPILED_INTERACTS_WITH BLVRA" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="BLVRA" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_ACP5" name="BLVRB COMPILED_INTERACTS_WITH ACP5" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ACP5" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_NADPH" name="BLVRB ASSOCIATED_WITH NADPH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NADPH" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Fe2_" name="BLVRB ASSOCIATED_WITH Fe2+" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Fe2_" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Riboflavin" name="BLVRB ASSOCIATED_WITH Riboflavin" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Riboflavin" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_3_Deoxy_D_glycero_D_galacto_2_nonulosonic_acid" name="BLVRB ASSOCIATED_WITH 3-Deoxy-D-glycero-D-galacto-2-nonulosonic acid" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="_3_Deoxy_D_glycero_D_galacto_2_nonulosonic_acid" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_NADP" name="BLVRB ASSOCIATED_WITH NADP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NADP" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Bilirubin" name="BLVRB ASSOCIATED_WITH Bilirubin" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Bilirubin" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_FAD" name="BLVRB ASSOCIATED_WITH FAD" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FAD" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_NAD" name="BLVRB ASSOCIATED_WITH NAD" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NAD" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Riboflavin_reduced" name="BLVRB ASSOCIATED_WITH Riboflavin reduced" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Riboflavin_reduced" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Flavin_mononucleotide" name="BLVRB ASSOCIATED_WITH Flavin mononucleotide" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Flavin_mononucleotide" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_NADH" name="BLVRB ASSOCIATED_WITH NADH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="NADH" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Biliverdin" name="BLVRB ASSOCIATED_WITH Biliverdin" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Biliverdin" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_FADH" name="BLVRB ASSOCIATED_WITH FADH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="FADH" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Heme" name="BLVRB ASSOCIATED_WITH Heme" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Heme" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_Hydrogen_Ion" name="BLVRB ASSOCIATED_WITH Hydrogen Ion" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Hydrogen_Ion" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="BLVRB_to_flavin_reductase__NADPH_" name="BLVRB TRANSLATED_INTO flavin reductase (NADPH)" reversible="false">
+        <listOfReactants>
+          <speciesReference species="BLVRB" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="flavin_reductase__NADPH_" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="IGSF3_to_immunoglobulin_superfamily_member_3_isoform_1_precursor" name="IGSF3 TRANSLATED_INTO immunoglobulin superfamily member 3 isoform 1 precursor" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IGSF3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="immunoglobulin_superfamily_member_3_isoform_1_precursor" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="IGSF3_to_immunoglobulin_superfamily_member_3_isoform_2_precursor" name="IGSF3 TRANSLATED_INTO immunoglobulin superfamily member 3 isoform 2 precursor" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IGSF3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="immunoglobulin_superfamily_member_3_isoform_2_precursor" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="IGSF3_to_immunoglobulin_superfamily_member_3_isoform_X2" name="IGSF3 TRANSLATED_INTO immunoglobulin superfamily member 3 isoform X2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IGSF3" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="immunoglobulin_superfamily_member_3_isoform_X2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FBXO34_to_F_box_only_protein_34" name="FBXO34 TRANSLATED_INTO F-box only protein 34" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FBXO34" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="F_box_only_protein_34" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FBXO34_to_F_box_only_protein_34_isoform_X2" name="FBXO34 TRANSLATED_INTO F-box only protein 34 isoform X2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FBXO34" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="F_box_only_protein_34_isoform_X2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FBXO34_to_F_box_only_protein_34_isoform_X2" name="FBXO34 TRANSLATED_INTO F-box only protein 34 isoform X2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FBXO34" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="F_box_only_protein_34_isoform_X2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FBXO34_to_F_box_only_protein_34_isoform_X2" name="FBXO34 TRANSLATED_INTO F-box only protein 34 isoform X2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FBXO34" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="F_box_only_protein_34_isoform_X2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FBXO34_to_F_box_only_protein_34" name="FBXO34 TRANSLATED_INTO F-box only protein 34" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FBXO34" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="F_box_only_protein_34" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="FBXO34_to_F_box_only_protein_34_isoform_X2" name="FBXO34 TRANSLATED_INTO F-box only protein 34 isoform X2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="FBXO34" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="F_box_only_protein_34_isoform_X2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_HMBS" name="UROS ACTS_ON HMBS" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMBS" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_HMBS" name="UROS COMPILED_INTERACTS_WITH HMBS" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMBS" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_CPOX" name="UROS COMPILED_INTERACTS_WITH CPOX" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CPOX" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_CPOX" name="UROS COMPILED_INTERACTS_WITH CPOX" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CPOX" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_HMBS" name="UROS COMPILED_INTERACTS_WITH HMBS" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HMBS" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Hydroxymethylbilane" name="UROS ASSOCIATED_WITH Hydroxymethylbilane" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Hydroxymethylbilane" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Coproporphyrinogen_III" name="UROS ASSOCIATED_WITH Coproporphyrinogen III" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Coproporphyrinogen_III" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Uroporphyrinogen_III" name="UROS ASSOCIATED_WITH Uroporphyrinogen III" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Uroporphyrinogen_III" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Water" name="UROS ASSOCIATED_WITH Water" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Water" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Uroporphyrinogen_I" name="UROS ASSOCIATED_WITH Uroporphyrinogen I" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Uroporphyrinogen_I" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Formyl_CoA" name="UROS ASSOCIATED_WITH Formyl-CoA" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Formyl_CoA" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_Heme" name="UROS ASSOCIATED_WITH Heme" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="Heme" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UROS_to_uroporphyrinogen_III_synthase_isoform_2" name="UROS TRANSLATED_INTO uroporphyrinogen-III synthase isoform 2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UROS" stoichiometry="1" constant="true"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="uroporphyrinogen_III_synthase_isoform_2" stoichiometry="1" constant="true"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

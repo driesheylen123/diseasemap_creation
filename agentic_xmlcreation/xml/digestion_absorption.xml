@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="ALPI" name="ALPI" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TREH" name="TREH" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CHIT1" name="CHIT1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CLPS" name="CLPS" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="LIPF" name="LIPF" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PNLIP" name="PNLIP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PNLIPRP1" name="PNLIPRP1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="GUCA2A" name="GUCA2A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="GUCY2C" name="GUCY2C" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="ALPI_to_TREH" name="ALPI COMPILED_INTERACTS_WITH TREH" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ALPI" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TREH" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CHIT1_to_CLPS" name="CHIT1 COMPILED_INTERACTS_WITH CLPS" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CHIT1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CLPS" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CLPS_to_LIPF" name="CLPS COMPILED_INTERACTS_WITH LIPF" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CLPS" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="LIPF" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CLPS_to_PNLIP" name="CLPS COMPILED_INTERACTS_WITH PNLIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CLPS" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PNLIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CLPS_to_PNLIPRP1" name="CLPS COMPILED_INTERACTS_WITH PNLIPRP1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CLPS" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PNLIPRP1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GUCA2A_to_GUCY2C" name="GUCA2A COMPILED_INTERACTS_WITH GUCY2C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GUCA2A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="GUCY2C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LIPF_to_PNLIP" name="LIPF COMPILED_INTERACTS_WITH PNLIP" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LIPF" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PNLIP" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LIPF_to_PNLIPRP1" name="LIPF COMPILED_INTERACTS_WITH PNLIPRP1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LIPF" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PNLIPRP1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PNLIP_to_PNLIPRP1" name="PNLIP COMPILED_INTERACTS_WITH PNLIPRP1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PNLIP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PNLIPRP1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

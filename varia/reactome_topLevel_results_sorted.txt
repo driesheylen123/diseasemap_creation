@@ -1,0 +1,2394 @@
+R-HSA_ID	TopLevelPathways	Found/Total
+R-HSA-194313	Signal Transduction	8/8
+R-HSA-195399	Signal Transduction	8/8
+R-HSA-5638303	Disease	8/8
+R-HSA-5638302	Disease	8/8
+R-HSA-3656532	Disease	6/6
+R-HSA-75157	Signal Transduction	5/5
+R-HSA-9960519	Immune System	5/5
+R-HSA-9014843	Immune System	4/4
+R-HSA-194306	Signal Transduction	4/4
+R-HSA-9657689	Disease	3/3
+R-HSA-9734091	Signal Transduction	2/2
+R-HSA-3642279	Disease	2/2
+R-HSA-9702506	Disease	1/1
+R-HSA-9669937	Disease	1/1
+R-HSA-9700649	Disease	1/1
+R-HSA-9616333	Disease	1/1
+R-HSA-9630222	Disease	1/1
+R-HSA-9674415	Disease	1/1
+R-HSA-9669921	Disease	1/1
+R-HSA-9674428	Disease	1/1
+R-HSA-9630221	Disease	1/1
+R-HSA-9702509	Disease	1/1
+R-HSA-9702614	Disease	1/1
+R-HSA-9702998	Disease	1/1
+R-HSA-9702620	Disease	1/1
+R-HSA-9669934	Disease	1/1
+R-HSA-9717301	Disease	1/1
+R-HSA-9723905	Disease	1/1
+R-HSA-5602410	Disease	1/1
+R-HSA-9723907	Disease	1/1
+R-HSA-9702596	Disease	1/1
+R-HSA-9717326	Disease	1/1
+R-HSA-9673218	Disease	1/1
+R-HSA-9702605	Disease	1/1
+R-HSA-9702581	Disease	1/1
+R-HSA-9669936	Disease	1/1
+R-HSA-9674396	Disease	1/1
+R-HSA-9656255	Disease	1/1
+R-HSA-9703009	Disease	1/1
+R-HSA-9717323	Disease	1/1
+R-HSA-9702590	Disease	1/1
+R-HSA-9702636	Disease	1/1
+R-HSA-9669924	Disease	1/1
+R-HSA-9702577	Disease	1/1
+R-HSA-9702600	Disease	1/1
+R-HSA-9702624	Disease	1/1
+R-HSA-9657050	Disease	1/1
+R-HSA-9669914	Disease	1/1
+R-HSA-9702569	Disease	1/1
+R-HSA-9669929	Disease	1/1
+R-HSA-9674404	Disease	1/1
+R-HSA-9702632	Disease	1/1
+R-HSA-9717264	Disease	1/1
+R-HSA-9674401	Disease	1/1
+R-HSA-9717329	Disease	1/1
+R-HSA-9717319	Disease	1/1
+R-HSA-9669917	Disease	1/1
+R-HSA-5687868	Disease	1/1
+R-HSA-9717316	Disease	1/1
+R-HSA-9669926	Disease	1/1
+R-HSA-9674403	Disease	1/1
+R-HSA-5676594	Immune System	15/17
+R-HSA-174577	Immune System	6/7
+R-HSA-3656534	Disease	6/7
+R-HSA-3304356	Disease	6/7
+R-HSA-140834	Hemostasis	5/6
+R-HSA-212718	Signal Transduction	9/11
+R-HSA-159782	Metabolism of proteins	8/10
+R-HSA-9960525	Immune System	4/5
+R-HSA-8875513	Signal Transduction	4/5
+R-HSA-8865999	Signal Transduction	4/5
+R-HSA-449836	Immune System	19/24
+R-HSA-3595172	Disease	7/9
+R-HSA-3595174	Disease	7/9
+R-HSA-159763	Metabolism of proteins	7/9
+R-HSA-3560783	Disease	16/21
+R-HSA-4420332	Disease	16/21
+R-HSA-264870	Programmed Cell Death	9/12
+R-HSA-9700645	Disease	9/12
+R-HSA-75158	Signal Transduction	6/8
+R-HSA-9823587	Disease	6/8
+R-HSA-3304349	Disease	6/8
+R-HSA-9665230	Disease	3/4
+R-HSA-9652282	Signal Transduction	3/4
+R-HSA-8985801	Developmental Biology	3/4
+R-HSA-3642278	Disease	3/4
+R-HSA-9657688	Disease	3/4
+R-HSA-2473224	Signal Transduction	3/4
+R-HSA-9665245	Disease	3/4
+R-HSA-9665247	Disease	3/4
+R-HSA-9665246	Disease	3/4
+R-HSA-9665251	Disease	3/4
+R-HSA-9665250	Disease	3/4
+R-HSA-9665737	Disease	3/4
+R-HSA-9665249	Disease	3/4
+R-HSA-3645790	Disease	3/4
+R-HSA-9845619	Disease	3/4
+R-HSA-9665244	Disease	3/4
+R-HSA-9665233	Disease	3/4
+R-HSA-9845621	Disease	3/4
+R-HSA-3656535	Disease	3/4
+R-HSA-75108	Programmed Cell Death	3/4
+R-HSA-5669034	Immune System	22/30
+R-HSA-3560801	Disease	16/22
+R-HSA-3371378	Programmed Cell Death	8/11
+R-HSA-69416	Programmed Cell Death	8/11
+R-HSA-210990	Hemostasis	10/14
+R-HSA-933543	Immune System	10/14
+R-HSA-75205	Not found	10/14
+R-HSA-111463	Programmed Cell Death	5/7
+R-HSA-111464	Programmed Cell Death	5/7
+R-HSA-9014826	Immune System	5/7
+R-HSA-9846298	Disease	5/7
+R-HSA-9673221	Disease	5/7
+R-HSA-9845620	Disease	5/7
+R-HSA-6788467	Immune System	12/17
+R-HSA-1475029	Not found	12/17
+R-HSA-3595177	Disease	7/10
+R-HSA-140877	Hemostasis	30/43
+R-HSA-140837	Hemostasis	18/26
+R-HSA-6783589	Immune System	20/30
+R-HSA-8847993	Signal Transduction	12/18
+R-HSA-5218900	Programmed Cell Death	8/12
+R-HSA-3304351	Disease	6/9
+R-HSA-3656244	Disease	6/9
+R-HSA-173736	Immune System	4/6
+R-HSA-9851151	Signal Transduction	4/6
+R-HSA-9706374	Immune System	4/6
+R-HSA-9013957	Immune System	4/6
+R-HSA-205025	Signal Transduction	4/6
+R-HSA-9026527	Signal Transduction	4/6
+R-HSA-1251932	Signal Transduction	4/6
+R-HSA-9656249	Disease	2/3
+R-HSA-9603505	Signal Transduction	2/3
+R-HSA-166020	Immune System	2/3
+R-HSA-9839397	Signal Transduction	2/3
+R-HSA-73930	DNA Repair	2/3
+R-HSA-5603027	Disease	2/3
+R-HSA-3304347	Disease	2/3
+R-HSA-5602636	Disease	2/3
+R-HSA-3315487	Disease	2/3
+R-HSA-5602571	Disease	2/3
+R-HSA-9793242	Metabolism of proteins	2/3
+R-HSA-3311021	Disease	2/3
+R-HSA-9845622	Disease	2/3
+R-HSA-190241	Signal Transduction	17/26
+R-HSA-388844	Neuronal System	13/20
+R-HSA-190377	Signal Transduction	9/14
+R-HSA-140875	Hemostasis	16/25
+R-HSA-1253288	Signal Transduction	7/11
+R-HSA-9012546	Immune System	7/11
+R-HSA-6785631	Signal Transduction	12/19
+R-HSA-179812	Signal Transduction	10/16
+R-HSA-111469	Programmed Cell Death	5/8
+R-HSA-8941855	Gene expression (Transcription)	5/8
+R-HSA-166665	Immune System	5/8
+R-HSA-1963640	Signal Transduction	13/21
+R-HSA-1566977	Not found	13/21
+R-HSA-3000178	Extracellular matrix organization	48/79
+R-HSA-8957275	Metabolism of proteins	66/109
+R-HSA-9665686	Disease	18/30
+R-HSA-5654221	Signal Transduction	15/25
+R-HSA-209822	Metabolism of proteins	6/10
+R-HSA-2562578	Immune System	6/10
+R-HSA-9034793	Signal Transduction	3/5
+R-HSA-381426	Not found	75/127
+R-HSA-190322	Signal Transduction	10/17
+R-HSA-190375	Signal Transduction	10/17
+R-HSA-428542	Developmental Biology	7/12
+R-HSA-448706	Immune System	7/12
+R-HSA-190873	Vesicle-mediated transport	7/12
+R-HSA-216083	Not found	50/86
+R-HSA-111465	Programmed Cell Death	22/38
+R-HSA-180336	Signal Transduction	11/19
+R-HSA-5654228	Signal Transduction	11/19
+R-HSA-416700	Developmental Biology	11/19
+R-HSA-2219530	Disease	60/104
+R-HSA-451927	Immune System	27/47
+R-HSA-9020558	Immune System	8/14
+R-HSA-110381	DNA Repair	4/7
+R-HSA-9927353	Immune System	4/7
+R-HSA-447038	Developmental Biology	4/7
+R-HSA-9673768	Disease	4/7
+R-HSA-420597	Cell-Cell communication	4/7
+R-HSA-2129379	Extracellular matrix organization	21/37
+R-HSA-180292	Signal Transduction	13/23
+R-HSA-2033519	Disease	13/23
+R-HSA-877312	Immune System	9/16
+R-HSA-3656253	Disease	9/16
+R-HSA-3656237	Disease	9/16
+R-HSA-391160	Not found	10/18
+R-HSA-9686114	Immune System	10/18
+R-HSA-6806942	Signal Transduction	5/9
+R-HSA-3656225	Disease	5/9
+R-HSA-3656243	Disease	5/9
+R-HSA-912526	Immune System	16/29
+R-HSA-3000170	Extracellular matrix organization	16/29
+R-HSA-140534	Programmed Cell Death	11/20
+R-HSA-2219528	Disease	72/132
+R-HSA-419037	Developmental Biology	24/44
+R-HSA-5654699	Signal Transduction	18/33
+R-HSA-1963642	Signal Transduction	12/22
+R-HSA-196025	Vesicle-mediated transport	6/11
+R-HSA-8875656	Signal Transduction	6/11
+R-HSA-380108	Signal Transduction	31/57
+R-HSA-1592389	Extracellular matrix organization	19/35
+R-HSA-9664565	Disease	19/35
+R-HSA-9671793	Not found	13/24
+R-HSA-209952	Metabolism of proteins	7/13
+R-HSA-1566948	Not found	24/45
+R-HSA-1059683	Immune System	9/17
+R-HSA-6804759	Gene expression (Transcription)	9/17
+R-HSA-75892	Not found	9/17
+R-HSA-190373	Signal Transduction	9/17
+R-HSA-1227990	Disease	19/36
+R-HSA-8863795	Signal Transduction	19/36
+R-HSA-1250347	Signal Transduction	11/21
+R-HSA-9651496	Disease	11/21
+R-HSA-5654719	Signal Transduction	14/27
+R-HSA-2022377	Metabolism of proteins	14/27
+R-HSA-9694614	Disease	14/27
+R-HSA-8854691	Immune System	15/29
+R-HSA-5654695	Signal Transduction	16/31
+R-HSA-6811558	Signal Transduction	69/137
+R-HSA-5654696	Signal Transduction	21/42
+R-HSA-5654700	Signal Transduction	17/34
+R-HSA-5357769	Programmed Cell Death	16/32
+R-HSA-933542	Immune System	15/30
+R-HSA-5357786	Signal Transduction	13/26
+R-HSA-6803211	Gene expression (Transcription)	9/18
+R-HSA-1358803	Signal Transduction	8/16
+R-HSA-1679131	Immune System	8/16
+R-HSA-159854	Metabolism of proteins	8/16
+R-HSA-430116	Hemostasis	6/12
+R-HSA-9839389	Signal Transduction	5/10
+R-HSA-110357	DNA Repair	5/10
+R-HSA-428890	Developmental Biology	5/10
+R-HSA-5632681	Signal Transduction	4/8
+R-HSA-5603029	Disease	4/8
+R-HSA-111459	Programmed Cell Death	4/8
+R-HSA-5688849	Disease	4/8
+R-HSA-5688890	Disease	4/8
+R-HSA-5626978	Signal Transduction	3/6
+R-HSA-1307965	Signal Transduction	3/6
+R-HSA-8952158	Gene expression (Transcription)	3/6
+R-HSA-211163	Developmental Biology	3/6
+R-HSA-1306955	Signal Transduction	3/6
+R-HSA-5083630	Disease	3/6
+R-HSA-69895	Cell Cycle	3/6
+R-HSA-69560	Cell Cycle	3/6
+R-HSA-9024909	Signal Transduction	2/4
+R-HSA-9026357	Signal Transduction	2/4
+R-HSA-376172	Developmental Biology	2/4
+R-HSA-9025046	Signal Transduction	2/4
+R-HSA-446343	Cell-Cell communication	2/4
+R-HSA-9649913	Disease	2/4
+R-HSA-5683177	Disease	2/4
+R-HSA-9034013	Signal Transduction	2/4
+R-HSA-3359462	Disease	2/4
+R-HSA-9753510	Disease	2/4
+R-HSA-9672383	Disease	2/4
+R-HSA-9672391	Disease	2/4
+R-HSA-3359463	Disease	2/4
+R-HSA-5655799	Disease	2/4
+R-HSA-9672396	Disease	2/4
+R-HSA-9673202	Disease	2/4
+R-HSA-9753512	Disease	2/4
+R-HSA-9918449	Disease	2/4
+R-HSA-114294	Programmed Cell Death	1/2
+R-HSA-9656256	Disease	1/2
+R-HSA-9670621	Disease	1/2
+R-HSA-9673013	Disease	1/2
+R-HSA-9006821	Disease	1/2
+R-HSA-3371598	Disease	1/2
+R-HSA-5657655	DNA Repair	1/2
+R-HSA-211728	Programmed Cell Death	1/2
+R-HSA-3359454	Disease	1/2
+R-HSA-9672393	Disease	1/2
+R-HSA-4043916	Disease	1/2
+R-HSA-9763198	Disease	1/2
+R-HSA-9645722	Disease	1/2
+R-HSA-3359457	Disease	1/2
+R-HSA-9670613	Disease	1/2
+R-HSA-5579031	Disease	1/2
+R-HSA-9931929	Disease	1/2
+R-HSA-6809583	Disease	1/2
+R-HSA-9670615	Disease	1/2
+R-HSA-9709275	Disease	1/2
+R-HSA-5602566	Disease	1/2
+R-HSA-5602415	Disease	1/2
+R-HSA-4043911	Disease	1/2
+R-HSA-373756	Cell-Cell communication	1/2
+R-HSA-169131	Disease	1/2
+R-HSA-199418	Signal Transduction	72/145
+R-HSA-5668541	Immune System	45/91
+R-HSA-9634638	Signal Transduction	14/29
+R-HSA-512988	Immune System	24/50
+R-HSA-6807004	Signal Transduction	12/25
+R-HSA-5654720	Signal Transduction	12/25
+R-HSA-114608	Hemostasis	68/142
+R-HSA-9613829	Autophagy	11/23
+R-HSA-2173791	Signal Transduction	9/19
+R-HSA-1810476	Immune System	9/19
+R-HSA-5654716	Signal Transduction	17/36
+R-HSA-1250196	Signal Transduction	17/36
+R-HSA-76005	Hemostasis	70/149
+R-HSA-177929	Signal Transduction	30/64
+R-HSA-525793	Not found	15/32
+R-HSA-1643713	Disease	15/32
+R-HSA-2022923	Metabolism	7/15
+R-HSA-9026519	Signal Transduction	7/15
+R-HSA-1250342	Signal Transduction	7/15
+R-HSA-111461	Programmed Cell Death	7/15
+R-HSA-159740	Metabolism of proteins	7/15
+R-HSA-1839122	Disease	7/15
+R-HSA-5654712	Signal Transduction	13/28
+R-HSA-1442490	Extracellular matrix organization	32/69
+R-HSA-5654727	Signal Transduction	19/41
+R-HSA-5675482	Programmed Cell Death	18/39
+R-HSA-9948001	Immune System	6/13
+R-HSA-110056	Signal Transduction	6/13
+R-HSA-9668250	Disease	6/13
+R-HSA-182971	Signal Transduction	17/37
+R-HSA-9927432	Developmental Biology	16/35
+R-HSA-351906	Programmed Cell Death	5/11
+R-HSA-8985947	Immune System	5/11
+R-HSA-419812	Signal Transduction	5/11
+R-HSA-3000157	Not found	14/31
+R-HSA-1474244	Not found	156/351
+R-HSA-75153	Programmed Cell Death	24/54
+R-HSA-1433559	Signal Transduction	8/18
+R-HSA-190372	Signal Transduction	8/18
+R-HSA-5654227	Signal Transduction	8/18
+R-HSA-9933937	Chromatin organization	8/18
+R-HSA-8857538	Signal Transduction	4/9
+R-HSA-8964026	Transport of small molecules	4/9
+R-HSA-9645135	Immune System	4/9
+R-HSA-9662001	Disease	4/9
+R-HSA-186797	Signal Transduction	31/70
+R-HSA-375165	Developmental Biology	31/70
+R-HSA-8853659	Developmental Biology	19/43
+R-HSA-389513	Immune System	11/25
+R-HSA-8874081	Signal Transduction	14/32
+R-HSA-2691230	Disease	7/16
+R-HSA-2691232	Disease	7/16
+R-HSA-9665348	Disease	10/23
+R-HSA-1606322	Immune System	10/23
+R-HSA-190242	Signal Transduction	10/23
+R-HSA-111471	Programmed Cell Death	10/23
+R-HSA-3000171	Not found	36/83
+R-HSA-6798695	Immune System	207/478
+R-HSA-380270	Cell Cycle	35/81
+R-HSA-6806834	Signal Transduction	38/88
+R-HSA-5654733	Signal Transduction	15/35
+R-HSA-2173788	Signal Transduction	12/28
+R-HSA-918233	Immune System	9/21
+R-HSA-8866910	Gene expression (Transcription)	9/21
+R-HSA-8963888	Transport of small molecules	6/14
+R-HSA-9034864	Signal Transduction	6/14
+R-HSA-9662834	Disease	6/14
+R-HSA-9706377	Disease	3/7
+R-HSA-390648	Signal Transduction	3/7
+R-HSA-3134963	Immune System	3/7
+R-HSA-1474228	Not found	63/148
+R-HSA-5357956	Signal Transduction	14/33
+R-HSA-201451	Signal Transduction	14/33
+R-HSA-9734009	Disease	14/33
+R-HSA-210991	Hemostasis	11/26
+R-HSA-167044	Signal Transduction	11/26
+R-HSA-5654704	Signal Transduction	11/26
+R-HSA-380287	Cell Cycle	35/83
+R-HSA-190239	Signal Transduction	8/19
+R-HSA-171007	Signal Transduction	8/19
+R-HSA-168927	Immune System	8/19
+R-HSA-8854518	Cell Cycle	31/74
+R-HSA-1839126	Disease	18/43
+R-HSA-2424491	Immune System	15/36
+R-HSA-937041	Immune System	10/24
+R-HSA-418889	Programmed Cell Death	5/12
+R-HSA-1433617	Developmental Biology	5/12
+R-HSA-5649702	DNA Repair	5/12
+R-HSA-8851680	Immune System	5/12
+R-HSA-112411	Signal Transduction	5/12
+R-HSA-3560782	Disease	22/53
+R-HSA-168638	Immune System	17/41
+R-HSA-5620912	Organelle biogenesis and maintenance	41/99
+R-HSA-9013026	Signal Transduction	31/75
+R-HSA-1227986	Signal Transduction	28/68
+R-HSA-2173789	Signal Transduction	21/51
+R-HSA-5654743	Signal Transduction	21/51
+R-HSA-8963901	Transport of small molecules	7/17
+R-HSA-1839130	Disease	7/17
+R-HSA-2033514	Disease	7/17
+R-HSA-2404192	Signal Transduction	30/73
+R-HSA-5654219	Signal Transduction	9/22
+R-HSA-8856825	Vesicle-mediated transport	47/115
+R-HSA-380284	Cell Cycle	29/71
+R-HSA-380259	Cell Cycle	29/71
+R-HSA-5218859	Programmed Cell Death	31/76
+R-HSA-2122948	Signal Transduction	13/32
+R-HSA-186763	Signal Transduction	15/37
+R-HSA-9820960	Disease	15/37
+R-HSA-9772755	Gene expression (Transcription)	17/42
+R-HSA-2428924	Signal Transduction	29/72
+R-HSA-199992	Vesicle-mediated transport	32/80
+R-HSA-9927418	Developmental Biology	20/50
+R-HSA-5213460	Programmed Cell Death	18/45
+R-HSA-8875878	Signal Transduction	18/45
+R-HSA-390522	Not found	16/40
+R-HSA-5654708	Signal Transduction	14/35
+R-HSA-5654688	Signal Transduction	12/30
+R-HSA-8863678	Disease	12/30
+R-HSA-8862803	Disease	12/30
+R-HSA-373753	Cell-Cell communication	10/25
+R-HSA-1234158	Cellular responses to stimuli	6/15
+R-HSA-3772470	Signal Transduction	6/15
+R-HSA-1236977	Immune System	6/15
+R-HSA-9824878	Immune System	6/15
+R-HSA-187015	Signal Transduction	4/10
+R-HSA-418886	Developmental Biology	4/10
+R-HSA-8964041	Transport of small molecules	4/10
+R-HSA-1912399	Signal Transduction	4/10
+R-HSA-139915	Programmed Cell Death	4/10
+R-HSA-187042	Signal Transduction	2/5
+R-HSA-2023837	Disease	2/5
+R-HSA-167021	Signal Transduction	2/5
+R-HSA-8941237	Not found	2/5
+R-HSA-9944971	Disease	2/5
+R-HSA-9944997	Disease	2/5
+R-HSA-8875791	Signal Transduction	2/5
+R-HSA-844455	Immune System	2/5
+R-HSA-9013408	Signal Transduction	31/78
+R-HSA-9006115	Signal Transduction	13/33
+R-HSA-445095	Developmental Biology	13/33
+R-HSA-9013507	Signal Transduction	11/28
+R-HSA-912694	Immune System	11/28
+R-HSA-380320	Cell Cycle	38/97
+R-HSA-9725554	Developmental Biology	18/46
+R-HSA-5651801	DNA Repair	9/23
+R-HSA-5625900	Signal Transduction	9/23
+R-HSA-1971475	Metabolism	16/41
+R-HSA-5357905	Signal Transduction	21/54
+R-HSA-1170546	Immune System	7/18
+R-HSA-5655302	Disease	19/49
+R-HSA-8948216	Extracellular matrix organization	17/44
+R-HSA-9013420	Signal Transduction	17/44
+R-HSA-2172127	Immune System	20/52
+R-HSA-5083635	Disease	15/39
+R-HSA-1839124	Disease	15/39
+R-HSA-422085	Metabolism of proteins	10/26
+R-HSA-8875555	Signal Transduction	5/13
+R-HSA-5140745	Signal Transduction	5/13
+R-HSA-9627069	Programmed Cell Death	5/13
+R-HSA-2179392	Signal Transduction	5/13
+R-HSA-111458	Programmed Cell Death	5/13
+R-HSA-6783783	Immune System	33/86
+R-HSA-9013148	Signal Transduction	61/159
+R-HSA-8980692	Signal Transduction	59/154
+R-HSA-5684996	Signal Transduction	121/316
+R-HSA-983189	Hemostasis	26/68
+R-HSA-380994	Cellular responses to stimuli	13/34
+R-HSA-77387	Signal Transduction	13/34
+R-HSA-5620971	Programmed Cell Death	13/34
+R-HSA-9013406	Signal Transduction	24/63
+R-HSA-5654687	Signal Transduction	16/42
+R-HSA-2892247	Developmental Biology	8/21
+R-HSA-936964	Immune System	8/21
+R-HSA-9006927	Not found	27/71
+R-HSA-8848021	Signal Transduction	27/71
+R-HSA-9013106	Signal Transduction	30/79
+R-HSA-5655253	Disease	22/58
+R-HSA-109704	Signal Transduction	22/58
+R-HSA-5674400	Disease	11/29
+R-HSA-8856828	Vesicle-mediated transport	61/161
+R-HSA-936440	Immune System	14/37
+R-HSA-9833109	Disease	14/37
+R-HSA-1226099	Disease	31/82
+R-HSA-73887	Not found	65/172
+R-HSA-2428928	Signal Transduction	26/69
+R-HSA-6794362	Neuronal System	35/93
+R-HSA-5673001	Signal Transduction	116/309
+R-HSA-74751	Signal Transduction	27/72
+R-HSA-168643	Immune System	27/72
+R-HSA-75893	Signal Transduction	24/64
+R-HSA-109606	Programmed Cell Death	24/64
+R-HSA-193648	Signal Transduction	24/64
+R-HSA-5654710	Signal Transduction	9/24
+R-HSA-8851708	Disease	9/24
+R-HSA-844456	Immune System	9/24
+R-HSA-9856532	Cellular responses to stimuli	9/24
+R-HSA-8983432	Immune System	6/16
+R-HSA-8851805	Signal Transduction	6/16
+R-HSA-198323	Signal Transduction	6/16
+R-HSA-9634285	Disease	6/16
+R-HSA-9028731	Signal Transduction	6/16
+R-HSA-2428933	Signal Transduction	6/16
+R-HSA-69091	Cell Cycle, DNA Replication	6/16
+R-HSA-69109	Cell Cycle, DNA Replication	6/16
+R-HSA-9820865	Developmental Biology	6/16
+R-HSA-9617629	Gene expression (Transcription)	6/16
+R-HSA-2660825	Disease	3/8
+R-HSA-2660826	Disease	3/8
+R-HSA-187024	Signal Transduction	3/8
+R-HSA-444821	Signal Transduction	3/8
+R-HSA-8852405	Signal Transduction	3/8
+R-HSA-5660668	Immune System	3/8
+R-HSA-8985586	Developmental Biology	3/8
+R-HSA-5576894	Muscle contraction	3/8
+R-HSA-111457	Programmed Cell Death	3/8
+R-HSA-9764302	Cell-Cell communication	3/8
+R-HSA-9605308	Disease	3/8
+R-HSA-9033500	Protein localization	3/8
+R-HSA-2022090	Extracellular matrix organization	25/67
+R-HSA-74752	Signal Transduction	38/102
+R-HSA-9615710	Not found	13/35
+R-HSA-9034015	Signal Transduction	10/27
+R-HSA-8876384	Disease	10/27
+R-HSA-5654706	Signal Transduction	10/27
+R-HSA-9013423	Signal Transduction	37/100
+R-HSA-112399	Signal Transduction	24/65
+R-HSA-2024096	Metabolism	14/38
+R-HSA-8875360	Disease	7/19
+R-HSA-450513	Metabolism of RNA	7/19
+R-HSA-450385	Metabolism of RNA	7/19
+R-HSA-9006934	Not found	233/634
+R-HSA-975634	Metabolism, Sensory Perception	29/79
+R-HSA-109581	Not found	66/180
+R-HSA-373752	Developmental Biology	19/52
+R-HSA-76002	Not found	107/294
+R-HSA-5689896	Metabolism of proteins	16/44
+R-HSA-6802948	Disease	16/44
+R-HSA-9696270	Signal Transduction	16/44
+R-HSA-3928663	Developmental Biology	12/33
+R-HSA-9909505	Immune System	8/22
+R-HSA-174437	Cell Cycle	8/22
+R-HSA-5637812	Disease	8/22
+R-HSA-5637810	Disease	8/22
+R-HSA-9010642	Developmental Biology	4/11
+R-HSA-9032500	Signal Transduction	4/11
+R-HSA-8866904	Gene expression (Transcription)	4/11
+R-HSA-9828211	Immune System	4/11
+R-HSA-190370	Signal Transduction	4/11
+R-HSA-9028335	Signal Transduction	4/11
+R-HSA-9020933	Immune System	4/11
+R-HSA-9637628	Disease	4/11
+R-HSA-193634	Signal Transduction	4/11
+R-HSA-444473	Signal Transduction	4/11
+R-HSA-9924644	Developmental Biology	29/80
+R-HSA-9013149	Signal Transduction	69/191
+R-HSA-5357801	Not found	81/225
+R-HSA-1181150	Not found	9/25
+R-HSA-9609523	Not found	9/25
+R-HSA-9701193	Disease	9/25
+R-HSA-9934037	Chromatin organization	9/25
+R-HSA-9701192	Disease	9/25
+R-HSA-9704646	Disease	9/25
+R-HSA-9704331	Disease	9/25
+R-HSA-445144	Developmental Biology	9/25
+R-HSA-5683057	Not found	132/367
+R-HSA-977225	Not found	32/89
+R-HSA-5654736	Signal Transduction	23/64
+R-HSA-5654726	Signal Transduction	14/39
+R-HSA-9013424	Signal Transduction	14/39
+R-HSA-5654741	Signal Transduction	19/53
+R-HSA-76009	Hemostasis	19/53
+R-HSA-204998	Signal Transduction	29/81
+R-HSA-190236	Signal Transduction	39/109
+R-HSA-449147	Immune System	231/646
+R-HSA-381042	Cellular responses to stimuli	15/42
+R-HSA-187687	Signal Transduction	15/42
+R-HSA-9669938	Disease	10/28
+R-HSA-6804115	Gene expression (Transcription)	10/28
+R-HSA-9670439	Disease	10/28
+R-HSA-5654689	Signal Transduction	10/28
+R-HSA-9938206	Developmental Biology	10/28
+R-HSA-5658623	Signal Transduction	5/14
+R-HSA-9614399	Gene expression (Transcription)	5/14
+R-HSA-8941332	Gene expression (Transcription)	5/14
+R-HSA-5654693	Signal Transduction	11/31
+R-HSA-3906995	Disease	28/79
+R-HSA-73933	DNA Repair	17/48
+R-HSA-5654732	Signal Transduction	12/34
+R-HSA-5685939	DNA Repair	6/17
+R-HSA-9933947	Chromatin organization	6/17
+R-HSA-9818030	Cellular responses to stimuli	6/17
+R-HSA-5654738	Signal Transduction	31/88
+R-HSA-5663202	Not found	188/536
+R-HSA-9012999	Signal Transduction	161/460
+R-HSA-399955	Developmental Biology	7/20
+R-HSA-354194	Hemostasis, Signal Transduction	7/20
+R-HSA-5083625	Disease	7/20
+R-HSA-5635838	Signal Transduction	7/20
+R-HSA-2565942	Cell Cycle	32/92
+R-HSA-210993	Hemostasis	8/23
+R-HSA-373760	Developmental Biology	45/130
+R-HSA-2979096	Signal Transduction	9/26
+R-HSA-1236382	Disease	9/26
+R-HSA-5637815	Disease	9/26
+R-HSA-1257604	Signal Transduction	109/315
+R-HSA-3928665	Developmental Biology	19/55
+R-HSA-6811440	Vesicle-mediated transport	19/55
+R-HSA-198933	Immune System	86/249
+R-HSA-982772	Immune System	10/29
+R-HSA-5617833	Organelle biogenesis and maintenance	72/209
+R-HSA-432722	Vesicle-mediated transport	21/61
+R-HSA-2132295	Immune System	47/137
+R-HSA-9734779	Developmental Biology	41/120
+R-HSA-9680350	Immune System	14/41
+R-HSA-9927426	Developmental Biology	14/41
+R-HSA-5173214	Metabolism of proteins	15/44
+R-HSA-1251985	Signal Transduction	16/47
+R-HSA-202433	Immune System	16/47
+R-HSA-5620924	Organelle biogenesis and maintenance	19/56
+R-HSA-9013409	Signal Transduction	20/59
+R-HSA-6811442	Vesicle-mediated transport	74/219
+R-HSA-9006925	Not found	121/362
+R-HSA-1433557	Signal Transduction	17/51
+R-HSA-9607240	Immune System	16/48
+R-HSA-5655332	Disease	11/33
+R-HSA-429947	Metabolism of RNA	10/30
+R-HSA-110314	DNA Repair	10/30
+R-HSA-9671555	Disease	9/27
+R-HSA-9705462	Immune System	9/27
+R-HSA-5696397	DNA Repair	9/27
+R-HSA-5603041	Disease	9/27
+R-HSA-9709603	Disease	8/24
+R-HSA-418457	Hemostasis	6/18
+R-HSA-69166	Cell Cycle, DNA Replication	6/18
+R-HSA-5578768	Muscle contraction	6/18
+R-HSA-9013973	Immune System	5/15
+R-HSA-9020958	Immune System	4/12
+R-HSA-450341	Immune System	4/12
+R-HSA-428543	Developmental Biology	4/12
+R-HSA-198693	Signal Transduction	4/12
+R-HSA-204626	Metabolism of proteins	4/12
+R-HSA-193697	Signal Transduction	4/12
+R-HSA-4755510	Metabolism of proteins	4/12
+R-HSA-2025928	Immune System	4/12
+R-HSA-2534343	Reproduction	4/12
+R-HSA-447043	Developmental Biology	3/9
+R-HSA-8964011	Transport of small molecules	3/9
+R-HSA-9027283	Signal Transduction	3/9
+R-HSA-5579026	Disease	3/9
+R-HSA-6802953	Disease	3/9
+R-HSA-8939256	Gene expression (Transcription)	3/9
+R-HSA-426486	Gene expression (Transcription)	3/9
+R-HSA-9692913	Disease	2/6
+R-HSA-9707587	Cellular responses to stimuli	2/6
+R-HSA-191650	Vesicle-mediated transport	2/6
+R-HSA-3065679	Metabolism of proteins	2/6
+R-HSA-1296025	Neuronal System	2/6
+R-HSA-165181	Signal Transduction	2/6
+R-HSA-888568	Neuronal System	2/6
+R-HSA-9754119	Cell Cycle	2/6
+R-HSA-5339717	Disease	2/6
+R-HSA-9022927	Gene expression (Transcription)	2/6
+R-HSA-8866911	Gene expression (Transcription)	2/6
+R-HSA-9705677	Disease	2/6
+R-HSA-1839128	Disease	1/3
+R-HSA-164939	Disease	1/3
+R-HSA-2206292	Disease	1/3
+R-HSA-9680187	Disease	1/3
+R-HSA-205017	Signal Transduction	1/3
+R-HSA-163282	Gene expression (Transcription)	1/3
+R-HSA-9669935	Disease	1/3
+R-HSA-8853333	Disease	1/3
+R-HSA-3359485	Disease	1/3
+R-HSA-4793952	Disease	1/3
+R-HSA-5619073	Disease	1/3
+R-HSA-5619050	Disease	1/3
+R-HSA-9914355	Disease	1/3
+R-HSA-9734195	Disease	1/3
+R-HSA-2206280	Disease	1/3
+R-HSA-5083628	Disease	1/3
+R-HSA-9953111	Disease	1/3
+R-HSA-6791055	Disease	1/3
+R-HSA-3359471	Disease	1/3
+R-HSA-9953038	Disease	1/3
+R-HSA-5619096	Disease	1/3
+R-HSA-9953080	Disease	1/3
+R-HSA-5578995	Disease	1/3
+R-HSA-2206308	Disease	1/3
+R-HSA-5678420	Disease	1/3
+R-HSA-5579022	Disease	1/3
+R-HSA-5657562	Disease	1/3
+R-HSA-5674404	Disease	1/3
+R-HSA-3359475	Disease	1/3
+R-HSA-9916720	Disease	1/3
+R-HSA-6791462	Disease	1/3
+R-HSA-9669933	Disease	1/3
+R-HSA-5619097	Disease	1/3
+R-HSA-8942233	Disease	1/3
+R-HSA-4793953	Disease	1/3
+R-HSA-190827	Vesicle-mediated transport	1/3
+R-HSA-9636667	Disease	1/3
+R-HSA-190704	Vesicle-mediated transport	1/3
+R-HSA-352238	Programmed Cell Death	1/3
+R-HSA-9635644	Disease	1/3
+R-HSA-166016	Immune System	55/166
+R-HSA-6802952	Disease	24/73
+R-HSA-429914	Metabolism of RNA	22/67
+R-HSA-3299685	Cellular responses to stimuli	21/64
+R-HSA-163125	Metabolism of proteins	38/116
+R-HSA-193704	Signal Transduction	36/110
+R-HSA-1474290	Not found	34/104
+R-HSA-202733	Not found	84/257
+R-HSA-5674135	Signal Transduction	16/49
+R-HSA-9615017	Gene expression (Transcription)	16/49
+R-HSA-6806667	Metabolism	29/89
+R-HSA-2022928	Metabolism	14/43
+R-HSA-68877	Cell Cycle	69/212
+R-HSA-5693537	DNA Repair	13/40
+R-HSA-2024101	Metabolism	13/40
+R-HSA-9818027	Cellular responses to stimuli	13/40
+R-HSA-199991	Vesicle-mediated transport	217/669
+R-HSA-9913351	Extracellular matrix organization	12/37
+R-HSA-5694530	Metabolism of proteins, Vesicle-mediated transport	12/37
+R-HSA-373755	Developmental Biology	23/71
+R-HSA-622312	Immune System	11/34
+R-HSA-446652	Immune System	55/170
+R-HSA-5693554	DNA Repair	10/31
+R-HSA-9932444	Chromatin organization	10/31
+R-HSA-9932451	Chromatin organization	10/31
+R-HSA-1280215	Not found	353/1095
+R-HSA-350054	Gene expression (Transcription)	9/28
+R-HSA-448424	Immune System	25/78
+R-HSA-1482922	Metabolism	8/25
+R-HSA-166166	Immune System	39/122
+R-HSA-937061	Immune System	39/122
+R-HSA-109582	Not found	257/805
+R-HSA-5260271	Disease	15/47
+R-HSA-5602358	Disease	15/47
+R-HSA-9833110	Disease	37/116
+R-HSA-164938	Disease	7/22
+R-HSA-372708	Hemostasis, Signal Transduction	7/22
+R-HSA-5083632	Disease	7/22
+R-HSA-2028269	Not found	7/22
+R-HSA-3899300	Metabolism of proteins	14/44
+R-HSA-9833482	Immune System	28/88
+R-HSA-422475	Developmental Biology	180/566
+R-HSA-6811434	Vesicle-mediated transport	34/107
+R-HSA-8856688	Vesicle-mediated transport	47/148
+R-HSA-5686938	Immune System	13/41
+R-HSA-1236394	Signal Transduction	26/82
+R-HSA-6794361	Neuronal System	19/60
+R-HSA-193639	Signal Transduction	6/19
+R-HSA-1502540	Signal Transduction	6/19
+R-HSA-9027284	Signal Transduction	6/19
+R-HSA-69183	Cell Cycle, DNA Replication	6/19
+R-HSA-9933946	Chromatin organization	6/19
+R-HSA-2173795	Gene expression (Transcription), Signal Transduction	12/38
+R-HSA-1650814	Extracellular matrix organization	24/76
+R-HSA-6802949	Disease	17/54
+R-HSA-6802946	Disease	17/54
+R-HSA-6802955	Disease	17/54
+R-HSA-9649948	Disease	17/54
+R-HSA-168256	Not found	878/2793
+R-HSA-9674555	Immune System	11/35
+R-HSA-5656169	DNA Repair	11/35
+R-HSA-210745	Developmental Biology	11/35
+R-HSA-168249	Immune System	424/1350
+R-HSA-6785807	Immune System	66/211
+R-HSA-209543	Signal Transduction	5/16
+R-HSA-937039	Immune System	5/16
+R-HSA-975144	Immune System	5/16
+R-HSA-1247673	Transport of small molecules	5/16
+R-HSA-110373	DNA Repair	10/32
+R-HSA-9638630	Disease	10/32
+R-HSA-375276	Signal Transduction	64/205
+R-HSA-168898	Immune System	65/210
+R-HSA-5689877	Metabolism of proteins	4/13
+R-HSA-9664535	Disease	4/13
+R-HSA-1236973	Immune System	4/13
+R-HSA-9762292	Cell-Cell communication	4/13
+R-HSA-2586552	Signal Transduction	4/13
+R-HSA-9693928	Disease	4/13
+R-HSA-9764790	Cell-Cell communication	4/13
+R-HSA-179409	Cell Cycle	8/26
+R-HSA-5602498	Disease	8/26
+R-HSA-69186	Cell Cycle, DNA Replication	8/26
+R-HSA-5693568	DNA Repair	12/39
+R-HSA-354192	Hemostasis	12/39
+R-HSA-5685938	DNA Repair	12/39
+R-HSA-168164	Immune System	36/117
+R-HSA-69275	Cell Cycle	63/205
+R-HSA-166520	Signal Transduction	51/166
+R-HSA-3000480	Vesicle-mediated transport	15/49
+R-HSA-6811438	Vesicle-mediated transport	15/49
+R-HSA-9656223	Disease	15/49
+R-HSA-170834	Signal Transduction	33/108
+R-HSA-168928	Immune System	32/105
+R-HSA-9614657	Gene expression (Transcription)	7/23
+R-HSA-1839117	Disease	7/23
+R-HSA-432142	Hemostasis	7/23
+R-HSA-8849932	Neuronal System	7/23
+R-HSA-181429	Neuronal System	7/23
+R-HSA-8964043	Transport of small molecules	14/46
+R-HSA-9035034	Signal Transduction	14/46
+R-HSA-9013404	Signal Transduction	28/92
+R-HSA-453274	Cell Cycle	63/207
+R-HSA-8963899	Transport of small molecules	17/56
+R-HSA-9675108	Not found	183/603
+R-HSA-389357	Immune System	10/33
+R-HSA-9841251	Cellular responses to stimuli	10/33
+R-HSA-373080	Signal Transduction	30/99
+R-HSA-432720	Vesicle-mediated transport	13/43
+R-HSA-9696264	Signal Transduction	13/43
+R-HSA-8851907	Signal Transduction	3/10
+R-HSA-167590	Disease	3/10
+R-HSA-9603381	Signal Transduction	3/10
+R-HSA-447041	Developmental Biology	3/10
+R-HSA-8948747	Signal Transduction	3/10
+R-HSA-9732724	Immune System	3/10
+R-HSA-190371	Signal Transduction	3/10
+R-HSA-2395516	Metabolism	3/10
+R-HSA-2470946	Cell Cycle	3/10
+R-HSA-72731	Metabolism of proteins	3/10
+R-HSA-5666185	Signal Transduction	3/10
+R-HSA-9758274	Immune System	6/20
+R-HSA-5083636	Disease	6/20
+R-HSA-6803207	Gene expression (Transcription)	6/20
+R-HSA-9945266	Not found	6/20
+R-HSA-9942503	Developmental Biology	6/20
+R-HSA-9646399	Autophagy	14/47
+R-HSA-9006936	Not found	53/178
+R-HSA-2980736	Not found	39/131
+R-HSA-9617828	Gene expression (Transcription)	8/27
+R-HSA-9664424	Disease	16/54
+R-HSA-9660826	Disease	16/54
+R-HSA-3769402	Signal Transduction	13/44
+R-HSA-1280218	Not found	315/1067
+R-HSA-2559584	Cellular responses to stimuli	5/17
+R-HSA-9661069	Disease	5/17
+R-HSA-9956593	Disease	5/17
+R-HSA-9659787	Disease	5/17
+R-HSA-8877330	Gene expression (Transcription)	5/17
+R-HSA-5576892	Muscle contraction	10/34
+R-HSA-9700206	Disease	35/119
+R-HSA-9725370	Disease	35/119
+R-HSA-181438	Immune System	40/136
+R-HSA-168179	Immune System	40/136
+R-HSA-194315	Signal Transduction	208/708
+R-HSA-9734767	Developmental Biology	83/283
+R-HSA-5653656	Not found	243/829
+R-HSA-194138	Signal Transduction	41/140
+R-HSA-9716542	Not found	212/724
+R-HSA-9701190	Disease	12/41
+R-HSA-9675136	Disease	12/41
+R-HSA-429958	Metabolism of RNA	7/24
+R-HSA-9013422	Signal Transduction	7/24
+R-HSA-110320	DNA Repair	7/24
+R-HSA-912631	Immune System	7/24
+R-HSA-8853884	Gene expression (Transcription)	14/48
+R-HSA-1236975	Immune System	35/120
+R-HSA-174411	Cell Cycle	9/31
+R-HSA-400685	Developmental Biology	9/31
+R-HSA-9620244	Neuronal System	9/31
+R-HSA-6802957	Disease	27/93
+R-HSA-9675126	Not found	11/38
+R-HSA-162582	Not found	881/3049
+R-HSA-8864260	Gene expression (Transcription)	15/52
+R-HSA-1606341	Immune System	2/7
+R-HSA-74713	Signal Transduction	2/7
+R-HSA-9032759	Signal Transduction	2/7
+R-HSA-203754	Metabolism	2/7
+R-HSA-3134973	Immune System	2/7
+R-HSA-9931529	Not found	2/7
+R-HSA-71737	Not found	2/7
+R-HSA-426496	Gene expression (Transcription)	2/7
+R-HSA-8939247	Gene expression (Transcription)	2/7
+R-HSA-5250971	Disease	2/7
+R-HSA-9854909	Developmental Biology	2/7
+R-HSA-3065678	Metabolism of proteins	2/7
+R-HSA-8876493	Disease	4/14
+R-HSA-5682910	Not found	4/14
+R-HSA-9758890	Metabolism	4/14
+R-HSA-375281	Signal Transduction	4/14
+R-HSA-141430	Cell Cycle	6/21
+R-HSA-141405	Cell Cycle	6/21
+R-HSA-6803205	Gene expression (Transcription)	8/28
+R-HSA-8964038	Transport of small molecules	8/28
+R-HSA-9006335	Not found	10/35
+R-HSA-917729	Vesicle-mediated transport	10/35
+R-HSA-9709570	Disease	10/35
+R-HSA-9860927	Cellular responses to stimuli	12/42
+R-HSA-389356	Immune System	16/56
+R-HSA-9012852	Signal Transduction	18/63
+R-HSA-9925563	Developmental Biology	22/77
+R-HSA-9020702	Immune System	32/112
+R-HSA-168188	Immune System	38/133
+R-HSA-166058	Immune System	38/133
+R-HSA-1852241	Not found	97/340
+R-HSA-6803157	Immune System	35/123
+R-HSA-2682334	Developmental Biology	29/102
+R-HSA-3108214	Metabolism of proteins	23/81
+R-HSA-5688426	Metabolism of proteins	78/275
+R-HSA-1638091	Metabolism	19/67
+R-HSA-9692916	Disease	17/60
+R-HSA-3108232	Metabolism of proteins	52/184
+R-HSA-2022854	Metabolism	11/39
+R-HSA-1855204	Metabolism	11/39
+R-HSA-9614085	Gene expression (Transcription)	31/110
+R-HSA-3781865	Disease	57/203
+R-HSA-73893	Not found	16/57
+R-HSA-9013405	Signal Transduction	16/57
+R-HSA-6807878	Metabolism of proteins, Vesicle-mediated transport	30/107
+R-HSA-5620916	Organelle biogenesis and maintenance	7/25
+R-HSA-196108	Metabolism	7/25
+R-HSA-5685942	DNA Repair	21/75
+R-HSA-2990846	Metabolism of proteins	54/193
+R-HSA-69618	Cell Cycle	31/111
+R-HSA-114604	Hemostasis	12/43
+R-HSA-6804757	Gene expression (Transcription)	12/43
+R-HSA-163560	Metabolism	12/43
+R-HSA-445355	Muscle contraction	17/61
+R-HSA-5655291	Disease	5/18
+R-HSA-5684264	Immune System	5/18
+R-HSA-399956	Developmental Biology	5/18
+R-HSA-177504	Signal Transduction	5/18
+R-HSA-5607763	Immune System	5/18
+R-HSA-975163	Immune System	5/18
+R-HSA-9933939	Chromatin organization	5/18
+R-HSA-9008059	Immune System	10/36
+R-HSA-9687139	Disease	10/36
+R-HSA-114452	Programmed Cell Death	10/36
+R-HSA-9675135	Not found	15/54
+R-HSA-9855142	Cellular responses to stimuli	35/126
+R-HSA-9009391	Signal Transduction	31/112
+R-HSA-141444	Cell Cycle	26/94
+R-HSA-141424	Cell Cycle	26/94
+R-HSA-977068	Metabolism of proteins	8/29
+R-HSA-1236974	Immune System	27/98
+R-HSA-975871	Immune System	30/109
+R-HSA-168176	Immune System	30/109
+R-HSA-168142	Immune System	30/109
+R-HSA-390471	Metabolism of proteins	11/40
+R-HSA-975138	Immune System	33/120
+R-HSA-9705671	Disease	44/160
+R-HSA-8854214	Vesicle-mediated transport	14/51
+R-HSA-174824	Not found	28/102
+R-HSA-1980143	Signal Transduction	23/84
+R-HSA-446107	Cell-Cell communication	3/11
+R-HSA-111453	Programmed Cell Death	3/11
+R-HSA-164940	Disease	3/11
+R-HSA-9839383	Signal Transduction	3/11
+R-HSA-1462054	Immune System	3/11
+R-HSA-4641263	Signal Transduction	6/22
+R-HSA-174414	Cell Cycle	9/33
+R-HSA-933541	Immune System	12/44
+R-HSA-445989	Immune System	15/55
+R-HSA-975155	Immune System	33/121
+R-HSA-5693538	DNA Repair	36/132
+R-HSA-9820952	Disease	42/154
+R-HSA-397014	Not found	63/232
+R-HSA-110313	DNA Repair	13/48
+R-HSA-202403	Immune System	33/122
+R-HSA-6811436	Vesicle-mediated transport	17/63
+R-HSA-1482925	Metabolism	7/26
+R-HSA-264642	Neuronal System	7/26
+R-HSA-9013695	Signal Transduction	7/26
+R-HSA-9907900	Metabolism of proteins	14/52
+R-HSA-204005	Metabolism of proteins, Vesicle-mediated transport	21/78
+R-HSA-5663220	Signal Transduction	40/149
+R-HSA-1980145	Signal Transduction	11/41
+R-HSA-5696400	DNA Repair	11/41
+R-HSA-9768919	Gene expression (Transcription)	11/41
+R-HSA-416482	Signal Transduction	23/86
+R-HSA-1169410	Immune System	46/172
+R-HSA-416550	Developmental Biology	4/15
+R-HSA-2514853	Cell Cycle	4/15
+R-HSA-209560	Signal Transduction	4/15
+R-HSA-428540	Developmental Biology	4/15
+R-HSA-110362	DNA Repair	4/15
+R-HSA-9758881	Metabolism	4/15
+R-HSA-381183	Cellular responses to stimuli	4/15
+R-HSA-2214320	Extracellular matrix organization	4/15
+R-HSA-452723	Not found	12/45
+R-HSA-5693579	DNA Repair	12/45
+R-HSA-199977	Metabolism of proteins, Vesicle-mediated transport	44/165
+R-HSA-5632684	Signal Transduction	21/79
+R-HSA-187037	Signal Transduction	38/143
+R-HSA-9662361	Sensory Perception	17/64
+R-HSA-174417	Cell Cycle	13/49
+R-HSA-1169408	Immune System	22/83
+R-HSA-8940973	Gene expression (Transcription)	9/34
+R-HSA-9648025	Cell Cycle	32/121
+R-HSA-9824585	Developmental Biology	14/53
+R-HSA-168181	Immune System	33/125
+R-HSA-2467813	Cell Cycle	48/182
+R-HSA-418885	Developmental Biology	5/19
+R-HSA-1295596	Signal Transduction	5/19
+R-HSA-937072	Immune System	5/19
+R-HSA-110312	DNA Repair	5/19
+R-HSA-111447	Programmed Cell Death	5/19
+R-HSA-399954	Developmental Biology	5/19
+R-HSA-9766229	Cell-Cell communication	15/57
+R-HSA-3371497	Cellular responses to stimuli	20/76
+R-HSA-5693532	Not found	45/171
+R-HSA-597592	Not found	441/1680
+R-HSA-5693616	DNA Repair	11/42
+R-HSA-917977	Transport of small molecules	11/42
+R-HSA-9764561	Cell-Cell communication	17/65
+R-HSA-6804760	Gene expression (Transcription)	6/23
+R-HSA-163615	Signal Transduction	6/23
+R-HSA-2564830	Not found	6/23
+R-HSA-9926550	Developmental Biology	6/23
+R-HSA-201556	Signal Transduction	12/46
+R-HSA-6806003	Gene expression (Transcription)	12/46
+R-HSA-450294	Immune System	18/69
+R-HSA-6809371	Developmental Biology	36/138
+R-HSA-438064	Neuronal System	25/96
+R-HSA-5689880	Metabolism of proteins	50/192
+R-HSA-4615885	Metabolism of proteins	13/50
+R-HSA-165159	Not found	13/50
+R-HSA-2022870	Metabolism	7/27
+R-HSA-450302	Immune System	7/27
+R-HSA-442982	Neuronal System	7/27
+R-HSA-174403	Metabolism	7/27
+R-HSA-1445148	Vesicle-mediated transport	21/81
+R-HSA-9820448	Developmental Biology	44/170
+R-HSA-1266695	Immune System	8/31
+R-HSA-9830364	Developmental Biology	8/31
+R-HSA-5218921	Signal Transduction	8/31
+R-HSA-1482801	Metabolism	8/31
+R-HSA-68886	Cell Cycle	104/403
+R-HSA-168138	Immune System	33/128
+R-HSA-9772572	Disease	17/66
+R-HSA-392154	Hemostasis	9/35
+R-HSA-450282	Immune System	9/35
+R-HSA-9930044	Not found	10/39
+R-HSA-9696273	Signal Transduction	11/43
+R-HSA-8941326	Gene expression (Transcription)	11/43
+R-HSA-8878166	Gene expression (Transcription)	34/133
+R-HSA-437239	Developmental Biology	14/55
+R-HSA-2187338	Not found	42/165
+R-HSA-5693567	DNA Repair	32/126
+R-HSA-180786	Cell Cycle	17/67
+R-HSA-2555396	Cell Cycle	60/237
+R-HSA-5633008	Gene expression (Transcription)	21/83
+R-HSA-9860931	Cellular responses to stimuli	29/115
+R-HSA-2500257	Cell Cycle	34/135
+R-HSA-392499	Not found	609/2430
+R-HSA-69278	Not found	147/587
+R-HSA-5627083	Signal Transduction	1/4
+R-HSA-2206302	Disease	1/4
+R-HSA-9839406	Signal Transduction	1/4
+R-HSA-5619104	Disease	1/4
+R-HSA-5619049	Disease	1/4
+R-HSA-3359478	Disease	1/4
+R-HSA-3814836	Disease	1/4
+R-HSA-9918438	Disease	1/4
+R-HSA-9953078	Disease	1/4
+R-HSA-9759774	Disease	1/4
+R-HSA-9035968	Disease	1/4
+R-HSA-68881	Cell Cycle	1/4
+R-HSA-3828062	Disease	1/4
+R-HSA-5690338	Disease	1/4
+R-HSA-9759785	Disease	1/4
+R-HSA-5662853	Disease	1/4
+R-HSA-5083627	Disease	1/4
+R-HSA-5083629	Disease	1/4
+R-HSA-2206296	Disease	1/4
+R-HSA-5578998	Disease	1/4
+R-HSA-5578997	Disease	1/4
+R-HSA-9734735	Disease	1/4
+R-HSA-5658034	Disease	1/4
+R-HSA-5083633	Disease	1/4
+R-HSA-6804754	Gene expression (Transcription)	1/4
+R-HSA-75944	Not found	1/4
+R-HSA-168277	Disease	1/4
+R-HSA-433137	Transport of small molecules	1/4
+R-HSA-844615	Immune System	1/4
+R-HSA-9708296	Gene expression (Transcription)	1/4
+R-HSA-211736	Programmed Cell Death	1/4
+R-HSA-171286	Disease	1/4
+R-HSA-5362798	Signal Transduction	2/8
+R-HSA-9833576	Cell-Cell communication	2/8
+R-HSA-8849470	Signal Transduction	2/8
+R-HSA-75094	Metabolism of RNA	2/8
+R-HSA-111957	Signal Transduction	2/8
+R-HSA-8849175	Metabolism	2/8
+R-HSA-5340588	Disease	2/8
+R-HSA-4341670	Disease	2/8
+R-HSA-5250992	Disease	2/8
+R-HSA-9758920	Developmental Biology	2/8
+R-HSA-9860276	Immune System	2/8
+R-HSA-9613354	Autophagy	3/12
+R-HSA-2855086	Immune System	3/12
+R-HSA-9840373	Cellular responses to stimuli	3/12
+R-HSA-9842663	Signal Transduction	4/16
+R-HSA-9027276	Signal Transduction	4/16
+R-HSA-8866427	Transport of small molecules	4/16
+R-HSA-4655427	Metabolism of proteins	4/16
+R-HSA-9931530	Not found	4/16
+R-HSA-879415	Immune System	4/16
+R-HSA-5687613	Disease	4/16
+R-HSA-9706369	Immune System	5/20
+R-HSA-5656121	DNA Repair	5/20
+R-HSA-176412	Cell Cycle	5/20
+R-HSA-9687136	Disease	5/20
+R-HSA-3232118	Metabolism of proteins	5/20
+R-HSA-169893	Signal Transduction	5/20
+R-HSA-8849471	Signal Transduction	5/20
+R-HSA-6804116	Gene expression (Transcription)	5/20
+R-HSA-450604	Metabolism of RNA	5/20
+R-HSA-2243919	Extracellular matrix organization	6/24
+R-HSA-1912420	Signal Transduction	6/24
+R-HSA-1237112	Metabolism	6/24
+R-HSA-174048	Cell Cycle	6/24
+R-HSA-1237044	Transport of small molecules	6/24
+R-HSA-9754189	Developmental Biology	6/24
+R-HSA-1480926	Not found	6/24
+R-HSA-881907	Signal Transduction	6/24
+R-HSA-166208	Signal Transduction	7/28
+R-HSA-212676	Neuronal System	7/28
+R-HSA-9931510	Not found	8/32
+R-HSA-5696394	DNA Repair	10/40
+R-HSA-1482788	Metabolism	10/40
+R-HSA-114508	Hemostasis, Signal Transduction	10/40
+R-HSA-190828	Vesicle-mediated transport	13/52
+R-HSA-9634815	Gene expression (Transcription)	15/60
+R-HSA-8873719	Metabolism of proteins	17/68
+R-HSA-9662360	Sensory Perception	19/76
+R-HSA-68882	Cell Cycle	59/236
+R-HSA-983169	Immune System	101/404
+R-HSA-1640170	Not found	182/729
+R-HSA-4420097	Signal Transduction	32/129
+R-HSA-9663891	Autophagy	24/97
+R-HSA-1500931	Not found	83/336
+R-HSA-6791312	Gene expression (Transcription)	16/65
+R-HSA-157858	Vesicle-mediated transport	14/57
+R-HSA-3214847	Chromatin organization	27/110
+R-HSA-1368108	Not found	10/41
+R-HSA-5673000	Signal Transduction	10/41
+R-HSA-381119	Cellular responses to stimuli	38/156
+R-HSA-9707616	Cellular responses to stimuli	17/70
+R-HSA-6803204	Gene expression (Transcription)	8/33
+R-HSA-202427	Immune System	8/33
+R-HSA-4839726	Not found	65/269
+R-HSA-9648895	Cellular responses to stimuli	7/29
+R-HSA-164952	Disease	7/29
+R-HSA-9830674	Developmental Biology	7/29
+R-HSA-5658442	Signal Transduction	14/58
+R-HSA-9612973	Not found	42/174
+R-HSA-9837999	Not found	25/104
+R-HSA-5173105	Metabolism of proteins	37/154
+R-HSA-416572	Developmental Biology	6/25
+R-HSA-1362409	Metabolism	6/25
+R-HSA-2022857	Metabolism	6/25
+R-HSA-9931509	Not found	11/46
+R-HSA-5696399	DNA Repair	22/92
+R-HSA-442755	Neuronal System	27/113
+R-HSA-9033241	Protein localization	16/67
+R-HSA-5358351	Not found	37/155
+R-HSA-3000471	Vesicle-mediated transport	5/21
+R-HSA-430039	Metabolism of RNA	5/21
+R-HSA-5655862	DNA Repair	5/21
+R-HSA-9702518	Disease	5/21
+R-HSA-9690406	Not found	5/21
+R-HSA-6804114	Gene expression (Transcription)	5/21
+R-HSA-176409	Cell Cycle	15/63
+R-HSA-499943	Metabolism	19/80
+R-HSA-450531	Not found	19/80
+R-HSA-983231	Not found	46/194
+R-HSA-69190	Cell Cycle, DNA Replication	9/38
+R-HSA-9013407	Signal Transduction	9/38
+R-HSA-913709	Metabolism of proteins	18/76
+R-HSA-9007101	Vesicle-mediated transport	31/131
+R-HSA-8955332	Metabolism of proteins	13/55
+R-HSA-174154	Cell Cycle	13/55
+R-HSA-5633007	Gene expression (Transcription)	42/178
+R-HSA-162658	Cell Cycle	4/17
+R-HSA-170968	Signal Transduction	4/17
+R-HSA-389359	Immune System	4/17
+R-HSA-381033	Cellular responses to stimuli	4/17
+R-HSA-9683610	Disease	4/17
+R-HSA-1461973	Immune System	12/51
+R-HSA-948021	Metabolism of proteins	52/221
+R-HSA-176814	Cell Cycle	15/64
+R-HSA-6782210	DNA Repair	15/64
+R-HSA-1632852	Not found	37/158
+R-HSA-8941858	Gene expression (Transcription)	11/47
+R-HSA-9703648	Disease	7/30
+R-HSA-5621575	Immune System	7/30
+R-HSA-8963889	Transport of small molecules	7/30
+R-HSA-181430	Neuronal System	7/30
+R-HSA-1234174	Cellular responses to stimuli	17/73
+R-HSA-9711123	Cellular responses to stimuli	67/288
+R-HSA-9682385	Disease	10/43
+R-HSA-450408	Metabolism of RNA	10/43
+R-HSA-111933	Signal Transduction	10/43
+R-HSA-111997	Signal Transduction	10/43
+R-HSA-4086400	Signal Transduction	20/86
+R-HSA-9634597	Signal Transduction	13/56
+R-HSA-9031628	Signal Transduction	13/56
+R-HSA-9014325	Immune System	3/13
+R-HSA-2468052	Cell Cycle	3/13
+R-HSA-9027277	Signal Transduction	3/13
+R-HSA-2151209	Organelle biogenesis and maintenance	3/13
+R-HSA-451308	Neuronal System	3/13
+R-HSA-140342	Programmed Cell Death	3/13
+R-HSA-390666	Signal Transduction	3/13
+R-HSA-9020956	Immune System	3/13
+R-HSA-74749	Signal Transduction	3/13
+R-HSA-8934903	Autophagy	3/13
+R-HSA-3215018	Metabolism of proteins	3/13
+R-HSA-9761174	Developmental Biology	3/13
+R-HSA-9022702	Gene expression (Transcription)	3/13
+R-HSA-111931	Signal Transduction	6/26
+R-HSA-9668328	Cell Cycle	9/39
+R-HSA-8939243	Gene expression (Transcription)	9/39
+R-HSA-6804758	Gene expression (Transcription)	9/39
+R-HSA-1168372	Immune System	18/78
+R-HSA-9755511	Cellular responses to stimuli	39/169
+R-HSA-8986944	Gene expression (Transcription)	23/100
+R-HSA-9659379	Sensory Perception	20/87
+R-HSA-9705683	Disease	57/248
+R-HSA-9759194	Cellular responses to stimuli	31/135
+R-HSA-179419	Cell Cycle	14/61
+R-HSA-3214841	Chromatin organization	11/48
+R-HSA-447115	Immune System	22/96
+R-HSA-917937	Not found	19/83
+R-HSA-420092	Signal Transduction	8/35
+R-HSA-180024	Signal Transduction	8/35
+R-HSA-983168	Immune System	69/302
+R-HSA-3247509	Not found	58/254
+R-HSA-69580	Cell Cycle	13/57
+R-HSA-69563	Cell Cycle	13/57
+R-HSA-166662	Immune System	5/22
+R-HSA-190840	Vesicle-mediated transport	5/22
+R-HSA-176407	Cell Cycle	5/22
+R-HSA-6782135	DNA Repair	15/66
+R-HSA-4608870	Signal Transduction	12/53
+R-HSA-1489509	Signal Transduction	12/53
+R-HSA-418555	Signal Transduction	43/190
+R-HSA-5689603	Metabolism of proteins	19/84
+R-HSA-420029	Cell-Cell communication	7/31
+R-HSA-391251	Not found	23/102
+R-HSA-5610787	Signal Transduction	25/111
+R-HSA-1461957	Immune System	9/40
+R-HSA-9694516	Disease	83/369
+R-HSA-5675221	Signal Transduction	11/49
+R-HSA-5607764	Immune System	24/107
+R-HSA-69620	Cell Cycle	62/278
+R-HSA-8869496	Gene expression (Transcription)	2/9
+R-HSA-8866423	Transport of small molecules	2/9
+R-HSA-5619070	Disease	2/9
+R-HSA-9013425	Signal Transduction	2/9
+R-HSA-9818749	Cellular responses to stimuli	2/9
+R-HSA-199920	Immune System, Signal Transduction	2/9
+R-HSA-8874211	Cellular responses to stimuli	2/9
+R-HSA-9617324	Neuronal System	6/27
+R-HSA-9706574	Signal Transduction	8/36
+R-HSA-9013508	Signal Transduction	8/36
+R-HSA-9931953	Disease	10/45
+R-HSA-174084	Cell Cycle	12/54
+R-HSA-9839373	Signal Transduction	12/54
+R-HSA-2514859	Sensory Perception	12/54
+R-HSA-8878159	Gene expression (Transcription)	24/108
+R-HSA-5696398	Not found	26/117
+R-HSA-1266738	Not found	437/1968
+R-HSA-8939211	Signal Transduction	57/257
+R-HSA-388841	Immune System	61/276
+R-HSA-166658	Immune System	36/163
+R-HSA-8943724	Signal Transduction	15/68
+R-HSA-1234176	Cellular responses to stimuli	13/59
+R-HSA-111996	Signal Transduction	11/50
+R-HSA-8953897	Not found	256/1166
+R-HSA-983170	Immune System	9/41
+R-HSA-157118	Not found	57/260
+R-HSA-5689901	Metabolism of proteins	7/32
+R-HSA-210500	Neuronal System	7/32
+R-HSA-2173793	Gene expression (Transcription), Signal Transduction	14/64
+R-HSA-1834949	Immune System	17/78
+R-HSA-5576891	Not found	32/147
+R-HSA-3928664	Developmental Biology	5/23
+R-HSA-73980	Gene expression (Transcription)	5/23
+R-HSA-164378	Metabolism	5/23
+R-HSA-190872	Vesicle-mediated transport	5/23
+R-HSA-196791	Metabolism	5/23
+R-HSA-159231	Metabolism of RNA	10/46
+R-HSA-1236978	Immune System	10/46
+R-HSA-69541	Cell Cycle	10/46
+R-HSA-8953750	Gene expression (Transcription)	10/46
+R-HSA-9931269	Immune System	13/60
+R-HSA-174184	Cell Cycle	13/60
+R-HSA-5668914	Not found	97/448
+R-HSA-162588	Disease	8/37
+R-HSA-977606	Immune System	30/139
+R-HSA-5621481	Immune System	41/190
+R-HSA-4570464	Metabolism of proteins	11/51
+R-HSA-5621480	Immune System	14/65
+R-HSA-9856649	Developmental Biology	17/79
+R-HSA-381340	Developmental Biology	23/107
+R-HSA-451306	Neuronal System	3/14
+R-HSA-112308	Neuronal System	3/14
+R-HSA-9706019	Signal Transduction	3/14
+R-HSA-112409	Signal Transduction	6/28
+R-HSA-1482839	Metabolism	9/42
+R-HSA-9020591	Immune System	18/84
+R-HSA-9830369	Not found	16/75
+R-HSA-73894	Not found	81/380
+R-HSA-8948751	Signal Transduction	13/61
+R-HSA-174178	Cell Cycle	13/61
+R-HSA-913531	Immune System	86/404
+R-HSA-5696395	DNA Repair	10/47
+R-HSA-159234	Metabolism of RNA	10/47
+R-HSA-177243	Disease	10/47
+R-HSA-2262752	Not found	221/1039
+R-HSA-198725	Signal Transduction	17/80
+R-HSA-1630316	Metabolism	45/212
+R-HSA-901032	Metabolism of proteins	7/33
+R-HSA-202424	Immune System	21/99
+R-HSA-9679506	Disease	122/576
+R-HSA-3928662	Developmental Biology	11/52
+R-HSA-69236	Cell Cycle	11/52
+R-HSA-69231	Cell Cycle	11/52
+R-HSA-5683826	Not found	11/52
+R-HSA-446728	Not found	63/298
+R-HSA-72163	Metabolism of RNA	45/213
+R-HSA-372790	Not found	185/878
+R-HSA-9673767	Disease	4/19
+R-HSA-9673770	Disease	4/19
+R-HSA-8876725	Metabolism of proteins	4/19
+R-HSA-350562	Metabolism	8/38
+R-HSA-2122947	Signal Transduction	12/57
+R-HSA-1638074	Metabolism	12/57
+R-HSA-9609507	Not found	36/171
+R-HSA-421270	Cell-Cell communication	57/271
+R-HSA-72172	Metabolism of RNA	47/224
+R-HSA-69017	Cell Cycle, DNA Replication	13/62
+R-HSA-1483249	Not found	26/124
+R-HSA-195258	Signal Transduction	68/325
+R-HSA-186712	Not found	14/67
+R-HSA-8964058	Transport of small molecules	5/24
+R-HSA-392517	Immune System	5/24
+R-HSA-5627117	Signal Transduction	5/24
+R-HSA-2142688	Metabolism	5/24
+R-HSA-9694631	Disease	5/24
+R-HSA-5362768	Disease	10/48
+R-HSA-5218920	Signal Transduction	10/48
+R-HSA-9929491	Immune System	10/48
+R-HSA-5676590	Immune System	10/48
+R-HSA-390466	Metabolism of proteins	20/96
+R-HSA-69473	Cell Cycle	17/82
+R-HSA-8878171	Gene expression (Transcription)	51/246
+R-HSA-376176	Developmental Biology	46/222
+R-HSA-389957	Metabolism of proteins	6/29
+R-HSA-1793185	Metabolism	13/63
+R-HSA-9730414	Not found	48/233
+R-HSA-9619483	Neuronal System	7/34
+R-HSA-2644603	Disease	14/68
+R-HSA-2644606	Disease	14/68
+R-HSA-2894862	Disease	14/68
+R-HSA-2644602	Disease	14/68
+R-HSA-2894858	Disease	14/68
+R-HSA-156590	Metabolism	14/68
+R-HSA-418990	Cell-Cell communication	49/238
+R-HSA-3700989	Gene expression (Transcription)	100/486
+R-HSA-69202	Cell Cycle	16/78
+R-HSA-6781827	DNA Repair	17/83
+R-HSA-69242	Cell Cycle	34/166
+R-HSA-4641257	Signal Transduction	9/44
+R-HSA-2995410	Cell Cycle	18/88
+R-HSA-195721	Not found	65/318
+R-HSA-1500620	Not found	19/93
+R-HSA-5610780	Signal Transduction	10/49
+R-HSA-388396	Signal Transduction	162/795
+R-HSA-5358346	Signal Transduction	12/59
+R-HSA-1169091	Immune System	12/59
+R-HSA-2514856	Sensory Perception	12/59
+R-HSA-9692914	Disease	24/118
+R-HSA-201681	Signal Transduction	41/202
+R-HSA-112043	Signal Transduction	14/69
+R-HSA-9909396	Not found	30/148
+R-HSA-3858494	Signal Transduction	31/153
+R-HSA-174143	Cell Cycle	16/79
+R-HSA-453276	Cell Cycle	16/79
+R-HSA-5620920	Organelle biogenesis and maintenance	16/79
+R-HSA-9856651	Developmental Biology	34/168
+R-HSA-1643685	Not found	577/2854
+R-HSA-9909615	Immune System	19/94
+R-HSA-73884	Not found	20/99
+R-HSA-422356	Metabolism	22/109
+R-HSA-2559583	Cellular responses to stimuli	40/199
+R-HSA-72203	Not found	60/299
+R-HSA-196854	Not found	77/384
+R-HSA-451307	Neuronal System	1/5
+R-HSA-2206307	Disease	1/5
+R-HSA-9673766	Disease	1/5
+R-HSA-8853336	Disease	1/5
+R-HSA-8866906	Gene expression (Transcription)	1/5
+R-HSA-209563	Signal Transduction	1/5
+R-HSA-111446	Programmed Cell Death	1/5
+R-HSA-4085011	Disease	1/5
+R-HSA-9673163	Metabolism	1/5
+R-HSA-5578999	Disease	1/5
+R-HSA-5603037	Disease	1/5
+R-HSA-392023	Hemostasis	1/5
+R-HSA-5579010	Disease	1/5
+R-HSA-9673240	Disease	1/5
+R-HSA-5579004	Disease	1/5
+R-HSA-198745	Signal Transduction	1/5
+R-HSA-9909438	Disease	1/5
+R-HSA-5579007	Disease	1/5
+R-HSA-5682113	Disease	1/5
+R-HSA-427589	Transport of small molecules	1/5
+R-HSA-844623	Immune System	1/5
+R-HSA-390650	Signal Transduction	1/5
+R-HSA-9854907	Developmental Biology	1/5
+R-HSA-167060	Signal Transduction	1/5
+R-HSA-9636249	Disease	1/5
+R-HSA-9036866	Signal Transduction	1/5
+R-HSA-8931987	Gene expression (Transcription)	2/10
+R-HSA-2892245	Developmental Biology	2/10
+R-HSA-9032845	Signal Transduction	2/10
+R-HSA-203641	Metabolism	2/10
+R-HSA-72200	Metabolism of RNA	2/10
+R-HSA-8849473	Signal Transduction	2/10
+R-HSA-8964046	Transport of small molecules	2/10
+R-HSA-114516	Hemostasis	2/10
+R-HSA-1614603	Metabolism	2/10
+R-HSA-9726840	Disease	2/10
+R-HSA-5336415	Disease	2/10
+R-HSA-9686347	Disease	2/10
+R-HSA-112412	Signal Transduction	2/10
+R-HSA-8949275	Gene expression (Transcription)	2/10
+R-HSA-426117	Transport of small molecules	2/10
+R-HSA-3000497	Vesicle-mediated transport	3/15
+R-HSA-433692	Transport of small molecules	3/15
+R-HSA-68884	Cell Cycle	3/15
+R-HSA-389977	Metabolism of proteins	5/25
+R-HSA-9629569	Metabolism of proteins	5/25
+R-HSA-202430	Immune System	6/30
+R-HSA-8963898	Transport of small molecules	6/30
+R-HSA-180534	Disease	8/40
+R-HSA-165054	Disease	9/45
+R-HSA-381676	Metabolism	10/50
+R-HSA-176408	Cell Cycle	14/70
+R-HSA-8852276	Cell Cycle	14/70
+R-HSA-196071	Metabolism	15/75
+R-HSA-69656	Cell Cycle	16/80
+R-HSA-6804756	Gene expression (Transcription)	19/95
+R-HSA-163841	Metabolism of proteins	19/95
+R-HSA-381038	Cellular responses to stimuli	19/95
+R-HSA-381070	Cellular responses to stimuli	20/101
+R-HSA-69615	Cell Cycle	14/71
+R-HSA-9639288	Cellular responses to stimuli	12/61
+R-HSA-389948	Immune System	43/219
+R-HSA-5387390	Disease	10/51
+R-HSA-9018519	Signal Transduction	30/153
+R-HSA-9645723	Not found	19/97
+R-HSA-9929356	Immune System	9/46
+R-HSA-9925561	Developmental Biology	17/87
+R-HSA-75815	Cell Cycle	8/41
+R-HSA-5663213	Signal Transduction	8/41
+R-HSA-180746	Disease	8/41
+R-HSA-5205647	Autophagy	8/41
+R-HSA-901042	Metabolism of proteins	8/41
+R-HSA-349425	Cell Cycle	8/41
+R-HSA-9013694	Signal Transduction	16/82
+R-HSA-453279	Cell Cycle	32/164
+R-HSA-3371453	Cellular responses to stimuli	22/113
+R-HSA-380972	Signal Transduction	7/36
+R-HSA-5626467	Signal Transduction	7/36
+R-HSA-5619107	Disease	7/36
+R-HSA-2206281	Disease	7/36
+R-HSA-191859	Metabolism of RNA	13/67
+R-HSA-194441	Not found	13/67
+R-HSA-5693565	DNA Repair	13/67
+R-HSA-3296469	Disease	6/31
+R-HSA-2160916	Metabolism	6/31
+R-HSA-4551638	Metabolism of proteins	12/62
+R-HSA-5687128	Signal Transduction	18/93
+R-HSA-69239	Cell Cycle	23/119
+R-HSA-9006931	Not found	74/383
+R-HSA-9856530	Cellular responses to stimuli	17/88
+R-HSA-532668	Metabolism of proteins	11/57
+R-HSA-3371556	Cellular responses to stimuli	26/135
+R-HSA-9931295	Immune System	5/26
+R-HSA-450321	Immune System	5/26
+R-HSA-187577	Cell Cycle	10/52
+R-HSA-196741	Metabolism	10/52
+R-HSA-9840310	Metabolism	15/78
+R-HSA-6807070	Signal Transduction	30/156
+R-HSA-8950505	Immune System	14/73
+R-HSA-8876198	Vesicle-mediated transport	18/94
+R-HSA-5693607	DNA Repair	17/89
+R-HSA-1592230	Not found	25/131
+R-HSA-9912633	Immune System	4/21
+R-HSA-77346	Metabolism	4/21
+R-HSA-3134975	Immune System	4/21
+R-HSA-9675151	Not found	4/21
+R-HSA-8854050	Cell Cycle	8/42
+R-HSA-174113	Cell Cycle	8/42
+R-HSA-169911	Programmed Cell Death	8/42
+R-HSA-3296482	Disease	8/42
+R-HSA-9679191	Disease	32/168
+R-HSA-112316	Not found	93/489
+R-HSA-69481	Cell Cycle	27/142
+R-HSA-211733	Programmed Cell Death	7/37
+R-HSA-9909649	Immune System	14/74
+R-HSA-2559582	Cellular responses to stimuli	17/90
+R-HSA-5607761	Immune System	10/53
+R-HSA-9824272	Developmental Biology	10/53
+R-HSA-5678895	Disease	10/53
+R-HSA-400206	Metabolism	33/175
+R-HSA-8939902	Gene expression (Transcription)	13/69
+R-HSA-9793380	Developmental Biology	13/69
+R-HSA-162909	Disease	26/138
+R-HSA-2197563	Signal Transduction	3/16
+R-HSA-418890	Developmental Biology	3/16
+R-HSA-3000484	Vesicle-mediated transport	3/16
+R-HSA-8984722	Immune System	3/16
+R-HSA-8951936	Gene expression (Transcription)	3/16
+R-HSA-8934593	Gene expression (Transcription)	6/32
+R-HSA-1855183	Metabolism	6/32
+R-HSA-9820841	Developmental Biology	9/48
+R-HSA-5578775	Muscle contraction	12/64
+R-HSA-446203	Metabolism of proteins	83/443
+R-HSA-112040	Signal Transduction	14/75
+R-HSA-180585	Disease	8/43
+R-HSA-9917777	Gene expression (Transcription)	32/172
+R-HSA-69206	Cell Cycle	26/140
+R-HSA-373076	Signal Transduction	77/415
+R-HSA-76066	Gene expression (Transcription)	5/27
+R-HSA-1989781	Metabolism	32/173
+R-HSA-1474165	Not found	27/146
+R-HSA-212436	Gene expression (Transcription)	290/1573
+R-HSA-9937080	Developmental Biology	7/38
+R-HSA-5610783	Signal Transduction	9/49
+R-HSA-9609736	Neuronal System	9/49
+R-HSA-9843745	Not found	27/147
+R-HSA-15869	Not found	47/256
+R-HSA-9909648	Immune System	35/191
+R-HSA-9824443	Disease	55/301
+R-HSA-9658195	Disease	55/301
+R-HSA-111885	Signal Transduction	21/115
+R-HSA-74160	Not found	363/1990
+R-HSA-9768778	Gene expression (Transcription)	2/11
+R-HSA-9660537	Disease	2/11
+R-HSA-9927354	Immune System	2/11
+R-HSA-5652227	Metabolism	2/11
+R-HSA-3785653	Disease	2/11
+R-HSA-9726842	Disease	2/11
+R-HSA-442729	Neuronal System	2/11
+R-HSA-9013419	Signal Transduction	2/11
+R-HSA-9734207	Disease	2/11
+R-HSA-1169092	Immune System	2/11
+R-HSA-8849469	Signal Transduction	2/11
+R-HSA-8939246	Gene expression (Transcription)	2/11
+R-HSA-8939242	Gene expression (Transcription)	2/11
+R-HSA-9768759	Gene expression (Transcription)	4/22
+R-HSA-5358606	DNA Repair	4/22
+R-HSA-5358565	DNA Repair	4/22
+R-HSA-8949613	Organelle biogenesis and maintenance	6/33
+R-HSA-8866652	Metabolism of proteins	6/33
+R-HSA-264876	Metabolism of proteins	6/33
+R-HSA-4641258	Signal Transduction	8/44
+R-HSA-9029569	Signal Transduction	12/66
+R-HSA-9678108	Disease	35/194
+R-HSA-70171	Metabolism	20/111
+R-HSA-2151201	Organelle biogenesis and maintenance	16/89
+R-HSA-5628897	Gene expression (Transcription)	23/128
+R-HSA-176187	Cell Cycle	7/39
+R-HSA-4085377	Metabolism of proteins	7/39
+R-HSA-159227	Metabolism of RNA	7/39
+R-HSA-9022692	Gene expression (Transcription)	7/39
+R-HSA-9764260	Cell-Cell communication	7/39
+R-HSA-69273	Cell Cycle	7/39
+R-HSA-442742	Neuronal System	7/39
+R-HSA-8979227	Metabolism	12/67
+R-HSA-8953854	Not found	153/856
+R-HSA-76061	Gene expression (Transcription)	5/28
+R-HSA-5693571	DNA Repair	10/56
+R-HSA-73857	Not found	306/1715
+R-HSA-418594	Signal Transduction	76/428
+R-HSA-112314	Neuronal System	41/232
+R-HSA-9735804	Disease	3/17
+R-HSA-9796292	Developmental Biology	3/17
+R-HSA-174490	Disease	3/17
+R-HSA-75035	Cell Cycle	3/17
+R-HSA-6811555	Gene expression (Transcription)	3/17
+R-HSA-6793080	Metabolism of RNA	3/17
+R-HSA-442720	Neuronal System	3/17
+R-HSA-171319	Cell Cycle	6/34
+R-HSA-451326	Neuronal System	6/34
+R-HSA-5205685	Autophagy	6/34
+R-HSA-9024446	Signal Transduction	15/85
+R-HSA-163685	Not found	27/153
+R-HSA-71387	Not found	84/476
+R-HSA-196849	Metabolism	44/250
+R-HSA-157579	Cell Cycle	19/108
+R-HSA-500792	Signal Transduction	107/610
+R-HSA-170822	Metabolism	7/40
+R-HSA-159230	Metabolism of RNA	7/40
+R-HSA-8951664	Metabolism of proteins	42/241
+R-HSA-162906	Disease	43/247
+R-HSA-156711	Cell Cycle	4/23
+R-HSA-5358508	DNA Repair	4/23
+R-HSA-9831926	Developmental Biology	4/23
+R-HSA-168276	Disease	8/46
+R-HSA-5693606	DNA Repair	13/75
+R-HSA-375280	Signal Transduction	9/52
+R-HSA-69052	Cell Cycle, DNA Replication	14/81
+R-HSA-446210	Metabolism of proteins	5/29
+R-HSA-112315	Not found	59/343
+R-HSA-72702	Metabolism of proteins	11/64
+R-HSA-9764265	Cell-Cell communication	33/192
+R-HSA-9764274	Cell-Cell communication	33/192
+R-HSA-9759475	Cell-Cell communication	6/35
+R-HSA-162587	Disease	30/175
+R-HSA-190861	Vesicle-mediated transport	7/41
+R-HSA-909733	Immune System	22/129
+R-HSA-983705	Immune System	30/176
+R-HSA-73886	Not found	23/135
+R-HSA-9604323	Signal Transduction	8/47
+R-HSA-69601	Cell Cycle	9/53
+R-HSA-69613	Cell Cycle	9/53
+R-HSA-6783310	Not found	9/53
+R-HSA-432040	Transport of small molecules	9/53
+R-HSA-418346	Not found	20/118
+R-HSA-877300	Immune System	30/177
+R-HSA-1483166	Metabolism	11/65
+R-HSA-6799198	Metabolism	12/71
+R-HSA-9759476	Cell-Cell communication	36/215
+R-HSA-5660489	Cellular responses to stimuli	1/6
+R-HSA-2206285	Disease	1/6
+R-HSA-9735786	Disease	1/6
+R-HSA-9735763	Disease	1/6
+R-HSA-2644605	Disease	1/6
+R-HSA-9652169	Disease	1/6
+R-HSA-2644607	Disease	1/6
+R-HSA-9953097	Disease	1/6
+R-HSA-69200	Cell Cycle	1/6
+R-HSA-5619060	Disease	1/6
+R-HSA-390651	Signal Transduction	1/6
+R-HSA-8941333	Gene expression (Transcription)	1/6
+R-HSA-9818035	Cellular responses to stimuli	1/6
+R-HSA-111448	Programmed Cell Death	1/6
+R-HSA-193670	Signal Transduction	1/6
+R-HSA-1300645	Reproduction	1/6
+R-HSA-9007892	Immune System	1/6
+R-HSA-388479	Signal Transduction	1/6
+R-HSA-170984	Signal Transduction	2/12
+R-HSA-193692	Signal Transduction	2/12
+R-HSA-9619229	Neuronal System	2/12
+R-HSA-937042	Immune System	2/12
+R-HSA-5250968	Disease	2/12
+R-HSA-8866907	Gene expression (Transcription)	2/12
+R-HSA-9715370	Signal Transduction	2/12
+R-HSA-9768777	Gene expression (Transcription)	2/12
+R-HSA-3323169	Disease	2/12
+R-HSA-9634635	Signal Transduction	2/12
+R-HSA-442380	Transport of small molecules	2/12
+R-HSA-75072	Not found	2/12
+R-HSA-205043	Signal Transduction	3/18
+R-HSA-1663150	Metabolism of proteins	3/18
+R-HSA-804914	Transport of small molecules	3/18
+R-HSA-77348	Metabolism	3/18
+R-HSA-9764562	Cell-Cell communication	3/18
+R-HSA-174495	Disease	3/18
+R-HSA-196843	Metabolism	3/18
+R-HSA-1483115	Metabolism	3/18
+R-HSA-2032785	Gene expression (Transcription)	3/18
+R-HSA-9013418	Signal Transduction	4/24
+R-HSA-192456	Digestion and absorption	4/24
+R-HSA-888590	Neuronal System	6/36
+R-HSA-3301854	Cell Cycle	7/42
+R-HSA-5423646	Metabolism	8/48
+R-HSA-5339562	Disease	10/60
+R-HSA-72662	Metabolism of proteins	11/66
+R-HSA-72202	Metabolism of RNA	15/90
+R-HSA-2173782	Not found	28/168
+R-HSA-212165	Not found	57/343
+R-HSA-9010553	Developmental Biology	28/170
+R-HSA-1221632	Cell Cycle, Reproduction	10/61
+R-HSA-69306	Not found	28/171
+R-HSA-5610785	Signal Transduction	8/49
+R-HSA-9932298	Not found	8/49
+R-HSA-749476	Gene expression (Transcription)	7/43
+R-HSA-3232142	Metabolism of proteins	7/43
+R-HSA-74158	Gene expression (Transcription)	7/43
+R-HSA-69205	Cell Cycle	7/43
+R-HSA-5619084	Disease	14/86
+R-HSA-162599	Disease	26/160
+R-HSA-389958	Metabolism of proteins	6/37
+R-HSA-399719	Neuronal System	6/37
+R-HSA-1855196	Metabolism	6/37
+R-HSA-1855229	Metabolism	6/37
+R-HSA-2454202	Immune System	36/222
+R-HSA-9824446	Disease	186/1148
+R-HSA-416476	Signal Transduction	46/284
+R-HSA-351202	Metabolism	11/68
+R-HSA-5601884	Gene expression (Transcription)	5/31
+R-HSA-9839394	Signal Transduction	5/31
+R-HSA-203927	Gene expression (Transcription)	5/31
+R-HSA-3214842	Chromatin organization	5/31
+R-HSA-1187000	Not found	5/31
+R-HSA-72649	Metabolism of proteins	10/62
+R-HSA-5663205	Not found	275/1712
+R-HSA-70326	Metabolism	21/131
+R-HSA-1362277	Cell Cycle	4/25
+R-HSA-5620922	Organelle biogenesis and maintenance	4/25
+R-HSA-196807	Metabolism	12/75
+R-HSA-8956321	Metabolism	11/69
+R-HSA-2559580	Cellular responses to stimuli	18/113
+R-HSA-6805567	Not found	36/226
+R-HSA-180910	Disease	7/44
+R-HSA-9762114	Cellular responses to stimuli	7/44
+R-HSA-196757	Metabolism	7/44
+R-HSA-983712	Transport of small molecules	33/208
+R-HSA-1222556	Immune System	13/82
+R-HSA-73780	Gene expression (Transcription)	3/19
+R-HSA-174430	Cell Cycle	3/19
+R-HSA-73942	Not found	3/19
+R-HSA-9857492	Metabolism of proteins	3/19
+R-HSA-196780	Metabolism	3/19
+R-HSA-9755779	Disease	3/19
+R-HSA-446353	Cell-Cell communication	3/19
+R-HSA-9701898	Signal Transduction	3/19
+R-HSA-4791275	Disease	6/38
+R-HSA-1614635	Metabolism	15/95
+R-HSA-9703465	Disease	5/32
+R-HSA-9615933	Cell Cycle	5/32
+R-HSA-400042	Metabolism	5/32
+R-HSA-3295583	Transport of small molecules	5/32
+R-HSA-1430728	Not found	581/3764
+R-HSA-164843	Disease	2/13
+R-HSA-111932	Signal Transduction	2/13
+R-HSA-6803544	Immune System	2/13
+R-HSA-6799990	Immune System	2/13
+R-HSA-9664873	Autophagy	2/13
+R-HSA-8964208	Metabolism	4/26
+R-HSA-162594	Disease	4/26
+R-HSA-9824594	Developmental Biology	4/26
+R-HSA-1855170	Metabolism	6/39
+R-HSA-399721	Neuronal System	6/39
+R-HSA-2142691	Metabolism	8/52
+R-HSA-9707564	Cellular responses to stimuli	14/91
+R-HSA-382556	Not found	17/111
+R-HSA-912446	Cell Cycle, Reproduction	9/59
+R-HSA-71336	Metabolism	7/46
+R-HSA-167243	Disease	5/33
+R-HSA-167238	Disease	5/33
+R-HSA-6796648	Gene expression (Transcription)	13/86
+R-HSA-1483255	Metabolism	17/113
+R-HSA-9634600	Metabolism	3/20
+R-HSA-9754706	Not found	3/20
+R-HSA-2485179	Sensory Perception	3/20
+R-HSA-975577	Metabolism of proteins	3/20
+R-HSA-5099900	Signal Transduction	3/20
+R-HSA-163359	Metabolism	6/40
+R-HSA-199220	Metabolism	6/40
+R-HSA-189483	Metabolism	6/40
+R-HSA-112382	Gene expression (Transcription)	9/60
+R-HSA-4085001	Metabolism of proteins	10/67
+R-HSA-9854311	Metabolism	7/47
+R-HSA-975576	Metabolism of proteins	7/47
+R-HSA-176033	Disease	7/47
+R-HSA-438066	Neuronal System	4/27
+R-HSA-2995383	Cell Cycle	4/27
+R-HSA-193048	Metabolism	4/27
+R-HSA-9755088	Not found	4/27
+R-HSA-175474	Disease	4/27
+R-HSA-5627123	Signal Transduction	4/27
+R-HSA-9825892	Developmental Biology	4/27
+R-HSA-72165	Metabolism of RNA	8/54
+R-HSA-5663084	Disease	12/81
+R-HSA-75955	Gene expression (Transcription)	9/61
+R-HSA-167287	Disease	5/34
+R-HSA-167290	Disease	5/34
+R-HSA-8850843	Metabolism	5/34
+R-HSA-73614	Metabolism	5/34
+R-HSA-9845323	Gene expression (Transcription)	10/68
+R-HSA-2142845	Metabolism	6/41
+R-HSA-1483191	Metabolism	8/55
+R-HSA-8936459	Gene expression (Transcription)	11/76
+R-HSA-190374	Signal Transduction	1/7
+R-HSA-9022535	Disease	1/7
+R-HSA-9918442	Disease	1/7
+R-HSA-8866376	Developmental Biology	1/7
+R-HSA-165158	Signal Transduction	1/7
+R-HSA-8849472	Signal Transduction	1/7
+R-HSA-5250989	Disease	1/7
+R-HSA-5624138	Organelle biogenesis and maintenance	1/7
+R-HSA-8849474	Signal Transduction	1/7
+R-HSA-9818026	Cellular responses to stimuli	1/7
+R-HSA-8941284	Gene expression (Transcription)	1/7
+R-HSA-8849468	Signal Transduction	1/7
+R-HSA-9759811	Cell-Cell communication	2/14
+R-HSA-5467348	Disease	2/14
+R-HSA-5467340	Disease	2/14
+R-HSA-5467337	Disease	2/14
+R-HSA-71032	Metabolism	2/14
+R-HSA-4839744	Disease	2/14
+R-HSA-9645460	Immune System	2/14
+R-HSA-196819	Metabolism	2/14
+R-HSA-9754560	Disease	2/14
+R-HSA-77595	Metabolism of RNA	3/21
+R-HSA-9931521	Not found	3/21
+R-HSA-5576893	Muscle contraction	3/21
+R-HSA-77288	Metabolism	3/21
+R-HSA-975110	Immune System	3/21
+R-HSA-399997	Metabolism	3/21
+R-HSA-5661270	Metabolism	3/21
+R-HSA-5652084	Metabolism	4/28
+R-HSA-975578	Metabolism of proteins	4/28
+R-HSA-168799	Disease	4/28
+R-HSA-71384	Metabolism	4/28
+R-HSA-2559585	Cellular responses to stimuli	6/42
+R-HSA-9683701	Disease	7/49
+R-HSA-2559586	Cellular responses to stimuli	10/70
+R-HSA-211000	Not found	17/119
+R-HSA-6791226	Metabolism of RNA	27/189
+R-HSA-1483257	Metabolism	45/315
+R-HSA-9711097	Cellular responses to stimuli	25/176
+R-HSA-2672351	Transport of small molecules	17/120
+R-HSA-9842860	Gene expression (Transcription)	16/113
+R-HSA-9954709	Metabolism of proteins	15/106
+R-HSA-195253	Signal Transduction	11/78
+R-HSA-9764560	Cell-Cell communication	11/78
+R-HSA-8935690	Digestion and absorption	9/64
+R-HSA-69002	DNA Replication	17/121
+R-HSA-8868773	Metabolism of RNA	29/207
+R-HSA-379716	Metabolism of proteins	7/50
+R-HSA-189445	Not found	11/79
+R-HSA-68962	Cell Cycle, DNA Replication	5/36
+R-HSA-76046	Gene expression (Transcription)	5/36
+R-HSA-9933387	Not found	5/36
+R-HSA-2980766	Cell Cycle	9/65
+R-HSA-72737	Metabolism of proteins	18/130
+R-HSA-72613	Metabolism of proteins	18/130
+R-HSA-9758941	Not found	23/167
+R-HSA-1660517	Metabolism	3/22
+R-HSA-209905	Metabolism	3/22
+R-HSA-5210891	Disease	3/22
+R-HSA-9827857	Reproduction	3/22
+R-HSA-2173796	Gene expression (Transcription), Signal Transduction	6/44
+R-HSA-159236	Metabolism of RNA	11/81
+R-HSA-4086398	Signal Transduction	11/81
+R-HSA-9818564	Gene expression (Transcription)	19/140
+R-HSA-9851695	Gene expression (Transcription)	19/140
+R-HSA-9841922	Gene expression (Transcription)	19/140
+R-HSA-9662851	Disease	26/192
+R-HSA-9664433	Disease	26/192
+R-HSA-5339716	Disease	2/15
+R-HSA-162592	Disease	2/15
+R-HSA-9623433	Signal Transduction	2/15
+R-HSA-4839735	Disease	2/15
+R-HSA-202670	Immune System, Signal Transduction	2/15
+R-HSA-4839748	Disease	2/15
+R-HSA-418359	Hemostasis	2/15
+R-HSA-9818028	Cellular responses to stimuli	2/15
+R-HSA-9683673	Disease	2/15
+R-HSA-9694719	Disease	2/15
+R-HSA-9836573	Not found	4/30
+R-HSA-74217	Metabolism	6/45
+R-HSA-9958790	Transport of small molecules	6/45
+R-HSA-8866654	Metabolism of proteins	8/60
+R-HSA-72766	Metabolism of proteins	60/450
+R-HSA-8852135	Metabolism of proteins	11/83
+R-HSA-9660821	Disease	7/53
+R-HSA-110330	DNA Repair	5/38
+R-HSA-1538133	Cell Cycle	5/38
+R-HSA-72312	Not found	33/252
+R-HSA-416993	Neuronal System	3/23
+R-HSA-418217	Signal Transduction	3/23
+R-HSA-500657	Neuronal System	3/23
+R-HSA-9679504	Disease	3/23
+R-HSA-167200	Disease	6/46
+R-HSA-9648002	Signal Transduction	6/46
+R-HSA-445717	Not found	9/69
+R-HSA-8939236	Gene expression (Transcription)	12/92
+R-HSA-6781823	DNA Repair	7/54
+R-HSA-168274	Disease	7/54
+R-HSA-9694635	Disease	11/85
+R-HSA-446219	Metabolism of proteins	19/147
+R-HSA-1660516	Metabolism	4/31
+R-HSA-2474795	Disease	4/31
+R-HSA-9675143	Not found	4/31
+R-HSA-2453864	Disease	4/31
+R-HSA-1268020	Not found	9/70
+R-HSA-6784531	Metabolism of RNA	9/70
+R-HSA-1660499	Metabolism	9/70
+R-HSA-397795	Signal Transduction	5/39
+R-HSA-9733709	Not found	5/39
+R-HSA-1912422	Signal Transduction	16/125
+R-HSA-167152	Disease	6/47
+R-HSA-167169	Disease	6/47
+R-HSA-167246	Disease	6/47
+R-HSA-9772573	Disease	13/102
+R-HSA-9664407	Disease	20/157
+R-HSA-9664422	Disease	20/157
+R-HSA-9664417	Disease	20/157
+R-HSA-3214815	Chromatin organization	8/63
+R-HSA-2426168	Metabolism	9/71
+R-HSA-6790901	Metabolism of RNA	9/71
+R-HSA-8963743	Not found	9/71
+R-HSA-71291	Not found	81/639
+R-HSA-382551	Not found	127/1002
+R-HSA-5625740	Signal Transduction	10/79
+R-HSA-5579029	Disease	11/87
+R-HSA-68867	DNA Replication	13/103
+R-HSA-1483206	Metabolism	28/222
+R-HSA-182218	Disease	1/8
+R-HSA-187706	Signal Transduction	1/8
+R-HSA-9017802	Signal Transduction	1/8
+R-HSA-176417	Cell Cycle	1/8
+R-HSA-9022537	Disease	1/8
+R-HSA-3359467	Disease	1/8
+R-HSA-5635851	Signal Transduction	1/8
+R-HSA-6791465	Disease	1/8
+R-HSA-165160	Signal Transduction	1/8
+R-HSA-109703	Signal Transduction	1/8
+R-HSA-193681	Signal Transduction	1/8
+R-HSA-8937144	Metabolism	1/8
+R-HSA-5674499	Signal Transduction	1/8
+R-HSA-3065676	Metabolism of proteins	1/8
+R-HSA-427652	Transport of small molecules	1/8
+R-HSA-446388	Cell-Cell communication	1/8
+R-HSA-9683683	Disease	1/8
+R-HSA-9694493	Disease	1/8
+R-HSA-163358	Metabolism	1/8
+R-HSA-8935964	Gene expression (Transcription)	1/8
+R-HSA-4839743	Disease	2/16
+R-HSA-5358747	Disease	2/16
+R-HSA-5358749	Disease	2/16
+R-HSA-5358752	Disease	2/16
+R-HSA-5358751	Disease	2/16
+R-HSA-8941856	Gene expression (Transcription)	2/16
+R-HSA-73943	DNA Repair	2/16
+R-HSA-446205	Metabolism of proteins	2/16
+R-HSA-9005895	Disease	2/16
+R-HSA-9697154	Disease	2/16
+R-HSA-9005891	Disease	2/16
+R-HSA-193144	Metabolism	2/16
+R-HSA-167242	Disease	3/24
+R-HSA-9834899	Developmental Biology	3/24
+R-HSA-9913635	Not found	3/24
+R-HSA-9637687	Disease	4/32
+R-HSA-9022699	Gene expression (Transcription)	4/32
+R-HSA-9619665	Developmental Biology	5/40
+R-HSA-168271	Disease	6/48
+R-HSA-9725371	Disease	7/56
+R-HSA-72706	Metabolism of proteins	15/120
+R-HSA-1660662	Metabolism	17/137
+R-HSA-2871809	Immune System	16/129
+R-HSA-77289	Metabolism	13/105
+R-HSA-556833	Not found	185/1509
+R-HSA-9948299	Metabolism of proteins	19/155
+R-HSA-6814122	Metabolism of proteins	5/41
+R-HSA-5365859	Signal Transduction	5/41
+R-HSA-110328	DNA Repair	5/41
+R-HSA-674695	Gene expression (Transcription)	10/82
+R-HSA-1483213	Metabolism	4/33
+R-HSA-927802	Not found	15/124
+R-HSA-975957	Metabolism of RNA	15/124
+R-HSA-2871796	Immune System	15/124
+R-HSA-71403	Metabolism	10/83
+R-HSA-9909620	Immune System	3/25
+R-HSA-9823730	Developmental Biology	3/25
+R-HSA-163210	Metabolism	3/25
+R-HSA-71288	Metabolism	3/25
+R-HSA-73762	Gene expression (Transcription)	6/50
+R-HSA-1912408	Signal Transduction	12/100
+R-HSA-68875	Cell Cycle	16/134
+R-HSA-2029480	Immune System	23/193
+R-HSA-2408508	Metabolism	5/42
+R-HSA-8949664	Transport of small molecules	2/17
+R-HSA-170660	Signal Transduction	2/17
+R-HSA-351200	Metabolism	2/17
+R-HSA-167158	Disease	4/34
+R-HSA-113418	Gene expression (Transcription)	4/34
+R-HSA-9637690	Disease	6/51
+R-HSA-379724	Metabolism of proteins	8/68
+R-HSA-2142753	Metabolism	20/170
+R-HSA-72187	Metabolism of RNA	7/60
+R-HSA-68949	Cell Cycle, DNA Replication	7/60
+R-HSA-156827	Metabolism of proteins	14/120
+R-HSA-983695	Immune System	12/103
+R-HSA-383280	Gene expression (Transcription)	10/86
+R-HSA-168325	Disease	8/69
+R-HSA-9636383	Disease	3/26
+R-HSA-198753	Immune System, Signal Transduction	3/26
+R-HSA-9819196	Developmental Biology	3/26
+R-HSA-3214858	Chromatin organization	6/52
+R-HSA-8963691	Metabolism	5/44
+R-HSA-1428517	Not found	41/361
+R-HSA-9664323	Disease	16/141
+R-HSA-9748784	Not found	27/238
+R-HSA-168333	Disease	6/53
+R-HSA-9633012	Cellular responses to stimuli	13/115
+R-HSA-73929	DNA Repair	7/62
+R-HSA-5619115	Not found	30/267
+R-HSA-611105	Metabolism	22/197
+R-HSA-177539	Disease	1/9
+R-HSA-3359469	Disease	1/9
+R-HSA-5263617	Metabolism	1/9
+R-HSA-5653890	Metabolism	1/9
+R-HSA-5250981	Disease	1/9
+R-HSA-5250955	Disease	1/9
+R-HSA-2980767	Cell Cycle	1/9
+R-HSA-434313	Metabolism	1/9
+R-HSA-480985	Metabolism of proteins	1/9
+R-HSA-8951671	Gene expression (Transcription)	1/9
+R-HSA-175567	Disease	1/9
+R-HSA-210746	Developmental Biology	1/9
+R-HSA-164944	Disease	1/9
+R-HSA-1855191	Metabolism	2/18
+R-HSA-9018681	Metabolism	2/18
+R-HSA-77350	Metabolism	2/18
+R-HSA-77310	Metabolism	2/18
+R-HSA-6814848	Metabolism	2/18
+R-HSA-9023661	Metabolism	2/18
+R-HSA-9856872	Metabolism	2/18
+R-HSA-435354	Transport of small molecules	2/18
+R-HSA-8949215	Not found	3/27
+R-HSA-194002	Metabolism	3/27
+R-HSA-456926	Hemostasis	4/36
+R-HSA-112311	Neuronal System	4/36
+R-HSA-202131	Not found	5/45
+R-HSA-73927	DNA Repair	5/45
+R-HSA-72695	Metabolism of proteins	6/54
+R-HSA-9753281	Not found	7/63
+R-HSA-936837	Transport of small molecules	8/72
+R-HSA-112310	Neuronal System	11/99
+R-HSA-8956319	Metabolism	16/144
+R-HSA-166663	Immune System	14/127
+R-HSA-5368286	Metabolism of proteins	12/109
+R-HSA-9816359	Not found	15/137
+R-HSA-446193	Metabolism of proteins	19/175
+R-HSA-156580	Metabolism	28/259
+R-HSA-2029482	Immune System	17/158
+R-HSA-8957322	Metabolism	37/344
+R-HSA-8978868	Metabolism	46/428
+R-HSA-6803529	Signal Transduction	3/28
+R-HSA-3238698	Signal Transduction	3/28
+R-HSA-76071	Gene expression (Transcription)	3/28
+R-HSA-9857377	Developmental Biology	3/28
+R-HSA-9694676	Disease	3/28
+R-HSA-70263	Metabolism	6/56
+R-HSA-3371568	Cellular responses to stimuli	5/47
+R-HSA-9843743	Developmental Biology	5/47
+R-HSA-9844594	Developmental Biology	5/47
+R-HSA-71240	Metabolism	5/47
+R-HSA-168255	Disease	21/198
+R-HSA-8948700	Signal Transduction	2/19
+R-HSA-170670	Neuronal System, Signal Transduction	2/19
+R-HSA-196299	Signal Transduction	2/19
+R-HSA-77352	Metabolism	2/19
+R-HSA-9735871	Disease	2/19
+R-HSA-8941413	Immune System	2/19
+R-HSA-2142712	Metabolism	2/19
+R-HSA-5676934	Not found	2/19
+R-HSA-9823739	Developmental Biology	2/19
+R-HSA-2871837	Immune System	17/162
+R-HSA-9824439	Disease	43/411
+R-HSA-9694548	Disease	5/48
+R-HSA-8943723	Signal Transduction	3/29
+R-HSA-77075	Gene expression (Transcription)	3/29
+R-HSA-167160	Disease	3/29
+R-HSA-392451	Signal Transduction	3/29
+R-HSA-1855167	Metabolism	3/29
+R-HSA-400451	Metabolism	3/29
+R-HSA-1369062	Transport of small molecules	3/29
+R-HSA-74182	Metabolism	3/29
+R-HSA-9937008	Not found	3/29
+R-HSA-9018682	Metabolism	3/29
+R-HSA-9748787	Not found	6/58
+R-HSA-1655829	Metabolism	9/87
+R-HSA-5619507	Not found	12/116
+R-HSA-5617472	Developmental Biology	12/116
+R-HSA-9764725	Cell-Cell communication	7/68
+R-HSA-5609975	Disease	4/39
+R-HSA-189451	Metabolism	5/49
+R-HSA-3371571	Cellular responses to stimuli	6/59
+R-HSA-156584	Metabolism	6/59
+R-HSA-70895	Metabolism	6/59
+R-HSA-73856	Gene expression (Transcription)	7/69
+R-HSA-964827	Metabolism of proteins	1/10
+R-HSA-162791	Metabolism of proteins	1/10
+R-HSA-8932506	Metabolism of proteins	1/10
+R-HSA-5619108	Disease	1/10
+R-HSA-5576890	Muscle contraction	1/10
+R-HSA-177162	Metabolism	1/10
+R-HSA-9031528	Signal Transduction	1/10
+R-HSA-163754	Metabolism	1/10
+R-HSA-9026762	Metabolism	1/10
+R-HSA-163767	Metabolism	1/10
+R-HSA-3371599	Disease	1/10
+R-HSA-8951430	Gene expression (Transcription)	1/10
+R-HSA-9022707	Gene expression (Transcription)	1/10
+R-HSA-9708530	Cellular responses to stimuli	2/20
+R-HSA-9603798	Not found	2/20
+R-HSA-9678110	Disease	2/20
+R-HSA-9733458	Disease	2/20
+R-HSA-70350	Metabolism	2/20
+R-HSA-71262	Metabolism	2/20
+R-HSA-434316	Metabolism	2/20
+R-HSA-6782861	Metabolism of RNA	2/20
+R-HSA-210744	Developmental Biology	2/20
+R-HSA-389960	Metabolism of proteins	3/30
+R-HSA-418592	Hemostasis	3/30
+R-HSA-9865881	Metabolism	3/30
+R-HSA-75067	Not found	3/30
+R-HSA-70921	Metabolism	3/30
+R-HSA-9768727	Cell-Cell communication	4/40
+R-HSA-4090294	Metabolism of proteins	4/40
+R-HSA-400508	Metabolism of proteins	5/50
+R-HSA-110329	DNA Repair	5/50
+R-HSA-73928	DNA Repair	5/50
+R-HSA-5578749	Gene expression (Transcription)	8/80
+R-HSA-74259	Metabolism	8/80
+R-HSA-428157	Metabolism	22/220
+R-HSA-211859	Not found	54/544
+R-HSA-5419276	Metabolism of proteins	12/121
+R-HSA-73621	Metabolism	5/51
+R-HSA-9843970	Gene expression (Transcription)	4/41
+R-HSA-9754678	Disease	6/62
+R-HSA-5368287	Metabolism of proteins	15/155
+R-HSA-9937383	Metabolism of proteins	11/114
+R-HSA-156581	Metabolism	5/52
+R-HSA-400511	Metabolism of proteins	2/21
+R-HSA-6787450	Metabolism of RNA	2/21
+R-HSA-70370	Metabolism	2/21
+R-HSA-9027307	Metabolism	2/21
+R-HSA-418597	Signal Transduction	6/63
+R-HSA-72306	Not found	18/189
+R-HSA-6807505	Gene expression (Transcription)	9/95
+R-HSA-6782315	Metabolism of RNA	7/74
+R-HSA-774815	Cell Cycle	5/53
+R-HSA-606279	Cell Cycle	5/53
+R-HSA-1614558	Metabolism	5/53
+R-HSA-70635	Metabolism	3/32
+R-HSA-9865118	Disease	3/32
+R-HSA-209776	Metabolism	6/64
+R-HSA-5389840	Metabolism of proteins	10/107
+R-HSA-9845576	Not found	4/43
+R-HSA-168273	Disease	16/173
+R-HSA-167172	Disease	7/76
+R-HSA-112126	DNA Repair	1/11
+R-HSA-111995	Signal Transduction	1/11
+R-HSA-8932504	Metabolism of proteins	1/11
+R-HSA-211957	Metabolism	1/11
+R-HSA-5250958	Disease	1/11
+R-HSA-9958517	Transport of small molecules	1/11
+R-HSA-390696	Signal Transduction	1/11
+R-HSA-211916	Metabolism	2/22
+R-HSA-3229121	Disease	2/22
+R-HSA-1614517	Metabolism	2/22
+R-HSA-9020265	Metabolism	2/22
+R-HSA-2408550	Metabolism	2/22
+R-HSA-2142770	Metabolism	2/22
+R-HSA-4641262	Signal Transduction	3/33
+R-HSA-73863	Gene expression (Transcription)	3/33
+R-HSA-9759218	Metabolism	3/33
+R-HSA-9828806	Disease	3/33
+R-HSA-110331	DNA Repair	4/44
+R-HSA-5250941	Gene expression (Transcription)	8/88
+R-HSA-2046106	Metabolism	4/45
+R-HSA-427413	Gene expression (Transcription)	7/79
+R-HSA-9757110	Not found	3/34
+R-HSA-5362517	Signal Transduction	6/68
+R-HSA-2142670	Metabolism	2/23
+R-HSA-381771	Metabolism of proteins	4/46
+R-HSA-3781860	Disease	4/46
+R-HSA-211976	Metabolism	6/69
+R-HSA-5619102	Disease	16/185
+R-HSA-9749641	Not found	7/81
+R-HSA-72086	Not found	3/35
+R-HSA-209968	Metabolism	3/35
+R-HSA-418360	Hemostasis	3/35
+R-HSA-9616222	Not found	6/70
+R-HSA-73779	Gene expression (Transcription)	4/47
+R-HSA-9670095	Cell Cycle	4/47
+R-HSA-8868766	Metabolism of RNA	4/47
+R-HSA-72689	Metabolism of proteins	9/106
+R-HSA-1799339	Metabolism of proteins	10/119
+R-HSA-176974	Cell Cycle, DNA Replication	1/12
+R-HSA-2465910	Cell Cycle	1/12
+R-HSA-379398	Neuronal System	1/12
+R-HSA-9013700	Signal Transduction	1/12
+R-HSA-916853	Neuronal System	1/12
+R-HSA-450520	Metabolism of RNA	1/12
+R-HSA-201688	Signal Transduction	1/12
+R-HSA-163680	Metabolism	1/12
+R-HSA-9911233	Signal Transduction	1/12
+R-HSA-8853383	Metabolism	1/12
+R-HSA-9818032	Cellular responses to stimuli	1/12
+R-HSA-156587	Metabolism	2/24
+R-HSA-159424	Metabolism	2/24
+R-HSA-1834941	Immune System	2/24
+R-HSA-1474151	Metabolism	3/36
+R-HSA-5690714	Immune System	6/72
+R-HSA-70268	Metabolism	8/96
+R-HSA-2408522	Metabolism	15/182
+R-HSA-167162	Disease	4/49
+R-HSA-167161	Disease	4/49
+R-HSA-75953	Gene expression (Transcription)	4/49
+R-HSA-9609646	Disease	22/270
+R-HSA-8963693	Metabolism	3/37
+R-HSA-3322077	Metabolism	2/25
+R-HSA-77111	Metabolism	2/25
+R-HSA-9954714	Metabolism of proteins	8/100
+R-HSA-975956	Metabolism of RNA	8/101
+R-HSA-1296065	Neuronal System	3/38
+R-HSA-73776	Gene expression (Transcription)	4/51
+R-HSA-2029481	Immune System	8/103
+R-HSA-211945	Metabolism	23/298
+R-HSA-173107	Disease	1/13
+R-HSA-9858328	Metabolism	1/13
+R-HSA-68952	Cell Cycle, DNA Replication	1/13
+R-HSA-390450	Metabolism of proteins	1/13
+R-HSA-198203	Signal Transduction	1/13
+R-HSA-5221030	Gene expression (Transcription)	1/13
+R-HSA-379397	Neuronal System	1/13
+R-HSA-380612	Neuronal System	1/13
+R-HSA-141334	Metabolism	1/13
+R-HSA-428359	Not found	1/13
+R-HSA-426048	Hemostasis, Signal Transduction	1/13
+R-HSA-202040	Signal Transduction	2/26
+R-HSA-9939291	Metabolism of proteins	2/26
+R-HSA-9018896	Metabolism	2/26
+R-HSA-159418	Metabolism	3/39
+R-HSA-75105	Metabolism	6/78
+R-HSA-201722	Signal Transduction	5/66
+R-HSA-76042	Gene expression (Transcription)	4/53
+R-HSA-77286	Metabolism	4/53
+R-HSA-2453902	Sensory Perception	4/53
+R-HSA-5223345	Not found	3/40
+R-HSA-9609690	Disease	16/215
+R-HSA-947581	Metabolism	2/27
+R-HSA-189085	Digestion and absorption	2/27
+R-HSA-9861718	Metabolism	4/54
+R-HSA-9635486	Disease	10/135
+R-HSA-977443	Neuronal System	5/68
+R-HSA-1660661	Metabolism	5/68
+R-HSA-203615	Metabolism	3/41
+R-HSA-392518	Hemostasis	3/41
+R-HSA-2393930	Metabolism	3/41
+R-HSA-425397	Transport of small molecules	6/82
+R-HSA-2046104	Metabolism	4/55
+R-HSA-8932505	Metabolism of proteins	1/14
+R-HSA-9832991	Developmental Biology	1/14
+R-HSA-192814	Disease	1/14
+R-HSA-177135	Metabolism	1/14
+R-HSA-77108	Metabolism	1/14
+R-HSA-425381	Transport of small molecules	1/14
+R-HSA-9635465	Disease	1/14
+R-HSA-163765	Metabolism	1/14
+R-HSA-9018676	Metabolism	2/28
+R-HSA-425410	Transport of small molecules	4/56
+R-HSA-73854	Gene expression (Transcription)	6/84
+R-HSA-389661	Metabolism	4/57
+R-HSA-3371511	Cellular responses to stimuli	3/43
+R-HSA-73864	Not found	6/86
+R-HSA-191273	Metabolism	6/86
+R-HSA-2162123	Metabolism	4/58
+R-HSA-156842	Metabolism of proteins	7/102
+R-HSA-9610379	Disease	12/175
+R-HSA-1296072	Neuronal System	3/44
+R-HSA-71064	Metabolism	3/44
+R-HSA-390247	Metabolism	3/44
+R-HSA-166786	Immune System	8/118
+R-HSA-9640148	Disease	15/222
+R-HSA-9018677	Metabolism	6/89
+R-HSA-9931512	Circadian clock	1/15
+R-HSA-5693548	DNA Repair	1/15
+R-HSA-168330	Disease	1/15
+R-HSA-113501	Cell Cycle	1/15
+R-HSA-180689	Disease	1/15
+R-HSA-73772	Gene expression (Transcription)	4/60
+R-HSA-9954716	Metabolism of proteins	7/105
+R-HSA-72764	Metabolism of proteins	7/106
+R-HSA-2168880	Vesicle-mediated transport	7/106
+R-HSA-9820965	Disease	3/46
+R-HSA-390918	Metabolism	6/92
+R-HSA-8978934	Metabolism	5/79
+R-HSA-4641265	Signal Transduction	1/16
+R-HSA-177128	Metabolism	1/16
+R-HSA-380615	Neuronal System	1/16
+R-HSA-8983711	Immune System	1/16
+R-HSA-1660514	Metabolism	2/32
+R-HSA-156902	Metabolism of proteins	6/97
+R-HSA-192823	Disease	7/114
+R-HSA-171306	Cell Cycle	2/33
+R-HSA-83936	Transport of small molecules	2/33
+R-HSA-193807	Metabolism	2/33
+R-HSA-991365	Neuronal System	3/50
+R-HSA-977444	Neuronal System	3/50
+R-HSA-211897	Metabolism	11/185
+R-HSA-9853506	Metabolism	1/17
+R-HSA-1222449	Disease	1/17
+R-HSA-9033807	Metabolism	1/17
+R-HSA-9029558	Signal Transduction	1/17
+R-HSA-1482883	Metabolism	1/17
+R-HSA-75876	Metabolism	3/51
+R-HSA-9955298	Transport of small molecules	5/86
+R-HSA-9018679	Metabolism	2/35
+R-HSA-2730905	Immune System	6/107
+R-HSA-1296071	Not found	6/107
+R-HSA-8963896	Transport of small molecules	1/18
+R-HSA-964739	Metabolism of proteins	1/18
+R-HSA-173599	Metabolism	1/18
+R-HSA-1482798	Metabolism	1/18
+R-HSA-425407	Not found	23/418
+R-HSA-9709957	Not found	69/1258
+R-HSA-2408557	Metabolism	6/112
+R-HSA-3270619	Immune System	1/19
+R-HSA-8964315	Signal Transduction	1/19
+R-HSA-379401	Neuronal System	1/19
+R-HSA-8931838	Metabolism of proteins	2/38
+R-HSA-9864848	Metabolism	3/59
+R-HSA-5250913	Gene expression (Transcription)	4/79
+R-HSA-2142816	Metabolism	1/20
+R-HSA-168275	Disease	1/20
+R-HSA-209931	Metabolism	1/20
+R-HSA-2187335	Sensory Perception	1/20
+R-HSA-166187	Metabolism	1/20
+R-HSA-193993	Metabolism	1/20
+R-HSA-1362300	Cell Cycle	1/20
+R-HSA-9664420	Disease	1/20
+R-HSA-9673324	Disease	1/20
+R-HSA-8964539	Metabolism	2/40
+R-HSA-5250924	Gene expression (Transcription)	3/61
+R-HSA-8956320	Metabolism	3/61
+R-HSA-194068	Metabolism	6/122
+R-HSA-9735869	Disease	2/41
+R-HSA-8964616	Signal Transduction	1/21
+R-HSA-6783984	Metabolism	1/21
+R-HSA-432047	Transport of small molecules	1/21
+R-HSA-1483148	Metabolism	1/21
+R-HSA-196783	Metabolism	1/21
+R-HSA-5660526	Not found	1/21
+R-HSA-2029485	Immune System	6/129
+R-HSA-139853	Hemostasis	1/22
+R-HSA-6787639	Metabolism of proteins	1/22
+R-HSA-2142789	Metabolism	2/44
+R-HSA-4419969	Cell Cycle	1/23
+R-HSA-8963684	Metabolism	1/23
+R-HSA-2142700	Metabolism	1/23
+R-HSA-9026395	Metabolism	1/23
+R-HSA-9018678	Metabolism	7/161
+R-HSA-8982491	Metabolism	2/47
+R-HSA-392851	Hemostasis	1/24
+R-HSA-500753	Metabolism	1/24
+R-HSA-113510	Cell Cycle	1/24
+R-HSA-140179	Metabolism	1/24
+R-HSA-73817	Metabolism	2/48
+R-HSA-9821002	Developmental Biology	2/48
+R-HSA-211981	Metabolism	3/72
+R-HSA-5662702	Metabolism	1/25
+R-HSA-193368	Metabolism	3/75
+R-HSA-392170	Hemostasis	1/26
+R-HSA-196836	Metabolism	1/26
+R-HSA-9843940	Gene expression (Transcription)	3/78
+R-HSA-211979	Metabolism	1/27
+R-HSA-211958	Metabolism	1/27
+R-HSA-977347	Metabolism	1/27
+R-HSA-2299718	Cell Cycle	2/54
+R-HSA-9717207	Sensory Perception	5/137
+R-HSA-192105	Metabolism	4/110
+R-HSA-6807062	Metabolism	1/28
+R-HSA-189200	Transport of small molecules	1/28
+R-HSA-211935	Metabolism	1/29
+R-HSA-9717189	Not found	5/147
+R-HSA-428930	Hemostasis	1/30
+R-HSA-1296059	Neuronal System	1/31
+R-HSA-1296041	Neuronal System	1/31
+R-HSA-997272	Neuronal System	1/31
+R-HSA-389599	Metabolism	1/31
+R-HSA-389887	Metabolism	1/31
+R-HSA-2046105	Metabolism	1/32
+R-HSA-173623	Immune System	3/97
+R-HSA-73728	Gene expression (Transcription)	1/33
+R-HSA-204174	Metabolism	1/35
+R-HSA-9840309	Metabolism	2/72
+R-HSA-5668599	Signal Transduction	1/38
+R-HSA-193775	Metabolism	1/42
+R-HSA-427359	Gene expression (Transcription)	1/44
+R-HSA-6785470	Metabolism of RNA	1/45
+R-HSA-427389	Gene expression (Transcription)	1/47
+R-HSA-379726	Metabolism of proteins	1/47
+R-HSA-5625886	Signal Transduction	1/48
+R-HSA-9033658	Metabolism	1/50
+R-HSA-9710421	Disease	1/51
+R-HSA-156588	Metabolism	1/62
+R-HSA-352230	Transport of small molecules	1/67
+R-HSA-1222499	Disease	1/73
+R-HSA-9958863	Transport of small molecules	1/75
+R-HSA-381753	Not found	2/887
+R-HSA-9752946	Sensory Perception	1/813

@@ -1,0 +1,565 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="ADRM1" name="ADRM1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PSMA1" name="PSMA1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PSMA2" name="PSMA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PSMC3" name="PSMC3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PSMD1" name="PSMD1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="SEM1" name="SEM1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UBA52" name="UBA52" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ANAPC1" name="ANAPC1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ANAPC10" name="ANAPC10" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="ANAPC4" name="ANAPC4" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CDC26" name="CDC26" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CDC27" name="CDC27" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="GMNN" name="GMNN" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MCM10" name="MCM10" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PRIM1" name="PRIM1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RPA2" name="RPA2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="RPA4" name="RPA4" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="ADRM1_to_PSMA1" name="ADRM1 COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ADRM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ADRM1_to_PSMA2" name="ADRM1 COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ADRM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ADRM1_to_PSMC3" name="ADRM1 CURATED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ADRM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ADRM1_to_PSMD1" name="ADRM1 CURATED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ADRM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ADRM1_to_SEM1" name="ADRM1 CURATED_INTERACTS_WITH SEM1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ADRM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="SEM1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ADRM1_to_UBA52" name="ADRM1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ADRM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_ANAPC10" name="ANAPC1 CURATED_INTERACTS_WITH ANAPC10" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_ANAPC4" name="ANAPC1 CURATED_INTERACTS_WITH ANAPC4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_CDC26" name="ANAPC1 CURATED_INTERACTS_WITH CDC26" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_CDC27" name="ANAPC1 CURATED_INTERACTS_WITH CDC27" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_PSMA1" name="ANAPC1 COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_PSMA2" name="ANAPC1 COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_PSMC3" name="ANAPC1 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_PSMD1" name="ANAPC1 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC1_to_UBA52" name="ANAPC1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_ANAPC4" name="ANAPC10 CURATED_INTERACTS_WITH ANAPC4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_CDC26" name="ANAPC10 CURATED_INTERACTS_WITH CDC26" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_CDC27" name="ANAPC10 CURATED_INTERACTS_WITH CDC27" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_GMNN" name="ANAPC10 COMPILED_INTERACTS_WITH GMNN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_PSMA1" name="ANAPC10 COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_PSMA2" name="ANAPC10 COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_PSMC3" name="ANAPC10 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_PSMD1" name="ANAPC10 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC10_to_UBA52" name="ANAPC10 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_CDC26" name="ANAPC4 CURATED_INTERACTS_WITH CDC26" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_CDC27" name="ANAPC4 CURATED_INTERACTS_WITH CDC27" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_PSMA1" name="ANAPC4 COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_PSMA2" name="ANAPC4 COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_PSMC3" name="ANAPC4 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_PSMD1" name="ANAPC4 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="ANAPC4_to_UBA52" name="ANAPC4 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="ANAPC4" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC26_to_CDC27" name="CDC26 CURATED_INTERACTS_WITH CDC27" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC26_to_PSMA1" name="CDC26 COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC26_to_PSMA2" name="CDC26 COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC26_to_PSMC3" name="CDC26 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC26_to_PSMD1" name="CDC26 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC26_to_UBA52" name="CDC26 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC26" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_PSMA1" name="CDC27 COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_PSMA2" name="CDC27 COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_PSMC3" name="CDC27 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_PSMD1" name="CDC27 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CDC27_to_UBA52" name="CDC27 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CDC27" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_MCM10" name="GMNN COMPILED_INTERACTS_WITH MCM10" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MCM10" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_PRIM1" name="GMNN COMPILED_INTERACTS_WITH PRIM1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRIM1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_PSMA1" name="GMNN COMPILED_INTERACTS_WITH PSMA1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_PSMA2" name="GMNN COMPILED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_PSMC3" name="GMNN COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_PSMD1" name="GMNN COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_RPA2" name="GMNN COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GMNN_to_UBA52" name="GMNN COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GMNN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCM10_to_PRIM1" name="MCM10 COMPILED_INTERACTS_WITH PRIM1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCM10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRIM1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCM10_to_RPA2" name="MCM10 COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCM10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MCM10_to_RPA4" name="MCM10 COMPILED_INTERACTS_WITH RPA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MCM10" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRIM1_to_RPA2" name="PRIM1 COMPILED_INTERACTS_WITH RPA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRIM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRIM1_to_RPA4" name="PRIM1 COMPILED_INTERACTS_WITH RPA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRIM1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA1_to_PSMA2" name="PSMA1 CURATED_INTERACTS_WITH PSMA2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA1_to_PSMC3" name="PSMA1 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA1_to_PSMD1" name="PSMA1 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA1_to_UBA52" name="PSMA1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA2_to_PSMC3" name="PSMA2 COMPILED_INTERACTS_WITH PSMC3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA2_to_PSMD1" name="PSMA2 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMA2_to_UBA52" name="PSMA2 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMC3_to_PSMD1" name="PSMC3 COMPILED_INTERACTS_WITH PSMD1" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMC3_to_UBA52" name="PSMC3 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMC3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PSMD1_to_UBA52" name="PSMD1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PSMD1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RPA2_to_RPA4" name="RPA2 COMPILED_INTERACTS_WITH RPA4" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="RPA4" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="RPA2_to_UBA52" name="RPA2 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="RPA2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level2/version4" level="2" version="4">
+  <model id="SIF_Model" name="Basic model from SIF file">
+    <listOfCompartments>
+      <compartment id="default" name="default" size="1" constant="true"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="CETN1" name="CETN1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PCNT" name="PCNT" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TUBB3" name="TUBB3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TUBB8" name="TUBB8" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TUBB8B" name="TUBB8B" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="CSNK2A1" name="CSNK2A1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="HDAC6" name="HDAC6" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MAP1LC3A" name="MAP1LC3A" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DYNC1H1" name="DYNC1H1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="DYNC1I2" name="DYNC1I2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TUBA1C" name="TUBA1C" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="EPAS1" name="EPAS1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UBA52" name="UBA52" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="UBE2D2" name="UBE2D2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="GFAP" name="GFAP" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="VIM" name="VIM" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="IFT88" name="IFT88" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PRKN" name="PRKN" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="LAMP2" name="LAMP2" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="TOMM20" name="TOMM20" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="MTERF3" name="MTERF3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PARK7" name="PARK7" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PLIN3" name="PLIN3" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PRKAB1" name="PRKAB1" compartment="default" boundaryCondition="false" constant="false"/>
+      <species id="PRKAG3" name="PRKAG3" compartment="default" boundaryCondition="false" constant="false"/>
+    </listOfSpecies>
+    <listOfReactions>
+      <reaction id="CETN1_to_PCNT" name="CETN1 COMPILED_INTERACTS_WITH PCNT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CETN1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PCNT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CETN1_to_TUBB3" name="CETN1 ACTS_ON TUBB3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CETN1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CETN1_to_TUBB8" name="CETN1 ACTS_ON TUBB8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CETN1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CETN1_to_TUBB8B" name="CETN1 ACTS_ON TUBB8B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CETN1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CSNK2A1_to_HDAC6" name="CSNK2A1 COMPILED_INTERACTS_WITH HDAC6" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CSNK2A1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="HDAC6" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="CSNK2A1_to_MAP1LC3A" name="CSNK2A1 CURATED_INTERACTS_WITH MAP1LC3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="CSNK2A1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_DYNC1I2" name="DYNC1H1 CURATED_INTERACTS_WITH DYNC1I2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="DYNC1I2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_MAP1LC3A" name="DYNC1H1 CURATED_INTERACTS_WITH MAP1LC3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_PCNT" name="DYNC1H1 COMPILED_INTERACTS_WITH PCNT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PCNT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_TUBA1C" name="DYNC1H1 COMPILED_INTERACTS_WITH TUBA1C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_TUBB3" name="DYNC1H1 COMPILED_INTERACTS_WITH TUBB3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_TUBB8" name="DYNC1H1 COMPILED_INTERACTS_WITH TUBB8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1H1_to_TUBB8B" name="DYNC1H1 ACTS_ON TUBB8B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1H1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1I2_to_PCNT" name="DYNC1I2 COMPILED_INTERACTS_WITH PCNT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1I2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PCNT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1I2_to_TUBA1C" name="DYNC1I2 COMPILED_INTERACTS_WITH TUBA1C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1I2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1I2_to_TUBB3" name="DYNC1I2 COMPILED_INTERACTS_WITH TUBB3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1I2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="DYNC1I2_to_TUBB8" name="DYNC1I2 COMPILED_INTERACTS_WITH TUBB8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="DYNC1I2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPAS1_to_UBA52" name="EPAS1 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPAS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="EPAS1_to_UBE2D2" name="EPAS1 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="EPAS1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GFAP_to_MAP1LC3A" name="GFAP CURATED_INTERACTS_WITH MAP1LC3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GFAP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GFAP_to_TUBB3" name="GFAP COMPILED_INTERACTS_WITH TUBB3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GFAP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="GFAP_to_VIM" name="GFAP CURATED_INTERACTS_WITH VIM" reversible="false">
+        <listOfReactants>
+          <speciesReference species="GFAP" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="VIM" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC6_to_IFT88" name="HDAC6 COMPILED_INTERACTS_WITH IFT88" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC6" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="IFT88" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC6_to_PRKN" name="HDAC6 CURATED_INTERACTS_WITH PRKN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC6" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="HDAC6_to_UBA52" name="HDAC6 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="HDAC6" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="IFT88_to_PCNT" name="IFT88 COMPILED_INTERACTS_WITH PCNT" reversible="false">
+        <listOfReactants>
+          <speciesReference species="IFT88" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PCNT" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LAMP2_to_MAP1LC3A" name="LAMP2 COMPILED_INTERACTS_WITH MAP1LC3A" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LAMP2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="LAMP2_to_TOMM20" name="LAMP2 COMPILED_INTERACTS_WITH TOMM20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="LAMP2" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TOMM20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MAP1LC3A_to_MTERF3" name="MAP1LC3A COMPILED_INTERACTS_WITH MTERF3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="MTERF3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MAP1LC3A_to_PRKN" name="MAP1LC3A COMPILED_INTERACTS_WITH PRKN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MAP1LC3A_to_TOMM20" name="MAP1LC3A COMPILED_INTERACTS_WITH TOMM20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TOMM20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MAP1LC3A_to_TUBA1C" name="MAP1LC3A CURATED_INTERACTS_WITH TUBA1C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MAP1LC3A_to_VIM" name="MAP1LC3A CURATED_INTERACTS_WITH VIM" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MAP1LC3A" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="VIM" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MTERF3_to_PRKN" name="MTERF3 COMPILED_INTERACTS_WITH PRKN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MTERF3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="MTERF3_to_UBA52" name="MTERF3 COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="MTERF3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PARK7_to_PRKN" name="PARK7 COMPILED_INTERACTS_WITH PRKN" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PARK7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PARK7_to_TOMM20" name="PARK7 COMPILED_INTERACTS_WITH TOMM20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PARK7" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TOMM20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PLIN3_to_TOMM20" name="PLIN3 COMPILED_INTERACTS_WITH TOMM20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PLIN3" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TOMM20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRKAB1_to_PRKAG3" name="PRKAB1 CURATED_INTERACTS_WITH PRKAG3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRKAB1" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="PRKAG3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRKN_to_TOMM20" name="PRKN COMPILED_INTERACTS_WITH TOMM20" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TOMM20" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRKN_to_TUBA1C" name="PRKN CURATED_INTERACTS_WITH TUBA1C" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRKN_to_UBA52" name="PRKN COMPILED_INTERACTS_WITH UBA52" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="PRKN_to_UBE2D2" name="PRKN COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="PRKN" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TUBA1C_to_TUBB3" name="TUBA1C CURATED_INTERACTS_WITH TUBB3" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB3" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TUBA1C_to_TUBB8" name="TUBA1C COMPILED_INTERACTS_WITH TUBB8" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TUBA1C_to_TUBB8B" name="TUBA1C COMPILED_INTERACTS_WITH TUBB8B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TUBA1C_to_VIM" name="TUBA1C CURATED_INTERACTS_WITH VIM" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TUBA1C" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="VIM" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="TUBB8_to_TUBB8B" name="TUBB8 COMPILED_INTERACTS_WITH TUBB8B" reversible="false">
+        <listOfReactants>
+          <speciesReference species="TUBB8" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="TUBB8B" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+      <reaction id="UBA52_to_UBE2D2" name="UBA52 COMPILED_INTERACTS_WITH UBE2D2" reversible="false">
+        <listOfReactants>
+          <speciesReference species="UBA52" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="UBE2D2" stoichiometry="1"/>
+        </listOfProducts>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>
